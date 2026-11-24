@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 67,
   "name": "薇恩",
-  "rank": 52,
-  "winRate": 50.68,
+  "rank": 53,
+  "winRate": 50.46,
   "tier": "T2",
   "specialMechanisms": [
     {
@@ -72,17 +72,12 @@
             {
               "id": 222523,
               "name": "海克斯镜片 C44",
-              "description": "55攻击力\n25%暴击几率\n高倍望远镜\n攻击造成至多10%额外伤害，基于敌人离你有多远 (在500码时达到最大伤害)。\n奥术瞄准\n当一个你在3秒内造成过伤害的英雄阵亡时，你获得持续15秒的150额外攻击距离。",
-              "replacement": {
-                "id": 223031,
-                "name": "无尽之刃",
-                "description": "75攻击力\n25%暴击几率\n30%暴击伤害"
-              }
+              "description": "55攻击力\n25%暴击几率\n高倍望远镜\n攻击造成至多10%额外伤害，基于敌人离你有多远 (在500码时达到最大伤害)。\n奥术瞄准\n当一个你在3秒内造成过伤害的英雄阵亡时，你获得持续15秒的150额外攻击距离。"
             },
             {
-              "id": 223073,
-              "name": "海克斯注力刚壁",
-              "description": "40攻击力\n30%攻击速度\n450生命值\n海克斯充能\n获得30终极技能急速。\n过载\n在施放你的终极技能后，获得持续8秒的0%攻击速度和0%移动速度。"
+              "id": 223031,
+              "name": "无尽之刃",
+              "description": "75攻击力\n25%暴击几率\n30%暴击伤害"
             },
             {
               "id": 223008,
@@ -191,29 +186,14 @@
               "highlighted": true
             },
             {
-              "id": 1026,
-              "name": "唯快不破",
-              "description": "你每比目标多10移动速度，则对其多造成额外伤害。"
-            },
-            {
               "id": 3085,
               "name": "灵魂乐流",
               "description": "施放【技能】会为你提供持续一段时间的攻击速度。"
             },
             {
-              "id": 2009,
-              "name": "狂热者",
-              "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。"
-            },
-            {
-              "id": 1007,
-              "name": "大力",
-              "description": "获得 攻击力。"
-            },
-            {
-              "id": 2073,
-              "name": "虹吸",
-              "description": "用技能伤害敌方英雄时会治疗你。"
+              "id": 1026,
+              "name": "唯快不破",
+              "description": "你每比目标多10移动速度，则对其多造成额外伤害。"
             },
             {
               "id": 1206,
@@ -221,14 +201,19 @@
               "description": "将法术强度转化为额外攻击力，并获得攻击力。"
             },
             {
-              "id": 3055,
-              "name": "终极循环往复",
-              "description": "获得终极技能急速。"
+              "id": 1007,
+              "name": "大力",
+              "description": "获得 攻击力。"
             },
             {
-              "id": 2026,
-              "name": "杀意翻涌",
-              "description": "在朝着低生命值的敌人时，获得额外移动速度。"
+              "id": 2009,
+              "name": "狂热者",
+              "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。"
+            },
+            {
+              "id": 1105,
+              "name": "家园卫士",
+              "description": "获得移动速度，在受到伤害后失效秒。"
             },
             {
               "id": 1051,
@@ -236,14 +221,24 @@
               "description": "每第4次攻击发射4个飞弹以造成魔法伤害。"
             },
             {
+              "id": 1305,
+              "name": "练腿日",
+              "description": "获得移动速度和减速抗性。"
+            },
+            {
               "id": 1080,
               "name": "会心防御",
               "description": "你可以使用你的暴击几率(最大几率)来进行会心防御，使你有一定几率来使所受伤害降低。获得暴击几率。"
             },
             {
-              "id": 1105,
-              "name": "家园卫士",
-              "description": "获得移动速度，在受到伤害后失效秒。"
+              "id": 2127,
+              "name": "大师铸就",
+              "description": "使你的装备和强化符文伤害提升。"
+            },
+            {
+              "id": 2073,
+              "name": "虹吸",
+              "description": "用技能伤害敌方英雄时会治疗你。"
             },
             {
               "id": 1170,
@@ -295,14 +290,14 @@
               "description": "基于你的已损失生命值获得攻击速度和生命偷取。"
             },
             {
-              "id": 1071,
-              "name": "更万用的瞄准镜",
-              "description": "获得攻击距离。"
-            },
-            {
               "id": 1063,
               "name": "狂徒豪气",
               "description": "你的冲刺、跳跃、闪烁或传送类技能会为你提供护甲和魔法抗性，这个效果至多可叠加至层(至多提供双抗)。每秒重置。"
+            },
+            {
+              "id": 1071,
+              "name": "更万用的瞄准镜",
+              "description": "获得攻击距离。"
             },
             {
               "id": 1077,
@@ -310,19 +305,19 @@
               "description": "获得暴击几率和作用于暴击的生命偷取。"
             },
             {
-              "id": 1996,
-              "name": "升级：耀光",
-              "description": "你的【咒刃】效果造成额外目标最大生命值物理伤害并治疗你自身。此外，获得250金币。"
-            },
-            {
-              "id": 1038,
-              "name": "有始有终",
-              "description": "获得先攻和黑暗收割基石符文。先攻：当你率先进入英雄战斗后，在秒内可以造成额外伤害，并且基于造成的伤害获得金币。黑暗收割：伤害一名低生命值的英雄时会造成自适应伤害并从该猎物身上收割灵魂。"
-            },
-            {
               "id": 3086,
               "name": "小蜜蜂！！！",
               "description": "每过一段时间，你的下一个命中敌方英雄的技能会发射一个会爆炸的小蜜蜂巢穴，在一段短时间里造成魔法伤害和减速。小蜜蜂附带攻击特效。"
+            },
+            {
+              "id": 1322,
+              "name": "罪恶快感",
+              "description": "参与击杀后，获得持续秒的移动速度和攻击速度。"
+            },
+            {
+              "id": 2116,
+              "name": "威能之追求",
+              "description": "任务：用【技能】命中敌人次。"
             },
             {
               "id": 2083,
@@ -331,9 +326,9 @@
               "gameplay": "**法师英雄出装：**![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:法师之靴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223020.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:中娅沙漏](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223157.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**刺客英雄出装：**  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:公理圆弧](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226696.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n**战士英雄出装：**![装备:星蚀](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226692.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:公理圆弧](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226696.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:朔极之矛](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223161.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**ADC出装：** ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:收集者](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226676.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:公理圆弧](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226696.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:暴食胫甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223008.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 1322,
-              "name": "罪恶快感",
-              "description": "参与击杀后，获得持续秒的移动速度和攻击速度。"
+              "id": 1373,
+              "name": "缩小引擎",
+              "description": "参与击杀后会让你变小并且获得技能急速和移动速度。"
             },
             {
               "id": 1092,
@@ -341,19 +336,19 @@
               "description": "你的装备效果和持续伤害效果可以暴击来造成额外伤害。获得暴击几率。"
             },
             {
+              "id": 1036,
+              "name": "火上浇油",
+              "description": "你的攻击还会灼烧敌人，在秒的持续时间里每秒持续造成最大生命值的魔法伤害。灼烧可无限叠加。"
+            },
+            {
+              "id": 2096,
+              "name": "小小的额外帮助",
+              "description": "在你的技能持续期间获得攻击距离和攻击速度。"
+            },
+            {
               "id": 3116,
               "name": "将他们放倒倒倒",
               "description": "普攻和技能在命中时造成额外魔法伤害并对敌方英雄施加层数。在满层时，消耗所有层数，基于已损失生命值造成魔法伤害，并基于造成的伤害回复生命值。"
-            },
-            {
-              "id": 1103,
-              "name": "面包和黄油",
-              "description": "你的Q获得技能急速。"
-            },
-            {
-              "id": 1373,
-              "name": "缩小引擎",
-              "description": "参与击杀后会让你变小并且获得技能急速和移动速度。"
             }
           ]
         },
@@ -373,25 +368,10 @@
               "highlighted": true
             },
             {
-              "id": 1389,
-              "name": "男爵之手",
-              "description": "获得适应之力。附近友方小兵都获得极大增强。"
-            },
-            {
               "id": 3048,
               "name": "弹跳蜜蜂",
               "description": "施放技能后，你的下一次普攻会弹跳至相距最近的那个敌人。任务：将普攻弹跳至敌方英雄。奖励：每任务等级获得+攻击力和额外一次弹跳",
               "gameplay": "以下装备都能大幅度增高弹跳蜜蜂的伤害\n\n技能频率快的英雄：亚索、刀妹、剑姬、EZ、永恩等\n\n![装备:三相之力](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223078.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  + 其他核心装备\n\n一刀流秒人类英雄：VN、德莱文、船长、小丑等\n\n![装备:夺萃之镰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223508.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:海克斯镜片 C44](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222523.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
-            },
-            {
-              "id": 1344,
-              "name": "最终形态",
-              "description": "在施放你的终极技能时，获得持续秒的最大生命值护盾、全能吸血和额外移动速度。(秒冷却时间)"
-            },
-            {
-              "id": 1195,
-              "name": "巨人杀手",
-              "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
             },
             {
               "id": 1134,
@@ -405,29 +385,19 @@
               "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
             },
             {
-              "id": 2107,
-              "name": "濒死悟道",
-              "description": "用攻击或技能伤害敌方英雄时会提供层数。在满层时，你在阵亡时会进行强化复活。"
+              "id": 1389,
+              "name": "男爵之手",
+              "description": "获得适应之力。附近友方小兵都获得极大增强。"
             },
             {
-              "id": 1115,
-              "name": "最万用的瞄准镜",
-              "description": "获得攻击距离，如果你是远程英雄则降低至攻击距离。"
+              "id": 1344,
+              "name": "最终形态",
+              "description": "在施放你的终极技能时，获得持续秒的最大生命值护盾、全能吸血和额外移动速度。(秒冷却时间)"
             },
             {
-              "id": 2010,
-              "name": "双发快射",
-              "description": "你的暴击施加一次额外的攻击特效。获得暴击几率。"
-            },
-            {
-              "id": 1081,
-              "name": "踢踏舞",
-              "description": "你的攻击会为你提供移动速度。获得攻击速度。"
-            },
-            {
-              "id": 1154,
-              "name": "海牛阿福的勇士",
-              "description": "任务：参与击杀次。"
+              "id": 1195,
+              "name": "巨人杀手",
+              "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
             },
             {
               "id": 2141,
@@ -435,9 +405,34 @@
               "description": "完成一个【九头蛇】装备时获得【提亚马特】；集齐巨型/贪欲/亵渎九头蛇后获得【终极九头蛇】"
             },
             {
-              "id": 1079,
-              "name": "战争交响乐",
-              "description": "获得致命节奏和征服者基石符文。致命节奏：攻击一个敌方英雄会为你提供攻击速度，至多至层。在满层时，获得50额外攻击距离，并且将攻速上限提升至。征服者：攻击敌方英雄时提供适应之力层数。在达到层后，将你的一部分伤害转化为等额的治疗效果。"
+              "id": 1081,
+              "name": "踢踏舞",
+              "description": "你的攻击会为你提供移动速度。获得攻击速度。"
+            },
+            {
+              "id": 2010,
+              "name": "双发快射",
+              "description": "你的暴击施加一次额外的攻击特效。获得暴击几率。"
+            },
+            {
+              "id": 1115,
+              "name": "最万用的瞄准镜",
+              "description": "获得攻击距离，如果你是远程英雄则降低至攻击距离。"
+            },
+            {
+              "id": 1154,
+              "name": "海牛阿福的勇士",
+              "description": "任务：参与击杀次。"
+            },
+            {
+              "id": 3079,
+              "name": "死之舞",
+              "description": "将一个召唤师技能替换为与死亡共舞一曲。与死亡共舞一曲：向前闪烁并进入不可被击杀状态。在秒内参与击杀一个英雄，否则你会直接阵亡。"
+            },
+            {
+              "id": 1062,
+              "name": "全能龙魂",
+              "description": "获得3个随机龙魂。"
             }
           ]
         }
@@ -499,41 +494,6 @@
               "id": 223124,
               "name": "鬼索的狂暴之刃",
               "description": "20攻击力\n25法术强度\n25%攻击速度\n攻击附带30魔法伤害攻击特效。\n沸腾打击\n普通攻击会提供8%攻击速度，至多可叠加4次并至多提供0攻击速度。在满层状态下，每第三次攻击会附带2次攻击特效。"
-            }
-          ]
-        },
-        {
-          "title": "备选出装",
-          "items": [
-            {
-              "id": 223153,
-              "name": "破败王者之刃",
-              "description": "30攻击力\n20%攻击速度\n10%生命偷取\n雾之锋\n攻击附带额外的敌人当前生命值的物理伤害 攻击特效。\n抓挠之影 (0秒)\n攻击一位英雄3次会对其造成减速。"
-            },
-            {
-              "id": 223124,
-              "name": "鬼索的狂暴之刃",
-              "description": "20攻击力\n25法术强度\n25%攻击速度\n攻击附带30魔法伤害攻击特效。\n沸腾打击\n普通攻击会提供8%攻击速度，至多可叠加4次并至多提供0攻击速度。在满层状态下，每第三次攻击会附带2次攻击特效。"
-            },
-            {
-              "id": 223302,
-              "name": "界弓",
-              "description": "30攻击力\n40%攻击速度\n晦影\n攻击造成0额外魔法伤害 攻击特效。\n交相\n对抗英雄时，在光明特效和黑暗特效之间轮换：附带光明特效的攻击提供持续5秒的 护甲和魔抗。附带黑暗特效的攻击提供持续5秒的8%护甲穿透和法术穿透。"
-            },
-            {
-              "id": 223091,
-              "name": "智慧末刃",
-              "description": "50%攻击速度\n45魔法抗性\n20%韧性\n喧争：攻击附带魔法伤害并提供移动速度。"
-            },
-            {
-              "id": 226665,
-              "name": "千变者贾修",
-              "description": "350生命值\n35护甲\n35魔法抗性\n虚空生物的复原力\n在与英雄战斗5秒后，使你的额外护甲和魔法抗性提升40%，持续到战斗结束为止。"
-            },
-            {
-              "id": 223008,
-              "name": "暴食胫甲",
-              "description": "45移动速度\n4%全能吸血\n杀戮\n参与击杀英雄后获得0.6%全能吸血，可叠加至多10次。"
             }
           ]
         }
