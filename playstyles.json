@@ -2,6 +2,79 @@
   "schema": 1,
   "playstyles": [
     {
+      "id": "guide-737c72f3",
+      "slug": "吸天地",
+      "title": "吸天地",
+      "author": "",
+      "championIds": [
+        8
+      ],
+      "summary": "刚需物转法 + 王冠之重 + 任意百分比海克斯",
+      "augments": [
+        {
+          "id": 1205,
+          "name": "物理转魔法",
+          "description": "将额外攻击力转化为法术强度，并获得法术强度。"
+        },
+        {
+          "id": 3132,
+          "name": "王冠之重",
+          "description": "获得攻击力、法术强度和攻击速度，但移动速度降低。每次参与击杀都会获得一层【背负】以提升该效果。阵亡时失去一半层数"
+        }
+      ],
+      "optionalAugments": [
+        {
+          "id": 1041,
+          "name": "歌利亚巨人",
+          "description": "体型变大，获得生命值和适应之力。"
+        },
+        {
+          "id": 1389,
+          "name": "男爵之手",
+          "description": "获得适应之力。附近友方小兵都获得极大增强。"
+        },
+        {
+          "id": 1053,
+          "name": "科学狂人",
+          "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
+        }
+      ],
+      "items": [
+        {
+          "id": 223084,
+          "name": "心之钢",
+          "description": "700生命值\n庞然吞食 每个目标(0秒)\n当附近有一名敌方英雄时，随时间持续充能一次对该英雄的强力攻击。充能攻击会造成额外物理伤害，并为你提供永久最大生命值。\n歌利亚巨人\n获得基于总生命值的体型提升。"
+        },
+        {
+          "id": 224633,
+          "name": "裂隙制造者",
+          "description": "60法术强度\n350生命值\n15技能急速\n虚空腐蚀\n在与敌方英雄作战时，每过1秒，就会造成2%额外伤害，至多至8%。在最大强度时，获得全能吸血。\n虚空灌注\n获得相当于你2%额外生命值的法术强度。"
+        },
+        {
+          "id": 223089,
+          "name": "灭世者的死亡之帽",
+          "description": "65法术强度\n魔法乐章\n使你的总法术强度提升30%。"
+        },
+        {
+          "id": 447111,
+          "name": "霸王血铠",
+          "description": "40攻击力\n400生命值\n专横\n获得相当于你3%额外生命值的0攻击力。\n报复\n基于你的百分比已损失生命值获得至多17.5%攻击力提升。"
+        },
+        {
+          "id": 443083,
+          "name": "狂徒铠甲",
+          "description": "1100生命值\n4%移动速度\n狂徒之心\n需要1350额外生命值。\n每秒回复0生命值。如果你在4秒内没有受到伤害，就会每秒回复额外的0生命值。"
+        },
+        {
+          "id": 223135,
+          "name": "虚空之杖",
+          "description": "65法术强度\n40%法术穿透"
+        }
+      ],
+      "optionalItems": [],
+      "gameplay": "核心就是王冠之重，锻体优先拿百分比 > 法强 > 生命值 > cd"
+    },
+    {
       "id": "guide-b3ee5355",
       "slug": "插旗流ap皇子",
       "title": "插旗流AP皇子",
@@ -195,7 +268,8 @@
         {
           "id": 3163,
           "name": "迷人蝴蝶",
-          "description": "为友方英雄提供治疗或护盾时，会聚集蝴蝶。在收集只蝴蝶之后，对一个敌方英雄造成伤害时会将它们发射出去以造成魔法伤害。"
+          "description": "为友方英雄提供治疗或护盾时，会聚集蝴蝶。在收集只蝴蝶之后，对一个敌方英雄造成伤害时会将它们发射出去以造成魔法伤害。",
+          "gameplay": "先出  ![装备:禁忌雕像](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3114.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  x 5，后续合成  ![装备:月石再生器](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226617.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:耳语头环](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222526.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:黎明核心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226621.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:流水法杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226616.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:炽热香炉](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n如果有蛋白粉奶昔，直接出：![装备:冰霜之心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223110.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:破碎王后之冕](https://cdn.cchappy.top/hks/assets/hextech-aram/items/444644.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:败魔](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:自然之力](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224401.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
         }
       ],
       "optionalAugments": [],
@@ -298,7 +372,7 @@
           "id": 1134,
           "name": "亮出你的剑",
           "description": "变为近战状态，并且获得攻击力、生命值、攻击速度、生命偷取和移动速度 (每个属性都基于舍弃的攻击距离而进一步提升)。",
-          "gameplay": "默认出： ![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) \n\n如果开局就来，直接第一件出 ![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 后面4 、5件补 ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n3、4个符文才来的话，就补个 ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
+          "gameplay": "![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:收集者](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226676.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) \n\n亮剑开局来直接出狂妄，后面来的话就不要出了，直接补死舞"
         }
       ],
       "items": [
@@ -384,20 +458,13 @@
       "title": "装甲冲击出装攻略",
       "author": "",
       "championIds": [
-        120,
         78,
         54,
-        164,
         75,
         33,
         89,
-        114,
-        157,
-        777,
         412,
-        39,
-        897,
-        62
+        897
       ],
       "summary": "出装适合开局1级或7级拿到装甲冲击，决定了整局出装方向",
       "augments": [
@@ -457,14 +524,8 @@
           "description": "350生命值\n50护甲\n10技能急速\n苦楚\n在与英雄的战斗状态下，每4秒对附近的敌方英雄们造成魔法伤害，并治疗自身相当于250%已造成伤害的生命值。"
         }
       ],
-      "optionalItems": [
-        {
-          "id": 226333,
-          "name": "死亡之舞",
-          "description": "60攻击力\n10技能急速\n45护甲\n无视痛苦\n所受的伤害会以流血形式持续扣除。\n蔑视：\n参与击杀英雄后会净化无视痛苦的剩余伤害，并持续回复生命值。"
-        }
-      ],
-      "gameplay": "开局直接  ![装备:布甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/1029.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) x6 填满格子不合成，有75点护甲\n然后将四个布甲升级为 ![装备:锁子甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/221031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ，两个布甲升级为 ![装备:守望者铠甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3082.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ，共240点护甲\n2个 ![装备:守望者铠甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3082.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 后续合成 ![装备:冰霜之心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223110.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n4个 ![装备:锁子甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/221031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 后续合成 ![装备:冰脉护手](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226662.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:荆棘之甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223075.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:无终恨意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222502.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) \n\n该出装适合所有自带护甲的坦克英雄，比如石头、龙龟或者技能频率高的战士英雄，比如剑姬、亚索、永恩等，战士可以替换为死舞"
+      "optionalItems": [],
+      "gameplay": "开局直接  ![装备:布甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/1029.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) x6 填满格子不合成，有75点护甲\n然后将四个布甲升级为 ![装备:锁子甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/221031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ，两个布甲升级为 ![装备:守望者铠甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3082.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ，共240点护甲\n2个 ![装备:守望者铠甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3082.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 后续合成 ![装备:冰霜之心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223110.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n4个 ![装备:锁子甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/221031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 后续合成 ![装备:冰脉护手](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226662.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:荆棘之甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223075.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:无终恨意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222502.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
     },
     {
       "id": "guide-03945eb7",
