@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 26,
   "name": "基兰",
-  "rank": 33,
-  "winRate": 51.94,
+  "rank": 18,
+  "winRate": 52.84,
   "tier": "T4",
   "builds": [
     {
@@ -123,7 +123,6 @@
               "id": 2018,
               "name": "纯粹主义者 - 术师",
               "description": "获得百分比冷却缩减并将你的所有攻击速度转化为技能急速。",
-              "gameplay": "居家办公的核心海克斯，比如：提莫、寒冰、死歌、AP船长等\n\n前期出： ![装备:纳什之牙](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223115.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:巫妖之祸](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223100.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) \n\n等后期CD起来再换掉出其他伤害装备或蓝量装",
               "highlighted": true
             },
             {
@@ -135,17 +134,13 @@
             {
               "id": 3051,
               "name": "蓝色屏障",
-              "description": "获得持续秒的护盾，数额相当于你花费的法力值。"
+              "description": "获得持续秒的护盾，数额相当于你花费的法力值。",
+              "highlighted": true
             },
             {
               "id": 1056,
               "name": "由心及物",
               "description": "使你的最大生命值提升，数额相当于你一半的法力值。"
-            },
-            {
-              "id": 1105,
-              "name": "家园卫士",
-              "description": "获得移动速度，在受到伤害后失效秒。"
             },
             {
               "id": 1136,
@@ -158,9 +153,19 @@
               "description": "获得【海洋龙魂】，在对敌方英雄造成伤害后提供高额的生命和法力回复。"
             },
             {
+              "id": 1105,
+              "name": "家园卫士",
+              "description": "获得移动速度，在受到伤害后失效秒。"
+            },
+            {
               "id": 1205,
               "name": "物理转魔法",
               "description": "将额外攻击力转化为法术强度，并获得法术强度。"
+            },
+            {
+              "id": 1097,
+              "name": "巫师式思考",
+              "description": "获得法术强度。"
             },
             {
               "id": 1318,
@@ -168,8 +173,13 @@
               "description": "【中娅沙漏】的冷却时间降低至秒。你现在可以在【中娅沙漏】、【探索者的护臂】或【沃格勒特的巫师帽】主动效果持续期间移动。"
             },
             {
-              "id": 1097,
-              "name": "巫师式思考",
+              "id": 2127,
+              "name": "大师铸就",
+              "description": "使你的装备和强化符文伤害提升。"
+            },
+            {
+              "id": 3094,
+              "name": "巫妖大脑",
               "description": "获得法术强度。"
             },
             {
@@ -178,9 +188,9 @@
               "description": "造成技能伤害时，发射1+个飞弹，每个造成魔法伤害。"
             },
             {
-              "id": 1308,
-              "name": "火狐",
-              "description": "自动施放：每秒，获得移动速度并召唤3道烈焰环绕于你，瞄准距离内相距最近的那个可见英雄并造成自适应伤害。后续命中造成伤害。"
+              "id": 1416,
+              "name": "海克斯科技龙魂",
+              "description": "周期性地使你的下一个伤害型技能或攻击触发一道闪电爆裂，连锁穿过敌人以造成伤害和减速。"
             },
             {
               "id": 1044,
@@ -188,19 +198,9 @@
               "description": "你的减速效果可使移动速度降低额外的100。"
             },
             {
-              "id": 3059,
-              "name": "没法力，没问题",
-              "description": "来自你的装备的法力值转化为法术强度。使你的总法术强度提升。"
-            },
-            {
-              "id": 1416,
-              "name": "海克斯科技龙魂",
-              "description": "周期性地使你的下一个伤害型技能或攻击触发一道闪电爆裂，连锁穿过敌人以造成伤害和减速。"
-            },
-            {
-              "id": 2016,
-              "name": "注魔",
-              "description": "攻击特效消耗法力值以造成魔法伤害，这个伤害可以暴击。"
+              "id": 1046,
+              "name": "炼狱龙魂",
+              "description": "你获得炼狱龙魂，使用技能或攻击命中敌人时造成额外伤害。"
             }
           ]
         },
@@ -226,17 +226,12 @@
               "description": "你的第一件传说级装备成为命运之武器，属性基于参与击杀英雄数提升。",
               "exclusiveItems": [
                 {
-                  "id": 223137,
-                  "name": "蜕生"
+                  "id": 226657,
+                  "name": "时光之杖"
                 }
               ],
               "gameplay": "**第一件传说装备推荐**  (小技巧：7级前先不要买成装，看是否有命运之武器)\n\n命运武器削弱后，穿透装备性价比不高了，以下为最新出装\n\n刺客和战士： ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\nADC：攻速流  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  暴击流 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n法师： ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)或者 ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n坦克： ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:败魔](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)   根据对面阵容灵活选择\n\n软辅： ![装备:黎明核心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226621.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
               "highlighted": true
-            },
-            {
-              "id": 1098,
-              "name": "急急小子",
-              "description": "获得移动速度，相当于你的技能急速。"
             },
             {
               "id": 3060,
@@ -244,9 +239,9 @@
               "description": "每拥有技能急速，【技能】技能的伤害就会提升，但它不再受益于技能急速。"
             },
             {
-              "id": 1068,
-              "name": "循环往复",
-              "description": "任务：用【技能】命中敌方英雄次奖励：【技能】获得技能急速，基于任务等级，至多至。"
+              "id": 1098,
+              "name": "急急小子",
+              "description": "获得移动速度，相当于你的技能急速。"
             },
             {
               "id": 3039,
@@ -259,14 +254,9 @@
               "description": "用你的【技能】定身或缚地敌方英雄时造成额外伤害并对你进行治疗。"
             },
             {
-              "id": 1038,
-              "name": "有始有终",
-              "description": "获得先攻和黑暗收割基石符文。先攻：当你率先进入英雄战斗后，在秒内可以造成额外伤害，并且基于造成的伤害获得金币。黑暗收割：伤害一名低生命值的英雄时会造成自适应伤害并从该猎物身上收割灵魂。"
-            },
-            {
-              "id": 1150,
-              "name": "面包和果酱",
-              "description": "你的技能获得技能急速。"
+              "id": 1068,
+              "name": "循环往复",
+              "description": "任务：用【技能】命中敌方英雄次奖励：【技能】获得技能急速，基于任务等级，至多至。"
             },
             {
               "id": 1375,
@@ -279,14 +269,20 @@
               "description": "施放技能后，你的下一次攻击变得更快，造成额外魔法伤害并为你提供持续衰减的移动速度。"
             },
             {
-              "id": 3086,
-              "name": "小蜜蜂！！！",
-              "description": "每过一段时间，你的下一个命中敌方英雄的技能会发射一个会爆炸的小蜜蜂巢穴，在一段短时间里造成魔法伤害和减速。小蜜蜂附带攻击特效。"
+              "id": 2116,
+              "name": "威能之追求",
+              "tip": "Q",
+              "description": "任务：用【技能】命中敌人次。"
             },
             {
-              "id": 1113,
-              "name": "老练狙神",
-              "description": "用一个非终极技能狙击一个敌人时，返还该技能冷却时间(周期性技能返还)。"
+              "id": 1150,
+              "name": "面包和果酱",
+              "description": "你的技能获得技能急速。"
+            },
+            {
+              "id": 3118,
+              "name": "奥术公理",
+              "description": "在你对一名敌方英雄造成伤害后，如果该英雄在秒内阵亡，则会返还你终极技能的部分总冷却时间。"
             },
             {
               "id": 1180,
@@ -294,10 +290,14 @@
               "description": "获得护盾值。阵亡时重置。"
             },
             {
-              "id": 2116,
-              "name": "威能之追求",
-              "tip": "Q",
-              "description": "任务：用【技能】命中敌人次。"
+              "id": 1390,
+              "name": "超凡邪恶",
+              "description": "在你用技能命中敌人时永久获得法术强度。"
+            },
+            {
+              "id": 1113,
+              "name": "老练狙神",
+              "description": "用一个非终极技能狙击一个敌人时，返还该技能冷却时间(周期性技能返还)。"
             }
           ]
         },
@@ -316,9 +316,9 @@
               "description": "获得技能急速，外加每次参与击杀技能急速。"
             },
             {
-              "id": 1389,
-              "name": "男爵之手",
-              "description": "获得适应之力。附近友方小兵都获得极大增强。"
+              "id": 1030,
+              "name": "尤里卡",
+              "description": "获得相当于法术强度的技能急速。"
             },
             {
               "id": 1053,
@@ -326,9 +326,19 @@
               "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
             },
             {
-              "id": 1030,
-              "name": "尤里卡",
-              "description": "获得相当于法术强度的技能急速。"
+              "id": 1389,
+              "name": "男爵之手",
+              "description": "获得适应之力。附近友方小兵都获得极大增强。"
+            },
+            {
+              "id": 1195,
+              "name": "巨人杀手",
+              "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
+            },
+            {
+              "id": 1004,
+              "name": "回归基本功",
+              "description": "你的终极技能已被封印。获得技能伤害、治疗效果、护盾，和技能急速。"
             },
             {
               "id": 1062,
@@ -341,14 +351,19 @@
               "description": "立刻获得一个无用大棒。"
             },
             {
+              "id": 1018,
+              "name": "巨像的勇气",
+              "description": "定身或缚地一个敌方英雄后获得护盾值。"
+            },
+            {
+              "id": 1349,
+              "name": "终极唤醒",
+              "description": "在施放你的终极技能后，重置你所有基础技能的冷却时间。(秒冷却时间)"
+            },
+            {
               "id": 1323,
               "name": "残忍",
               "description": "定身或缚地一个敌方英雄时，召唤一颗彗星至敌人上方。彗星会在秒后着陆，在区域内造成魔法伤害。这个效果对每次技能施放和每个目标都有秒冷却时间。"
-            },
-            {
-              "id": 1195,
-              "name": "巨人杀手",
-              "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
             },
             {
               "id": 1154,
@@ -356,36 +371,20 @@
               "description": "任务：参与击杀次。"
             },
             {
-              "id": 1018,
-              "name": "巨像的勇气",
-              "description": "定身或缚地一个敌方英雄后获得护盾值。"
+              "id": 1329,
+              "name": "史上最大雪球",
+              "description": "你的雪球获得技能急速。",
+              "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 1048,
-              "name": "珠光护手",
-              "description": "你的技能可以造成暴击，造成总伤害。获得暴击几率。获得额外暴击几率。",
-              "gameplay": "无论刺客或者法师拿到，都可出 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)，可以增加暴击伤害，比暴击书的性价比高"
-            },
-            {
-              "id": 1332,
-              "name": "不祥契约",
-              "description": "基于已损失生命值，获得法术强度，移动速度和全能吸血。施放技能会消耗你的当前生命值。"
-            },
-            {
-              "id": 1004,
-              "name": "回归基本功",
-              "description": "你的终极技能已被封印。获得技能伤害、治疗效果、护盾，和技能急速。"
+              "id": 1335,
+              "name": "夺金",
+              "description": "用攻击或技能对一个英雄造成伤害时会造成额外魔法伤害，并为你提供金币和持续秒的移动速度(每个英雄有秒冷却时间)。"
             },
             {
               "id": 1088,
               "name": "终极刷新",
               "description": "在施放终极技能后刷新你的终极技能。(秒冷却时间或阵亡时重置)"
-            },
-            {
-              "id": 1329,
-              "name": "史上最大雪球",
-              "description": "你的雪球获得技能急速。",
-              "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             }
           ]
         }

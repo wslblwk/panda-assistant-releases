@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 119,
   "name": "德莱文",
-  "rank": 41,
-  "winRate": 51.28,
+  "rank": 38,
+  "winRate": 51.66,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -97,41 +97,6 @@
               "description": "45移动速度\n4%全能吸血\n杀戮\n参与击杀英雄后获得0.6%全能吸血，可叠加至多10次。"
             }
           ]
-        },
-        {
-          "title": "备选装备",
-          "items": [
-            {
-              "id": 226697,
-              "name": "狂妄",
-              "description": "50攻击力\n18穿甲\n10技能急速\n盛名\n如果一名在过去3秒内曾被你造成过伤害的英雄阵亡，则获得15攻击力，持续到回合结束，或被击杀为止。每当这个效果触发时，【盛名】的攻击力永久提升2。"
-            },
-            {
-              "id": 226699,
-              "name": "电震涡流剑",
-              "description": "60攻击力\n20穿甲\n20技能急速\n通电\n用技能对一名敌人造成伤害会触发盈能(充能完毕时)。\n苍穹\n你的盈能攻击造成相当于0%目标当前生命值的额外物理伤害，并为你提供持续4秒的0穿甲。"
-            },
-            {
-              "id": 226333,
-              "name": "死亡之舞",
-              "description": "60攻击力\n10技能急速\n45护甲\n无视痛苦\n所受的伤害会以流血形式持续扣除。\n蔑视：\n参与击杀英雄后会净化无视痛苦的剩余伤害，并持续回复生命值。"
-            },
-            {
-              "id": 223036,
-              "name": "多米尼克领主的致意",
-              "description": "45攻击力\n40%护甲穿透\n25%暴击几率"
-            },
-            {
-              "id": 223031,
-              "name": "无尽之刃",
-              "description": "75攻击力\n25%暴击几率\n30%暴击伤害"
-            },
-            {
-              "id": 223008,
-              "name": "暴食胫甲",
-              "description": "45移动速度\n4%全能吸血\n杀戮\n参与击杀英雄后获得0.6%全能吸血，可叠加至多10次。"
-            }
-          ]
         }
       ],
       "augments": [
@@ -157,6 +122,12 @@
               "highlighted": true
             },
             {
+              "id": 3063,
+              "name": "溺水之赠礼",
+              "description": "额外生命值转化为穿甲。获得穿甲。",
+              "gameplay": "如果刺客拿到，比如劫、男刀等，可出以下装备，穿甲属性拉满：\n\n![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:朔极之矛](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223161.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:焚天](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226610.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:霸王血铠](https://cdn.cchappy.top/hks/assets/hextech-aram/items/447111.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:黑色切割者](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223071.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:公理圆弧](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226696.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
+            },
+            {
               "id": 1080,
               "name": "会心防御",
               "description": "你可以使用你的暴击几率(最大几率)来进行会心防御，使你有一定几率来使所受伤害降低。获得暴击几率。"
@@ -167,10 +138,9 @@
               "description": "获得全能吸血。"
             },
             {
-              "id": 3063,
-              "name": "溺水之赠礼",
-              "description": "额外生命值转化为穿甲。获得穿甲。",
-              "gameplay": "如果刺客拿到，比如劫、男刀等，可出以下装备，穿甲属性拉满：\n\n![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:朔极之矛](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223161.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:焚天](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226610.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:霸王血铠](https://cdn.cchappy.top/hks/assets/hextech-aram/items/447111.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:黑色切割者](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223071.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:公理圆弧](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226696.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
+              "id": 2009,
+              "name": "狂热者",
+              "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。"
             },
             {
               "id": 1320,
@@ -178,9 +148,9 @@
               "description": "使用【收集者】的被动处决敌人时的处决阈值提升，并且提供额外金币。"
             },
             {
-              "id": 1022,
-              "name": "灵巧",
-              "description": "获得攻击速度。"
+              "id": 1026,
+              "name": "唯快不破",
+              "description": "你每比目标多10移动速度，则对其多造成额外伤害。"
             },
             {
               "id": 1305,
@@ -188,24 +158,14 @@
               "description": "获得移动速度和减速抗性。"
             },
             {
-              "id": 2009,
-              "name": "狂热者",
-              "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。"
+              "id": 1022,
+              "name": "灵巧",
+              "description": "获得攻击速度。"
             },
             {
-              "id": 1026,
-              "name": "唯快不破",
-              "description": "你每比目标多10移动速度，则对其多造成额外伤害。"
-            },
-            {
-              "id": 2125,
-              "name": "前进时间到",
-              "description": "激活【技能】会在其持续期间为你提供移动速度。"
-            },
-            {
-              "id": 2026,
-              "name": "杀意翻涌",
-              "description": "在朝着低生命值的敌人时，获得额外移动速度。"
+              "id": 1105,
+              "name": "家园卫士",
+              "description": "获得移动速度，在受到伤害后失效秒。"
             },
             {
               "id": 2127,
@@ -213,9 +173,14 @@
               "description": "使你的装备和强化符文伤害提升。"
             },
             {
-              "id": 1347,
-              "name": "吵闹鬼",
-              "description": "获得【吵闹鬼】召唤师技能。"
+              "id": 2026,
+              "name": "杀意翻涌",
+              "description": "在朝着低生命值的敌人时，获得额外移动速度。"
+            },
+            {
+              "id": 2125,
+              "name": "前进时间到",
+              "description": "激活【技能】会在其持续期间为你提供移动速度。"
             },
             {
               "id": 1170,
@@ -286,14 +251,10 @@
               "description": "获得攻击距离。"
             },
             {
-              "id": 1322,
-              "name": "罪恶快感",
-              "description": "参与击杀后，获得持续秒的移动速度和攻击速度。"
-            },
-            {
-              "id": 1336,
-              "name": "升级：无尽之刃",
-              "description": "获得 暴击几率和500金币。装备【无尽之刃】后，你的暴击会随机造成额外暴击伤害，最高可至你暴击几率的。"
+              "id": 2096,
+              "name": "小小的额外帮助",
+              "tip": "W",
+              "description": "在你的技能持续期间获得攻击距离和攻击速度。"
             },
             {
               "id": 3086,
@@ -301,20 +262,24 @@
               "description": "每过一段时间，你的下一个命中敌方英雄的技能会发射一个会爆炸的小蜜蜂巢穴，在一段短时间里造成魔法伤害和减速。小蜜蜂附带攻击特效。"
             },
             {
+              "id": 1336,
+              "name": "升级：无尽之刃",
+              "description": "获得 暴击几率和500金币。装备【无尽之刃】后，你的暴击会随机造成额外暴击伤害，最高可至你暴击几率的。"
+            },
+            {
+              "id": 1322,
+              "name": "罪恶快感",
+              "description": "参与击杀后，获得持续秒的移动速度和攻击速度。"
+            },
+            {
               "id": 1211,
               "name": "杀戮时间到了",
               "description": "在施放你的终极技能后，将所有敌人打上死亡标记。这个标记会将对其造成的伤害储存起来，然后在秒后引爆，造成已储存的伤害(秒冷却时间)。"
             },
             {
-              "id": 1047,
-              "name": "关键暴击",
-              "description": "获得暴击几率。"
-            },
-            {
-              "id": 2096,
-              "name": "小小的额外帮助",
-              "tip": "W",
-              "description": "在你的技能持续期间获得攻击距离和攻击速度。"
+              "id": 1084,
+              "name": "穿针引线",
+              "description": "获得护甲穿透和法术穿透。"
             }
           ]
         },
@@ -325,7 +290,7 @@
               "id": 1134,
               "name": "亮出你的剑",
               "description": "变为近战状态，并且获得攻击力、生命值、攻击速度、生命偷取和移动速度 (每个属性都基于舍弃的攻击距离而进一步提升)。",
-              "gameplay": "默认出： ![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) \n\n如果开局就来，直接第一件出 ![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 后面4 、5件补 ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n3、4个符文才来的话，就补个 ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
+              "gameplay": "![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:收集者](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226676.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) \n\n亮剑开局来直接出狂妄，后面来的话就不要出了，直接补死舞",
               "highlighted": true
             },
             {
@@ -364,9 +329,14 @@
               "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
             },
             {
-              "id": 1225,
-              "name": "双刀流",
-              "description": "在攻击时，发射一根次级弩箭，造成效能削减的附带。获得总攻击速度。"
+              "id": 1389,
+              "name": "男爵之手",
+              "description": "获得适应之力。附近友方小兵都获得极大增强。"
+            },
+            {
+              "id": 1154,
+              "name": "海牛阿福的勇士",
+              "description": "任务：参与击杀次。"
             },
             {
               "id": 1195,
@@ -374,9 +344,9 @@
               "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
             },
             {
-              "id": 1389,
-              "name": "男爵之手",
-              "description": "获得适应之力。附近友方小兵都获得极大增强。"
+              "id": 3079,
+              "name": "死之舞",
+              "description": "将一个召唤师技能替换为与死亡共舞一曲。与死亡共舞一曲：向前闪烁并进入不可被击杀状态。在秒内参与击杀一个英雄，否则你会直接阵亡。"
             },
             {
               "id": 1335,
@@ -384,24 +354,19 @@
               "description": "用攻击或技能对一个英雄造成伤害时会造成额外魔法伤害，并为你提供金币和持续秒的移动速度(每个英雄有秒冷却时间)。"
             },
             {
-              "id": 3079,
-              "name": "死之舞",
-              "description": "将一个召唤师技能替换为与死亡共舞一曲。与死亡共舞一曲：向前闪烁并进入不可被击杀状态。在秒内参与击杀一个英雄，否则你会直接阵亡。"
+              "id": 1225,
+              "name": "双刀流",
+              "description": "在攻击时，发射一根次级弩箭，造成效能削减的附带。获得总攻击速度。"
+            },
+            {
+              "id": 1062,
+              "name": "全能龙魂",
+              "description": "获得3个随机龙魂。"
             },
             {
               "id": 1115,
               "name": "最万用的瞄准镜",
               "description": "获得攻击距离，如果你是远程英雄则降低至攻击距离。"
-            },
-            {
-              "id": 1088,
-              "name": "终极刷新",
-              "description": "在施放终极技能后刷新你的终极技能。(秒冷却时间或阵亡时重置)"
-            },
-            {
-              "id": 1154,
-              "name": "海牛阿福的勇士",
-              "description": "任务：参与击杀次。"
             },
             {
               "id": 1344,
