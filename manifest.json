@@ -2,8 +2,8 @@
   "schema": 1,
   "source": "CCHAPPY",
   "sourceVersion": "16.17.1",
-  "importedOn": "2026-11-26",
-  "generatedAt": "2026-11-26T02:36:12.619Z",
+  "importedOn": "2026-11-27",
+  "generatedAt": "2026-11-27T02:35:45.907Z",
   "guides": {
     "total": 28,
     "updatedAt": "2026-11-25 14:31:01"
@@ -81,9 +81,9 @@
     },
     "11": {
       "file": "heroes/11.json",
-      "sha256": "814297f5531ddfd044f6437ef68dc84904bb3ae44a3d874a346007ac140fe8c4",
-      "bytes": 28417,
-      "updatedAt": "2026-10-29",
+      "sha256": "e49c5797c8a980e3474fce8c50147e7503775f24391fbf138fc6c0deb8a7fbce",
+      "bytes": 25986,
+      "updatedAt": "2026-11-26",
       "guideCount": 1
     },
     "12": {
@@ -277,9 +277,9 @@
     },
     "39": {
       "file": "heroes/39.json",
-      "sha256": "507e81b3163bda24fcba3b88454a8e65b0318ffa9da304db4600e6217ef462a0",
-      "bytes": 18205,
-      "updatedAt": "2026-11-10",
+      "sha256": "25d6db5ee90da9c7190eba28c54d47c0843682c97877c181346122e356462f99",
+      "bytes": 23670,
+      "updatedAt": "2026-11-27",
       "guideCount": 0
     },
     "40": {
@@ -662,9 +662,9 @@
     },
     "112": {
       "file": "heroes/112.json",
-      "sha256": "b2c0290136ed0e447bc485d169e33ac8266e8480b64b89274988b5049635f0ee",
-      "bytes": 21480,
-      "updatedAt": "2026-10-23",
+      "sha256": "d4405a0240a8fbb583cbdbe08296a02eead2027d94e1b58de1764477a0796c14",
+      "bytes": 19467,
+      "updatedAt": "2026-11-26",
       "guideCount": 1
     },
     "113": {
@@ -704,9 +704,9 @@
     },
     "120": {
       "file": "heroes/120.json",
-      "sha256": "031927ca24c094b1d4d6b47fa952d1756884c2541d71e7adeb3aaa6b69ac73a8",
-      "bytes": 23532,
-      "updatedAt": "2026-11-13",
+      "sha256": "c58640ee48e390714266c0ce3b86ff0afade14cc950a986dd2ea1c83c6d7823f",
+      "bytes": 20281,
+      "updatedAt": "2026-11-26",
       "guideCount": 0
     },
     "121": {
@@ -956,9 +956,9 @@
     },
     "254": {
       "file": "heroes/254.json",
-      "sha256": "863c1270f55f8f1b0f897bcf0c5a0fc252883b6659e9413bb8ee5d9f02f87d7b",
-      "bytes": 23494,
-      "updatedAt": "2026-10-23",
+      "sha256": "c7e655a23be36d891941209de6893b0f338b6ea950ccbb327c4d3c87c3bb685a",
+      "bytes": 25265,
+      "updatedAt": "2026-11-27",
       "guideCount": 1
     },
     "266": {
