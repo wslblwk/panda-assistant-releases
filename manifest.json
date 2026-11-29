@@ -2,8 +2,8 @@
   "schema": 1,
   "source": "CCHAPPY",
   "sourceVersion": "16.17.1",
-  "importedOn": "2026-11-28",
-  "generatedAt": "2026-11-28T02:26:40.048Z",
+  "importedOn": "2026-11-29",
+  "generatedAt": "2026-11-29T00:59:25.784Z",
   "guides": {
     "total": 29,
     "updatedAt": "2026-11-28 00:26:45"
@@ -1225,5 +1225,10 @@
     "file": "playstyles.json",
     "sha256": "809794a0bebbb157a924a5298079734f5dc1efa93b667e8ee7d227eea159c548",
     "bytes": 159558
+  },
+  "augments": {
+    "file": "augments.json",
+    "sha256": "9b13e2004b2869689437f7065dab76622b88ab95c361cec9ef90c4097b08cd09",
+    "bytes": 11631
   }
 }
