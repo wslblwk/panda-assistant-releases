@@ -3,7 +3,7 @@
   "id": 777,
   "name": "永恩",
   "rank": 17,
-  "winRate": 52.76,
+  "winRate": 52.9,
   "tier": "T1",
   "balanceAdjustments": [
     {
@@ -160,14 +160,14 @@
               "description": "获得攻击速度。"
             },
             {
-              "id": 3134,
-              "name": "孤勇者",
-              "description": "附近每有一个敌方英雄，你就会获得攻击速度、护甲和魔法抗性。"
-            },
-            {
               "id": 3025,
               "name": "音之屏障",
               "description": "为一名友军提供护盾时，会在秒内提供持续衰减的移动速度和幽灵状态。"
+            },
+            {
+              "id": 3134,
+              "name": "孤勇者",
+              "description": "附近每有一个敌方英雄，你就会获得攻击速度、护甲和魔法抗性。"
             },
             {
               "id": 2127,
@@ -175,14 +175,14 @@
               "description": "使你的装备和强化符文伤害提升。"
             },
             {
+              "id": 1028,
+              "name": "侵蚀",
+              "description": "对敌人造成伤害时会施加一层持续秒的护甲和魔法抗性击碎效果，至多在层时击碎。"
+            },
+            {
               "id": 3264,
               "name": "秘术卫士",
               "description": "获得20魔法抗性，然后额外魔法抗性提高25%。"
-            },
-            {
-              "id": 1060,
-              "name": "海洋龙魂",
-              "description": "获得【海洋龙魂】，在对敌方英雄造成伤害后提供高额的生命和法力回复。"
             }
           ]
         },
@@ -193,6 +193,16 @@
               "id": 3081,
               "name": "命运之武器",
               "description": "你的第一件传说级装备成为命运之武器，属性基于参与击杀英雄数提升。",
+              "exclusiveItems": [
+                {
+                  "id": 3153,
+                  "name": "破败王者之刃"
+                },
+                {
+                  "id": 2517,
+                  "name": "无穷饥渴"
+                }
+              ],
               "gameplay": "**第一件传说装备推荐**  (小技巧：7级前先不要买成装，看是否有命运之武器)\n\n命运武器削弱后，穿透装备性价比不高了，以下为最新出装\n\n刺客和战士： ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\nADC：攻速流  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  暴击流 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)或者 ![装备:育恩塔尔荒野箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3032.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) \n\n法师： ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)或者 ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n坦克： ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:败魔](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)   根据对面阵容灵活选择\n\n软辅： ![装备:黎明核心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6621.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n一些双修比如卡特、武器、天使等： ![装备:海克斯科技枪刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3146.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
               "highlighted": true
             },
@@ -238,11 +248,6 @@
               "description": "你的冲刺、跳跃、闪烁或传送类技能会为你提供护甲和魔法抗性，这个效果至多可叠加至层(至多提供双抗)。每秒重置。"
             },
             {
-              "id": 1375,
-              "name": "吞噬灵魂",
-              "description": "定身一个敌方英雄时会提供最大生命值。"
-            },
-            {
               "id": 3132,
               "name": "王冠之重",
               "description": "获得攻击力、法术强度和攻击速度，但移动速度降低。每次参与击杀都会获得一层【背负】以提升该效果。阵亡时失去一半层数"
@@ -253,14 +258,14 @@
               "description": "受到伤害导致你的生命值低于时，会释放一道冲击波，对附近敌人造成伤害并将其击退，同时为你周围大范围区域内的所有友方英雄回复生命值。"
             },
             {
+              "id": 1375,
+              "name": "吞噬灵魂",
+              "description": "定身一个敌方英雄时会提供最大生命值。"
+            },
+            {
               "id": 1038,
               "name": "有始有终",
               "description": "获得先攻和黑暗收割基石符文。先攻：当你率先进入英雄战斗后，在秒内可以造成额外伤害，并且基于造成的伤害获得金币。黑暗收割：伤害一名低生命值的英雄时会造成自适应伤害并从该猎物身上收割灵魂。"
-            },
-            {
-              "id": 3086,
-              "name": "小蜜蜂！！！",
-              "description": "每过一段时间，你的下一个命中敌方英雄的技能会发射一个会爆炸的小蜜蜂巢穴，在一段短时间里造成魔法伤害和减速。小蜜蜂附带攻击特效。"
             },
             {
               "id": 1336,
@@ -268,9 +273,9 @@
               "description": "获得 暴击几率和500金币。装备【无尽之刃】后，你的暴击会随机造成额外暴击伤害，最高可至你暴击几率的。"
             },
             {
-              "id": 1092,
-              "name": "易损",
-              "description": "你的装备效果和持续伤害效果可以暴击来造成额外伤害。获得暴击几率。"
+              "id": 3086,
+              "name": "小蜜蜂！！！",
+              "description": "每过一段时间，你的下一个命中敌方英雄的技能会发射一个会爆炸的小蜜蜂巢穴，在一段短时间里造成魔法伤害和减速。小蜜蜂附带攻击特效。"
             },
             {
               "id": 1328,
@@ -278,9 +283,14 @@
               "description": "获得暴击几率。你的普攻在暴击时获得可叠加的攻击速度。(至多至层)"
             },
             {
-              "id": 1116,
-              "name": "闪现向前",
-              "description": "你的闪现有层充能，并且冷却时间为秒。层数拥有秒充能时间。"
+              "id": 1092,
+              "name": "易损",
+              "description": "你的装备效果和持续伤害效果可以暴击来造成额外伤害。获得暴击几率。"
+            },
+            {
+              "id": 1047,
+              "name": "关键暴击",
+              "description": "获得暴击几率。"
             }
           ]
         },
@@ -313,11 +323,6 @@
               "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
             },
             {
-              "id": 1310,
-              "name": "小丑学院",
-              "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。"
-            },
-            {
               "id": 1389,
               "name": "男爵之手",
               "description": "获得适应之力。附近友方小兵都获得极大增强。",
@@ -329,14 +334,14 @@
               "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
             },
             {
+              "id": 1310,
+              "name": "小丑学院",
+              "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。"
+            },
+            {
               "id": 1001,
               "name": "泰坦的坚决",
               "description": "在承受或造成伤害时获得层数。每层，获得适应之力、护甲、魔法抗性、体型和韧性。"
-            },
-            {
-              "id": 2098,
-              "name": "吃过路兵",
-              "description": "周期性地识别出敌方英雄身上的破绽。 用攻击或技能命中它们时，会造成最大生命值真实伤害、回复生命值并提供移动速度。这些效果可以叠加。"
             },
             {
               "id": 1018,
@@ -349,14 +354,19 @@
               "description": "用攻击或技能伤害敌方英雄时会提供层数。在满层时，你在阵亡时会进行强化复活。"
             },
             {
+              "id": 2098,
+              "name": "吃过路兵",
+              "description": "周期性地识别出敌方英雄身上的破绽。 用攻击或技能命中它们时，会造成最大生命值真实伤害、回复生命值并提供移动速度。这些效果可以叠加。"
+            },
+            {
               "id": 1062,
               "name": "全能龙魂",
               "description": "获得3个随机龙魂。"
             },
             {
-              "id": 1041,
-              "name": "歌利亚巨人",
-              "description": "体型变大，获得生命值和适应之力。"
+              "id": 1344,
+              "name": "最终形态",
+              "description": "在施放你的终极技能时，获得持续秒的最大生命值护盾、全能吸血和额外移动速度。(秒冷却时间)"
             },
             {
               "id": 1048,
@@ -365,15 +375,14 @@
               "gameplay": "无论刺客或者法师拿到，都可出 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)，可以增加暴击伤害，比暴击书的性价比高"
             },
             {
-              "id": 1344,
-              "name": "最终形态",
-              "description": "在施放你的终极技能时，获得持续秒的最大生命值护盾、全能吸血和额外移动速度。(秒冷却时间)"
+              "id": 1041,
+              "name": "歌利亚巨人",
+              "description": "体型变大，获得生命值和适应之力。"
             },
             {
-              "id": 1329,
-              "name": "史上最大雪球",
-              "description": "你的雪球获得技能急速。",
-              "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
+              "id": 1154,
+              "name": "海牛阿福的勇士",
+              "description": "任务：参与击杀次。"
             }
           ]
         }

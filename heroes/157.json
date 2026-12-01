@@ -3,7 +3,7 @@
   "id": 157,
   "name": "亚索",
   "rank": 1,
-  "winRate": 58.11,
+  "winRate": 58.23,
   "tier": "T1",
   "balanceAdjustments": [
     {
@@ -69,49 +69,49 @@
           "title": "常规出装",
           "items": [
             {
-              "id": 3430,
+              "id": 123430,
               "name": "毁坏仪式",
-              "description": "50法术强度\n15技能急速\n25%暴击几率\n怒火与破坏\n在施放技能时，获得持续6秒的2.5%暴击几率，最多可叠加至20%。\n打捞残骸\n你的技能有几率(等同于你的暴击几率)给你或你的目标友军提供持续3秒的0护盾值。"
+              "description": "55法术强度\n10技能急速\n25%暴击几率\n4%移动速度\n怒火与破坏\n在施放技能时，获得持续6秒的 2.5%暴击几率，最多可叠加至 20%。\n打捞残骸\n你的技能有几率(等同于你的暴击几率)给你或你的目标友军提供持续3秒的0护盾值。"
             },
             {
-              "id": 223046,
+              "id": 3046,
               "name": "幻影之舞",
-              "description": "65%攻击速度\n10%移动速度\n25%暴击几率\n幽影华尔兹变为幽灵状态。",
+              "description": "65%攻击速度\n25%暴击几率\n10%移动速度\n幽影华尔兹变为幽灵状态。",
               "replacement": {
-                "id": 223032,
+                "id": 3032,
                 "name": "育恩塔尔荒野箭",
-                "description": "45攻击力\n45%攻击速度\n0%暴击几率\n熟能生巧\n攻击时，永久获得暴击几率，至多至25%。\n疾风骤雨\n攻击一个敌方英雄时，获得持续6秒的30%攻击速度(30秒冷却时间)。\n攻击可使这个冷却时间缩短1秒，这个缩减值会在暴击时提升至2秒。"
+                "description": "50攻击力\n45%攻击速度\n0%暴击几率\n熟能生巧\n攻击时，永久获得暴击几率，至多至25%。\n疾风骤雨\n攻击一个敌方英雄时，获得持续6秒的30%攻击速度(30秒冷却时间)。\n攻击可使这个冷却时间缩短1秒，这个缩减值会在暴击时提升至2秒。"
               }
             },
             {
-              "id": 226333,
+              "id": 6333,
               "name": "死亡之舞",
-              "description": "60攻击力\n10技能急速\n45护甲\n无视痛苦\n所受的伤害会以流血形式持续扣除。\n蔑视：\n参与击杀英雄后会净化无视痛苦的剩余伤害，并持续回复生命值。"
+              "description": "60攻击力\n50护甲\n15技能急速\n无视痛苦\n所受的一部分伤害会以流血形式在3秒里持续扣除。\n蔑视\n如果一名在过去3秒内曾被你造成过伤害的英雄阵亡，会净化无视痛苦的剩余伤害，并在2秒里持续为你回复生命值。"
             },
             {
-              "id": 223031,
+              "id": 3031,
               "name": "无尽之刃",
               "description": "75攻击力\n25%暴击几率\n30%暴击伤害"
             },
             {
-              "id": 226665,
+              "id": 6665,
               "name": "千变者贾修",
-              "description": "350生命值\n35护甲\n35魔法抗性\n虚空生物的复原力\n在与英雄战斗5秒后，使你的额外护甲和魔法抗性提升40%，持续到战斗结束为止。",
+              "description": "350生命值\n45护甲\n45魔法抗性\n虚空生物的复原力\n在与英雄战斗5秒后，使你的额外护甲和魔法抗性提升30%，持续到战斗结束为止。",
               "replacement": {
-                "id": 223065,
+                "id": 3065,
                 "name": "振奋盔甲",
-                "description": "300生命值\n40魔法抗性\n10技能急速\n无拘活力\n使你所受的全部治疗和护盾的效果提升30%。"
+                "description": "400生命值\n50魔法抗性\n10技能急速\n100%基础生命回复\n无拘活力\n你身上的治疗和护盾效果提升25%。"
               }
             },
             {
-              "id": 223006,
+              "id": 3006,
               "name": "狂战士胫甲",
               "tip": "可提前出，后期换水银鞋",
-              "description": "35%攻击速度\n55移动速度",
+              "description": "30%攻击速度\n45移动速度",
               "replacement": {
-                "id": 223111,
+                "id": 3111,
                 "name": "水银之靴",
-                "description": "30魔法抗性\n30移动速度\n30%韧性"
+                "description": "20魔法抗性\n45移动速度\n30%韧性"
               }
             }
           ]
@@ -161,14 +161,15 @@
               "description": "当你获得护盾时，获得适应之力，持续秒。(秒冷却时间)"
             },
             {
-              "id": 1136,
-              "name": "扇巴掌",
-              "description": "每当你定身或缚地一个敌人时，获得一层可叠加的适应之力。阵亡时损失层数。"
-            },
-            {
               "id": 1007,
               "name": "大力",
               "description": "获得 攻击力。"
+            },
+            {
+              "id": 1136,
+              "name": "扇巴掌",
+              "description": "每当你定身或缚地一个敌人时，获得一层可叠加的适应之力。阵亡时损失层数。",
+              "highlighted": true
             },
             {
               "id": 2157,
@@ -186,9 +187,9 @@
               "description": "获得移动速度和减速抗性。"
             },
             {
-              "id": 2127,
-              "name": "大师铸就",
-              "description": "使你的装备和强化符文伤害提升。"
+              "id": 1022,
+              "name": "灵巧",
+              "description": "获得攻击速度。"
             },
             {
               "id": 2073,
@@ -196,14 +197,14 @@
               "description": "用技能伤害敌方英雄时会治疗你。"
             },
             {
-              "id": 1022,
-              "name": "灵巧",
-              "description": "获得攻击速度。"
-            },
-            {
               "id": 3264,
               "name": "秘术卫士",
               "description": "获得20魔法抗性，然后额外魔法抗性提高25%。"
+            },
+            {
+              "id": 2127,
+              "name": "大师铸就",
+              "description": "使你的装备和强化符文伤害提升。"
             }
           ]
         },
@@ -234,15 +235,15 @@
               "description": "你的第一件传说级装备成为命运之武器，属性基于参与击杀英雄数提升。",
               "exclusiveItems": [
                 {
-                  "id": 222517,
+                  "id": 2517,
                   "name": "无穷饥渴"
                 },
                 {
-                  "id": 223036,
-                  "name": "多米尼克领主的致意"
+                  "id": 3153,
+                  "name": "破败王者之刃"
                 }
               ],
-              "gameplay": "**第一件传说装备推荐**  (小技巧：7级前先不要买成装，看是否有命运之武器)\n\n命运武器削弱后，穿透装备性价比不高了，以下为最新出装\n\n刺客和战士： ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\nADC：攻速流  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  暴击流 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n法师： ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)或者 ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n坦克： ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:败魔](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)   根据对面阵容灵活选择\n\n软辅： ![装备:黎明核心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226621.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
+              "gameplay": "**第一件传说装备推荐**  (小技巧：7级前先不要买成装，看是否有命运之武器)\n\n命运武器削弱后，穿透装备性价比不高了，以下为最新出装\n\n刺客和战士： ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\nADC：攻速流  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  暴击流 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)或者 ![装备:育恩塔尔荒野箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3032.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) \n\n法师： ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)或者 ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n坦克： ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:败魔](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)   根据对面阵容灵活选择\n\n软辅： ![装备:黎明核心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6621.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n一些双修比如卡特、武器、天使等： ![装备:海克斯科技枪刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3146.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
               "highlighted": true
             },
             {
@@ -261,12 +262,7 @@
               "id": 2083,
               "name": "牙仙子",
               "description": "爆裂敌人会掉落牙齿。拾取牙齿会提供给你永久的穿甲和法术穿透。",
-              "gameplay": "**法师英雄出装：**![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:法师之靴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223020.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:中娅沙漏](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223157.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**刺客英雄出装：**  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:公理圆弧](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226696.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n**战士英雄出装：**![装备:星蚀](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226692.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:公理圆弧](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226696.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:朔极之矛](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223161.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**ADC出装：** ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:收集者](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226676.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:公理圆弧](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226696.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:暴食胫甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223008.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
-            },
-            {
-              "id": 3132,
-              "name": "王冠之重",
-              "description": "获得攻击力、法术强度和攻击速度，但移动速度降低。每次参与击杀都会获得一层【背负】以提升该效果。阵亡时失去一半层数"
+              "gameplay": "开局牙仙子，下面出装能最大程度的触发牙仙子\n\n**法师英雄出装：** ![装备:守护者法球](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3112.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**物理英雄出装：**  ![装备:守护者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3177.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
               "id": 3039,
@@ -274,14 +270,9 @@
               "description": "受到伤害导致你的生命值低于时，会释放一道冲击波，对附近敌人造成伤害并将其击退，同时为你周围大范围区域内的所有友方英雄回复生命值。"
             },
             {
-              "id": 2119,
-              "name": "过量延伸者",
-              "description": "回城并进入到你的加农炮发射器。它的距离、飞行速度和伤害已经得到显著提升。"
-            },
-            {
-              "id": 1116,
-              "name": "闪现向前",
-              "description": "你的闪现有层充能，并且冷却时间为秒。层数拥有秒充能时间。"
+              "id": 3132,
+              "name": "王冠之重",
+              "description": "获得攻击力、法术强度和攻击速度，但移动速度降低。每次参与击杀都会获得一层【背负】以提升该效果。阵亡时失去一半层数"
             },
             {
               "id": 1375,
@@ -289,14 +280,14 @@
               "description": "定身一个敌方英雄时会提供最大生命值。"
             },
             {
-              "id": 1336,
-              "name": "升级：无尽之刃",
-              "description": "获得 暴击几率和500金币。装备【无尽之刃】后，你的暴击会随机造成额外暴击伤害，最高可至你暴击几率的。"
+              "id": 1116,
+              "name": "闪现向前",
+              "description": "你的闪现有层充能，并且冷却时间为秒。层数拥有秒充能时间。"
             },
             {
-              "id": 3086,
-              "name": "小蜜蜂！！！",
-              "description": "每过一段时间，你的下一个命中敌方英雄的技能会发射一个会爆炸的小蜜蜂巢穴，在一段短时间里造成魔法伤害和减速。小蜜蜂附带攻击特效。"
+              "id": 2119,
+              "name": "过量延伸者",
+              "description": "回城并进入到你的加农炮发射器。它的距离、飞行速度和伤害已经得到显著提升。"
             },
             {
               "id": 1038,
@@ -304,9 +295,19 @@
               "description": "获得先攻和黑暗收割基石符文。先攻：当你率先进入英雄战斗后，在秒内可以造成额外伤害，并且基于造成的伤害获得金币。黑暗收割：伤害一名低生命值的英雄时会造成自适应伤害并从该猎物身上收割灵魂。"
             },
             {
-              "id": 1322,
-              "name": "罪恶快感",
-              "description": "参与击杀后，获得持续秒的移动速度和攻击速度。"
+              "id": 1336,
+              "name": "升级：无尽之刃",
+              "description": "获得 暴击几率和500金币。装备【无尽之刃】后，你的暴击会随机造成额外暴击伤害，最高可至你暴击几率的。"
+            },
+            {
+              "id": 1328,
+              "name": "暴击律动",
+              "description": "获得暴击几率。你的普攻在暴击时获得可叠加的攻击速度。(至多至层)"
+            },
+            {
+              "id": 1047,
+              "name": "关键暴击",
+              "description": "获得暴击几率。"
             }
           ]
         },
@@ -323,30 +324,20 @@
               "id": 1329,
               "name": "史上最大雪球",
               "description": "你的雪球获得技能急速。",
-              "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
+              "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
               "highlighted": true
             },
             {
               "id": 3048,
               "name": "弹跳蜜蜂",
               "description": "施放技能后，你的下一次普攻会弹跳至相距最近的那个敌人。任务：将普攻弹跳至敌方英雄。奖励：每任务等级获得+攻击力和额外一次弹跳",
-              "gameplay": "以下装备都能大幅度增高弹跳蜜蜂的伤害\n\n技能频率快的英雄：亚索、刀妹、剑姬、EZ、永恩等\n\n![装备:三相之力](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223078.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  + 其他核心装备\n\n一刀流秒人类英雄：VN、德莱文、船长、小丑等\n\n![装备:夺萃之镰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223508.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:海克斯镜片 C44](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222523.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
+              "gameplay": "以下装备都能大幅度增高弹跳蜜蜂的伤害\n\n技能频率快的英雄：亚索、刀妹、剑姬、EZ、永恩等\n\n![装备:三相之力](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3078.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  + 其他核心装备\n\n一刀流秒人类英雄：VN、德莱文、船长、小丑等\n\n![装备:夺萃之镰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3508.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:海克斯镜片 C44](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2523.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
               "highlighted": true
             },
             {
               "id": 1004,
               "name": "回归基本功",
               "description": "你的终极技能已被封印。获得技能伤害、治疗效果、护盾，和技能急速。"
-            },
-            {
-              "id": 1310,
-              "name": "小丑学院",
-              "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。"
-            },
-            {
-              "id": 1195,
-              "name": "巨人杀手",
-              "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
             },
             {
               "id": 1389,
@@ -358,6 +349,16 @@
               "id": 1001,
               "name": "泰坦的坚决",
               "description": "在承受或造成伤害时获得层数。每层，获得适应之力、护甲、魔法抗性、体型和韧性。"
+            },
+            {
+              "id": 1195,
+              "name": "巨人杀手",
+              "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
+            },
+            {
+              "id": 1310,
+              "name": "小丑学院",
+              "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。"
             },
             {
               "id": 1053,
@@ -390,14 +391,14 @@
               "description": "用攻击或技能伤害敌方英雄时会提供层数。在满层时，你在阵亡时会进行强化复活。"
             },
             {
+              "id": 1335,
+              "name": "夺金",
+              "description": "用攻击或技能对一个英雄造成伤害时会造成额外魔法伤害，并为你提供金币和持续秒的移动速度(每个英雄有秒冷却时间)。"
+            },
+            {
               "id": 1027,
               "name": "大地苏醒",
               "description": "你的冲刺、闪烁或传送类技能会留下一条在秒后爆炸的轨迹。"
-            },
-            {
-              "id": 1344,
-              "name": "最终形态",
-              "description": "在施放你的终极技能时，获得持续秒的最大生命值护盾、全能吸血和额外移动速度。(秒冷却时间)"
             }
           ]
         }
@@ -425,7 +426,8 @@
           "id": 3018,
           "name": "大腕",
           "tip": "攻速装不加攻速Q很慢",
-          "description": "获得暴击伤害和额外攻击力。你的攻击速度转化为暴击伤害。"
+          "description": "获得暴击伤害和额外攻击力。你的攻击速度转化为暴击伤害。",
+          "gameplay": "以下装备能最大程度的提高大腕的伤害：\n![装备:育恩塔尔荒野箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3032.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:猎魔人弩箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2512.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:海克斯注力刚壁](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3073.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
         }
       ]
     }

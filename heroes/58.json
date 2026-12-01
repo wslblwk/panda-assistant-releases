@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 58,
   "name": "雷克顿",
-  "rank": 153,
-  "winRate": 46.17,
+  "rank": 155,
+  "winRate": 46.07,
   "tier": "T5",
   "builds": [
     {
@@ -128,11 +128,6 @@
               "description": "每几秒，自动施放来自你身体的一团粘液，对附近的敌人们造成魔法伤害。如果你命中了一个英雄，则会分泌出一个液团，在你走上去时治疗你。"
             },
             {
-              "id": 1138,
-              "name": "渴血",
-              "description": "获得全能吸血。"
-            },
-            {
               "id": 1305,
               "name": "练腿日",
               "description": "获得移动速度和减速抗性。"
@@ -146,6 +141,11 @@
               "id": 1315,
               "name": "快中求稳",
               "description": "在冲刺或闪烁后，获得持续秒的护盾值。 (秒冷却时间)"
+            },
+            {
+              "id": 1138,
+              "name": "渴血",
+              "description": "获得全能吸血。"
             },
             {
               "id": 1214,
@@ -163,19 +163,19 @@
               "description": "使你的装备和强化符文伤害提升。"
             },
             {
-              "id": 1060,
-              "name": "海洋龙魂",
-              "description": "获得【海洋龙魂】，在对敌方英雄造成伤害后提供高额的生命和法力回复。"
-            },
-            {
               "id": 3121,
               "name": "水果化",
               "description": "参与击杀会引发水果爆炸。水果可回复生命值和法力值。"
             },
             {
-              "id": 1187,
-              "name": "闪光弹",
-              "description": "闪现时引发爆炸，造成伤害和减速。每次阵亡时重置闪现。"
+              "id": 1060,
+              "name": "海洋龙魂",
+              "description": "获得【海洋龙魂】，在对敌方英雄造成伤害后提供高额的生命和法力回复。"
+            },
+            {
+              "id": 2026,
+              "name": "杀意翻涌",
+              "description": "在朝着低生命值的敌人时，获得额外移动速度。"
             }
           ]
         },
@@ -228,29 +228,24 @@
               "description": "获得移动速度，相当于你的技能急速。"
             },
             {
-              "id": 1322,
-              "name": "罪恶快感",
-              "description": "参与击杀后，获得持续秒的移动速度和攻击速度。"
-            },
-            {
               "id": 3131,
               "name": "屹立不倒",
               "description": "基于你的已损失生命值获得攻击速度和生命偷取。"
             },
             {
-              "id": 2119,
-              "name": "过量延伸者",
-              "description": "回城并进入到你的加农炮发射器。它的距离、飞行速度和伤害已经得到显著提升。"
-            },
-            {
-              "id": 1063,
-              "name": "狂徒豪气",
-              "description": "你的冲刺、跳跃、闪烁或传送类技能会为你提供护甲和魔法抗性，这个效果至多可叠加至层(至多提供双抗)。每秒重置。"
+              "id": 1322,
+              "name": "罪恶快感",
+              "description": "参与击杀后，获得持续秒的移动速度和攻击速度。"
             },
             {
               "id": 1068,
               "name": "循环往复",
               "description": "任务：用【技能】命中敌方英雄次奖励：【技能】获得技能急速，基于任务等级，至多至。"
+            },
+            {
+              "id": 1063,
+              "name": "狂徒豪气",
+              "description": "你的冲刺、跳跃、闪烁或传送类技能会为你提供护甲和魔法抗性，这个效果至多可叠加至层(至多提供双抗)。每秒重置。"
             },
             {
               "id": 1373,
@@ -261,12 +256,23 @@
               "id": 1038,
               "name": "有始有终",
               "description": "获得先攻和黑暗收割基石符文。先攻：当你率先进入英雄战斗后，在秒内可以造成额外伤害，并且基于造成的伤害获得金币。黑暗收割：伤害一名低生命值的英雄时会造成自适应伤害并从该猎物身上收割灵魂。"
+            },
+            {
+              "id": 2077,
+              "name": "贪欲束缚",
+              "description": "用你的【技能】定身或缚地敌方英雄时造成额外伤害并对你进行治疗。"
             }
           ]
         },
         {
           "tier": "棱彩",
           "assets": [
+            {
+              "id": 1349,
+              "name": "终极唤醒",
+              "description": "在施放你的终极技能后，重置你所有基础技能的冷却时间。(秒冷却时间)",
+              "highlighted": true
+            },
             {
               "id": 1053,
               "name": "科学狂人",
@@ -294,11 +300,6 @@
               "description": "获得悍勇本色。在你达到S评价等级时，自动使用炼狱扳机。 悍勇本色 - 使用与前一个不同的技能或攻击对敌人造成伤害时，会获得评价等级 (从F到S)。从每评价等级中获得移动速度。 炼狱扳机 - 倾泻出大量的子弹，对附近的敌人们造成物理伤害。"
             },
             {
-              "id": 1349,
-              "name": "终极唤醒",
-              "description": "在施放你的终极技能后，重置你所有基础技能的冷却时间。(秒冷却时间)"
-            },
-            {
               "id": 1041,
               "name": "歌利亚巨人",
               "description": "体型变大，获得生命值和适应之力。"
@@ -314,14 +315,14 @@
               "description": "施放【技能】会获得额外生命值，并在技能持续期间减速附近敌人。每次参与击杀都会永久提升该效果。"
             },
             {
-              "id": 1413,
-              "name": "和我一起困在这里",
-              "description": "使用你的终极技能时会嘲讽附近的敌人们并提供给你持续若干秒的伤害减免。"
-            },
-            {
               "id": 2107,
               "name": "濒死悟道",
               "description": "用攻击或技能伤害敌方英雄时会提供层数。在满层时，你在阵亡时会进行强化复活。"
+            },
+            {
+              "id": 1413,
+              "name": "和我一起困在这里",
+              "description": "使用你的终极技能时会嘲讽附近的敌人们并提供给你持续若干秒的伤害减免。"
             },
             {
               "id": 2098,
@@ -331,18 +332,19 @@
             {
               "id": 1389,
               "name": "男爵之手",
-              "description": "获得适应之力。附近友方小兵都获得极大增强。"
-            },
-            {
-              "id": 1195,
-              "name": "巨人杀手",
-              "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
+              "description": "获得适应之力。附近友方小兵都获得极大增强。",
+              "highlighted": true
             },
             {
               "id": 1329,
               "name": "史上最大雪球",
               "description": "你的雪球获得技能急速。",
               "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
+            },
+            {
+              "id": 1195,
+              "name": "巨人杀手",
+              "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
             }
           ]
         }
