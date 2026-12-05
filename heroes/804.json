@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 804,
   "name": "芸阿娜",
-  "rank": 94,
-  "winRate": 49.17,
+  "rank": 92,
+  "winRate": 49.22,
   "tier": "T5",
   "builds": [
     {
@@ -28,9 +28,14 @@
       ],
       "starting": [
         {
-          "id": 1038,
-          "name": "暴风之剑",
-          "description": "40攻击力"
+          "id": 3177,
+          "name": "守护者之刃",
+          "description": "30攻击力\n150生命值\n15技能急速"
+        },
+        {
+          "id": 1036,
+          "name": "长剑",
+          "description": "10攻击力"
         }
       ],
       "groups": [
@@ -123,19 +128,24 @@
               "description": "攻击特效消耗法力值以造成魔法伤害，这个伤害可以暴击。"
             },
             {
-              "id": 1022,
-              "name": "灵巧",
-              "description": "获得攻击速度。"
-            },
-            {
               "id": 1073,
               "name": "暗影疾奔",
               "description": "在使用一个冲刺、跳跃、闪烁或传送类技能或离开潜行状态之后，获得持续秒的移动速度。"
             },
             {
+              "id": 1022,
+              "name": "灵巧",
+              "description": "获得攻击速度。"
+            },
+            {
               "id": 1170,
               "name": "万用瞄准镜",
               "description": "获得攻击距离。"
+            },
+            {
+              "id": 1097,
+              "name": "巫师式思考",
+              "description": "获得法术强度。"
             },
             {
               "id": 2127,
@@ -156,11 +166,6 @@
               "id": 1320,
               "name": "升级：收集者",
               "description": "使用【收集者】的被动处决敌人时的处决阈值提升，并且提供额外金币。"
-            },
-            {
-              "id": 1097,
-              "name": "巫师式思考",
-              "description": "获得法术强度。"
             }
           ]
         },
@@ -241,19 +246,19 @@
               "description": "获得 暴击几率和500金币。装备【无尽之刃】后，你的暴击会随机造成额外暴击伤害，最高可至你暴击几率的。"
             },
             {
-              "id": 1129,
-              "name": "神射法师",
-              "description": "你的攻击造成相当于你100%法术强度的额外物理伤害。"
-            },
-            {
               "id": 1047,
               "name": "关键暴击",
               "description": "获得暴击几率。"
             },
             {
-              "id": 1036,
-              "name": "火上浇油",
-              "description": "你的攻击还会灼烧敌人，在秒的持续时间里每秒持续造成最大生命值的魔法伤害。灼烧可无限叠加。"
+              "id": 1038,
+              "name": "有始有终",
+              "description": "获得先攻和黑暗收割基石符文。先攻：当你率先进入英雄战斗后，在秒内可以造成额外伤害，并且基于造成的伤害获得金币。黑暗收割：伤害一名低生命值的英雄时会造成自适应伤害并从该猎物身上收割灵魂。"
+            },
+            {
+              "id": 3118,
+              "name": "奥术公理",
+              "description": "在你对一名敌方英雄造成伤害后，如果该英雄在秒内阵亡，则会返还你终极技能的部分总冷却时间。"
             }
           ]
         },
@@ -311,7 +316,8 @@
               "id": 1134,
               "name": "亮出你的剑",
               "description": "变为近战状态，并且获得攻击力、生命值、攻击速度、生命偷取和移动速度 (每个属性都基于舍弃的攻击距离而进一步提升)。",
-              "gameplay": "![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:收集者](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6676.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) \n\n亮剑开局来直接出狂妄，后面来的话就不要出了，直接补死舞"
+              "gameplay": "![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:收集者](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6676.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) \n\n亮剑开局来直接出狂妄，后面来的话就不要出了，直接补死舞",
+              "highlighted": true
             },
             {
               "id": 1081,
@@ -350,14 +356,14 @@
               "description": "将一个召唤师技能替换为与死亡共舞一曲。与死亡共舞一曲：向前闪烁并进入不可被击杀状态。在秒内参与击杀一个英雄，否则你会直接阵亡。"
             },
             {
-              "id": 1389,
-              "name": "男爵之手",
-              "description": "获得适应之力。附近友方小兵都获得极大增强。"
-            },
-            {
               "id": 1332,
               "name": "不祥契约",
               "description": "基于已损失生命值，获得法术强度，移动速度和全能吸血。施放技能会消耗你的当前生命值。"
+            },
+            {
+              "id": 1389,
+              "name": "男爵之手",
+              "description": "获得适应之力。附近友方小兵都获得极大增强。"
             }
           ]
         }
