@@ -2,8 +2,8 @@
   "schema": 1,
   "source": "CCHAPPY",
   "sourceVersion": "16.17.1",
-  "importedOn": "2026-12-15",
-  "generatedAt": "2026-12-15T14:53:28.704Z",
+  "importedOn": "2026-12-16",
+  "generatedAt": "2026-12-16T09:04:05.377Z",
   "guides": {
     "total": 29,
     "updatedAt": "2026-11-28 00:26:45"
@@ -900,9 +900,9 @@
     },
     "233": {
       "file": "heroes/233.json",
-      "sha256": "2df04bd7ca94491e82673b6c999c5e81c799ad1c39db03afa4882d54f9826790",
-      "bytes": 22942,
-      "updatedAt": "2026-11-21",
+      "sha256": "12a680372c7785c2fe9422940d9c17215302f906ab4de0081d604d0d8e1a23d1",
+      "bytes": 33332,
+      "updatedAt": "2026-12-16",
       "guideCount": 0
     },
     "234": {
