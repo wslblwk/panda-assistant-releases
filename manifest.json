@@ -2,8 +2,8 @@
   "schema": 1,
   "source": "CCHAPPY",
   "sourceVersion": "16.17.1",
-  "importedOn": "2026-12-16",
-  "generatedAt": "2026-12-16T09:04:05.377Z",
+  "importedOn": "2026-12-17",
+  "generatedAt": "2026-12-17T01:15:10.841Z",
   "guides": {
     "total": 29,
     "updatedAt": "2026-11-28 00:26:45"
@@ -32,9 +32,9 @@
     },
     "4": {
       "file": "heroes/4.json",
-      "sha256": "f9392add6dc124089b477eb166755c449a16bed03f21e740f058ff768ab04913",
-      "bytes": 18574,
-      "updatedAt": "2026-12-03",
+      "sha256": "1c6b39ab6c2229e3018d3ac5545f49e301525904fbe52d38fbc6632d9d52f322",
+      "bytes": 18273,
+      "updatedAt": "2026-12-16",
       "guideCount": 0
     },
     "5": {
@@ -172,9 +172,9 @@
     },
     "24": {
       "file": "heroes/24.json",
-      "sha256": "50676efd0d5bc4055657bb0315e33dc981bbc63c56358bc83c4ccd17443812de",
-      "bytes": 21989,
-      "updatedAt": "2026-11-10",
+      "sha256": "c5acb818b2574e2aa34c7d4647aa989d84dd9047645de9f117cc1e2fe0b8ca45",
+      "bytes": 19278,
+      "updatedAt": "2026-12-16",
       "guideCount": 0
     },
     "25": {
@@ -676,9 +676,9 @@
     },
     "114": {
       "file": "heroes/114.json",
-      "sha256": "d40f00901be279d4251900d4a94398798103a7b67716329fda338f558d1ae4ff",
-      "bytes": 19214,
-      "updatedAt": "2026-12-03",
+      "sha256": "a0bc57816f7cf86efcc685d9fe1e32e7e4840a6684acbb68566c57770d15cd14",
+      "bytes": 18677,
+      "updatedAt": "2026-12-16",
       "guideCount": 0
     },
     "115": {
@@ -816,9 +816,9 @@
     },
     "157": {
       "file": "heroes/157.json",
-      "sha256": "bf53b377bb6b258cb69bbdcbd4a15c746b35fbc5f165aa1938c2f13e10b76071",
-      "bytes": 23122,
-      "updatedAt": "2026-12-01",
+      "sha256": "39858fdc9f3b77895aefff7f0a306052cc86d4d6a9b5e310a11ba8a71d0ac3e9",
+      "bytes": 23351,
+      "updatedAt": "2026-12-16",
       "guideCount": 0
     },
     "161": {
@@ -851,9 +851,9 @@
     },
     "200": {
       "file": "heroes/200.json",
-      "sha256": "97680d8672607a6edf90ba107bb49e475073f018cd6ce424e9a5d98bae057024",
-      "bytes": 26724,
-      "updatedAt": "2026-11-20",
+      "sha256": "4013a2e437a978086dfb729c7adecac4a9bc50a4a721b70380b6ec25ff745828",
+      "bytes": 26987,
+      "updatedAt": "2026-12-16",
       "guideCount": 1
     },
     "201": {
@@ -893,9 +893,9 @@
     },
     "223": {
       "file": "heroes/223.json",
-      "sha256": "c14959597b7e0b221d85f279ec9832aaf844066963f25b49b669ba8b0cc0d424",
-      "bytes": 22247,
-      "updatedAt": "2026-10-26",
+      "sha256": "760cf431335c92efae3a8ba6ce58cac2f1ff0cbf0a67048cdf549e32e4db3eec",
+      "bytes": 19317,
+      "updatedAt": "2026-12-16",
       "guideCount": 0
     },
     "233": {

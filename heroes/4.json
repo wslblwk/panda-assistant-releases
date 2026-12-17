@@ -3,7 +3,7 @@
   "id": 4,
   "name": "崔斯特",
   "rank": 2,
-  "winRate": 56.83,
+  "winRate": 56.42,
   "tier": "T1",
   "specialMechanisms": [
     {
@@ -31,16 +31,6 @@
           "id": 4,
           "name": "闪现",
           "description": "使你朝着你的指针位置瞬间传送一小段距离。"
-        }
-      ],
-      "pentakill": [
-        {
-          "level": 1,
-          "skill": "Q"
-        },
-        {
-          "level": 18,
-          "skill": "W"
         }
       ],
       "starting": [
@@ -114,21 +104,6 @@
               "description": "获得【海洋龙魂】，在对敌方英雄造成伤害后提供高额的生命和法力回复。"
             },
             {
-              "id": 1318,
-              "name": "升级：中娅",
-              "description": "【中娅沙漏】的冷却时间降低至秒。你现在可以在【中娅沙漏】、【探索者的护臂】或【沃格勒特的巫师帽】主动效果持续期间移动。"
-            },
-            {
-              "id": 2018,
-              "name": "纯粹主义者 - 术师",
-              "description": "获得百分比冷却缩减并将你的所有攻击速度转化为技能急速。"
-            },
-            {
-              "id": 1308,
-              "name": "火狐",
-              "description": "自动施放：每秒，获得移动速度并召唤3道烈焰环绕于你，瞄准距离内相距最近的那个可见英雄并造成自适应伤害。后续命中造成伤害。"
-            },
-            {
               "id": 3059,
               "name": "没法力，没问题",
               "description": "来自你的装备的法力值转化为法术强度。使你的总法术强度提升。"
@@ -139,9 +114,14 @@
               "description": "造成技能伤害时，发射1+个飞弹，每个造成魔法伤害。"
             },
             {
-              "id": 1056,
-              "name": "由心及物",
-              "description": "使你的最大生命值提升，数额相当于你一半的法力值。"
+              "id": 2018,
+              "name": "纯粹主义者 - 术师",
+              "description": "获得百分比冷却缩减并将你的所有攻击速度转化为技能急速。"
+            },
+            {
+              "id": 1318,
+              "name": "升级：中娅",
+              "description": "【中娅沙漏】的冷却时间降低至秒。你现在可以在【中娅沙漏】、【探索者的护臂】或【沃格勒特的巫师帽】主动效果持续期间移动。"
             },
             {
               "id": 1097,
@@ -149,14 +129,24 @@
               "description": "获得法术强度。"
             },
             {
-              "id": 1046,
-              "name": "炼狱龙魂",
-              "description": "你获得炼狱龙魂，使用技能或攻击命中敌人时造成额外伤害。"
-            },
-            {
               "id": 2127,
               "name": "大师铸就",
               "description": "使你的装备和强化符文伤害提升。"
+            },
+            {
+              "id": 1416,
+              "name": "海克斯科技龙魂",
+              "description": "周期性地使你的下一个伤害型技能或攻击触发一道闪电爆裂，连锁穿过敌人以造成伤害和减速。"
+            },
+            {
+              "id": 1056,
+              "name": "由心及物",
+              "description": "使你的最大生命值提升，数额相当于你一半的法力值。"
+            },
+            {
+              "id": 1308,
+              "name": "火狐",
+              "description": "自动施放：每秒，获得移动速度并召唤3道烈焰环绕于你，瞄准距离内相距最近的那个可见英雄并造成自适应伤害。后续命中造成伤害。"
             },
             {
               "id": 1205,
@@ -165,19 +155,19 @@
               "description": "将额外攻击力转化为法术强度，并获得法术强度。"
             },
             {
-              "id": 1416,
-              "name": "海克斯科技龙魂",
-              "description": "周期性地使你的下一个伤害型技能或攻击触发一道闪电爆裂，连锁穿过敌人以造成伤害和减速。"
-            },
-            {
               "id": 2136,
               "name": "可靠武器",
               "description": "用【技能】打击敌方英雄时会铸造一条友谊纽带。"
             },
             {
-              "id": 1057,
-              "name": "山脉龙魂",
-              "description": "你获得山脉龙魂，在脱离战斗之后获得一个持续一小段时间的护盾。"
+              "id": 1028,
+              "name": "侵蚀",
+              "description": "对敌人造成伤害时会施加一层持续秒的护甲和魔法抗性击碎效果，至多在层时击碎。"
+            },
+            {
+              "id": 1046,
+              "name": "炼狱龙魂",
+              "description": "你获得炼狱龙魂，使用技能或攻击命中敌人时造成额外伤害。"
             }
           ]
         },
@@ -200,12 +190,6 @@
               "id": 3081,
               "name": "命运之武器",
               "description": "你的第一件传说级装备成为命运之武器，属性基于参与击杀英雄数提升。",
-              "exclusiveItems": [
-                {
-                  "id": 4646,
-                  "name": "风暴狂涌"
-                }
-              ],
               "gameplay": "**第一件传说装备推荐**  (小技巧：7级前先不要买成装，看是否有命运之武器)\n\n命运武器削弱后，穿透装备性价比不高了，以下为最新出装\n\n刺客和战士： ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 依赖攻速的战士例如亚索、永恩、卡特、大卑也可以出 ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\nADC：攻速流  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  暴击流 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)或者 ![装备:育恩塔尔荒野箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3032.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n法师： ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)或者 ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n坦克： ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:败魔](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)   根据对面阵容灵活选择，特别依赖心之钢的英雄也可出钢 ![装备:心之钢](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3084.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n软辅： ![装备:黎明核心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6621.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n一些双修英雄武器、天使等： ![装备:海克斯科技枪刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3146.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
               "highlighted": true
             },
@@ -238,16 +222,6 @@
               "description": "受到伤害导致你的生命值低于时，会释放一道冲击波，对附近敌人造成伤害并将其击退，同时为你周围大范围区域内的所有友方英雄回复生命值。"
             },
             {
-              "id": 1098,
-              "name": "急急小子",
-              "description": "获得移动速度，相当于你的技能急速。"
-            },
-            {
-              "id": 3150,
-              "name": "升级：风暴狂涌",
-              "description": "风暴狂涌 - 风啸现在总会在一个区域内引爆，基于最大生命值造成魔法伤害。被初段引爆命中的敌方英雄会被风啸标记。获得金币。"
-            },
-            {
               "id": 1373,
               "name": "缩小引擎",
               "description": "参与击杀后会让你变小并且获得技能急速和移动速度。"
@@ -258,9 +232,19 @@
               "description": "在你用技能命中敌人时永久获得法术强度。"
             },
             {
+              "id": 3150,
+              "name": "升级：风暴狂涌",
+              "description": "风暴狂涌 - 风啸现在总会在一个区域内引爆，基于最大生命值造成魔法伤害。被初段引爆命中的敌方英雄会被风啸标记。获得金币。"
+            },
+            {
               "id": 1061,
               "name": "回力OK镖",
               "description": "每秒朝着一个附近的敌人自动施放投掷一个回力镖，对命中的敌人们造成自适应伤害。"
+            },
+            {
+              "id": 1098,
+              "name": "急急小子",
+              "description": "获得移动速度，相当于你的技能急速。"
             },
             {
               "id": 2103,
@@ -270,12 +254,12 @@
             {
               "id": 1068,
               "name": "循环往复",
-              "description": "任务：用【技能】命中敌方英雄次奖励：【技能】获得技能急速，基于任务等级，至多至。"
+              "description": "获得60技能急速。"
             },
             {
-              "id": 1103,
-              "name": "面包和黄油",
-              "description": "你的Q获得技能急速。"
+              "id": 3060,
+              "name": "单曲红人",
+              "description": "每拥有技能急速，【技能】技能的伤害就会提升，但它不再受益于技能急速。"
             }
           ]
         },
@@ -320,24 +304,14 @@
               "description": "立刻获得一个无用大棒。"
             },
             {
-              "id": 1195,
-              "name": "巨人杀手",
-              "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
-            },
-            {
               "id": 1388,
               "name": "无限循环往复",
               "description": "获得技能急速，外加每次参与击杀技能急速。"
             },
             {
-              "id": 1389,
-              "name": "男爵之手",
-              "description": "获得适应之力。附近友方小兵都获得极大增强。"
-            },
-            {
-              "id": 1062,
-              "name": "全能龙魂",
-              "description": "获得3个随机龙魂。"
+              "id": 1195,
+              "name": "巨人杀手",
+              "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
             },
             {
               "id": 1030,
@@ -345,14 +319,14 @@
               "description": "获得相当于法术强度的技能急速。"
             },
             {
-              "id": 1041,
-              "name": "歌利亚巨人",
-              "description": "体型变大，获得生命值和适应之力。"
-            },
-            {
               "id": 1335,
               "name": "夺金",
               "description": "用攻击或技能对一个英雄造成伤害时会造成额外魔法伤害，并为你提供金币和持续秒的移动速度(每个英雄有秒冷却时间)。"
+            },
+            {
+              "id": 1389,
+              "name": "男爵之手",
+              "description": "获得适应之力。附近友方小兵都获得极大增强。"
             },
             {
               "id": 1154,
@@ -360,15 +334,25 @@
               "description": "任务：参与击杀次。"
             },
             {
-              "id": 1332,
-              "name": "不祥契约",
-              "description": "基于已损失生命值，获得法术强度，移动速度和全能吸血。施放技能会消耗你的当前生命值。"
+              "id": 1062,
+              "name": "全能龙魂",
+              "description": "获得3个随机龙魂。"
             },
             {
               "id": 1048,
               "name": "珠光护手",
               "description": "你的技能可以造成暴击，造成总伤害。获得暴击几率。获得额外暴击几率。",
               "gameplay": "无论刺客或者法师拿到，都可出 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)，可以增加暴击伤害，比暴击书的性价比高"
+            },
+            {
+              "id": 1332,
+              "name": "不祥契约",
+              "description": "基于已损失生命值，获得法术强度，移动速度和全能吸血。施放技能会消耗你的当前生命值。"
+            },
+            {
+              "id": 1115,
+              "name": "最万用的瞄准镜",
+              "description": "获得攻击距离，如果你是远程英雄则降低至攻击距离。"
             },
             {
               "id": 1349,
