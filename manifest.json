@@ -2,8 +2,8 @@
   "schema": 1,
   "source": "CCHAPPY",
   "sourceVersion": "16.17.1",
-  "importedOn": "2026-12-19",
-  "generatedAt": "2026-12-18T23:16:44.945Z",
+  "importedOn": "2026-12-20",
+  "generatedAt": "2026-12-19T22:42:47.097Z",
   "guides": {
     "total": 29,
     "updatedAt": "2026-11-28 00:26:45"
@@ -354,9 +354,9 @@
     },
     "54": {
       "file": "heroes/54.json",
-      "sha256": "3e2a02ff344e15b7a517c6af47e93ab0cab3f2960f9abffb299a66183b9c4ed1",
-      "bytes": 32515,
-      "updatedAt": "2026-10-25",
+      "sha256": "5b0af88d8d0085a57c75c16f6da0dc462a45627d115e71b79ec172d6c9bfc00f",
+      "bytes": 22423,
+      "updatedAt": "2026-12-19",
       "guideCount": 1
     },
     "55": {
@@ -676,9 +676,9 @@
     },
     "114": {
       "file": "heroes/114.json",
-      "sha256": "a0bc57816f7cf86efcc685d9fe1e32e7e4840a6684acbb68566c57770d15cd14",
-      "bytes": 18677,
-      "updatedAt": "2026-12-16",
+      "sha256": "8dc879bcd58ab914bcdf3857fda9c84aa6d05ae4bbc253f0253af01167014b1a",
+      "bytes": 19251,
+      "updatedAt": "2026-12-19",
       "guideCount": 0
     },
     "115": {
