@@ -2,9 +2,27 @@
   "schema": 1,
   "id": 33,
   "name": "拉莫斯",
-  "rank": 151,
-  "winRate": 46.7,
+  "rank": 164,
+  "winRate": 45.53,
   "tier": "T5",
+  "fatedWeapons": [
+    {
+      "id": 3075,
+      "name": "荆棘之甲",
+      "description": "150生命值\n75护甲\n荆棘\n在被一次攻击命中后，对攻击者造成魔法伤害，并且如果目标是英雄，还会施加持续3秒的40%重伤效果。",
+      "labels": [
+        "胜率最高"
+      ]
+    },
+    {
+      "id": 3084,
+      "name": "心之钢",
+      "description": "900生命值\n100%基础生命回复\n庞然吞食 每个目标 (0秒)\n如果一个敌方英雄在附近度过了若干秒，那么你的下一次对其打出的攻击会造成70外加你的6%最大生命值的额外物理伤害，并为你提供相当于10%该伤害的最大生命值。\n歌利亚巨人\n每有1000最大生命值，获得3%体型提升，至多至30%。",
+      "labels": [
+        "最多人出"
+      ]
+    }
+  ],
   "builds": [
     {
       "name": "常规出装",
@@ -16,9 +34,9 @@
       ],
       "starting": [
         {
-          "id": 221011,
+          "id": 1011,
           "name": "巨人腰带",
-          "description": "300生命值"
+          "description": "350生命值"
         },
         {
           "id": 1028,
@@ -31,54 +49,34 @@
           "title": "常规出装",
           "items": [
             {
-              "id": 223084,
+              "id": 3084,
               "name": "心之钢",
-              "description": "700生命值\n庞然吞食 每个目标(0秒)\n当附近有一名敌方英雄时，随时间持续充能一次对该英雄的强力攻击。充能攻击会造成额外物理伤害，并为你提供永久最大生命值。\n歌利亚巨人\n获得基于总生命值的体型提升。"
+              "description": "900生命值\n100%基础生命回复\n庞然吞食 每个目标 (0秒)\n如果一个敌方英雄在附近度过了若干秒，那么你的下一次对其打出的攻击会造成70外加你的6%最大生命值的额外物理伤害，并为你提供相当于10%该伤害的最大生命值。\n歌利亚巨人\n每有1000最大生命值，获得3%体型提升，至多至30%。"
             },
             {
-              "id": 226664,
+              "id": 6664,
               "name": "璀璨回响",
-              "description": "450生命值\n40魔法抗性\n10技能急速\n献祭\n承受或造成伤害后，每秒对附近敌人造成魔法伤害，持续3秒。\n荒弃\n击杀一个敌人时，会在其周围造成魔法伤害。"
+              "description": "400生命值\n40魔法抗性\n10技能急速\n100%基础生命回复\n献祭\n承受或造成伤害后，每秒对附近敌人造成魔法伤害，持续3秒。\n荒弃\n击杀一个敌人时，会在其周围造成魔法伤害。"
             },
             {
-              "id": 222502,
+              "id": 2502,
               "name": "无终恨意",
-              "description": "350生命值\n50护甲\n10技能急速\n苦楚\n在与英雄的战斗状态下，每4秒对附近的敌方英雄们造成魔法伤害，并治疗自身相当于250%已造成伤害的生命值。"
+              "description": "400生命值\n50护甲\n15技能急速\n苦楚\n在与英雄的战斗状态下，每4秒对附近的敌方英雄们造成魔法伤害，并治疗自身相当于250%已造成伤害的生命值。"
             },
             {
-              "id": 222525,
+              "id": 2525,
               "name": "原生质护带",
-              "description": "600生命值\n15技能急速\n救主灵刃 (0秒)\n在受到将使你的生命值跌到30%以下的伤害时，获得持续5秒的0最大生命值，然后在此期间持续治疗0生命值。在回复生命值状态下，你获得15%体型增长、10%移动速度、以及25%韧性。"
+              "description": "600生命值\n20技能急速\n救主灵刃 (0秒)\n在受到将使你的生命值跌到30%以下的伤害时，获得持续5秒的0最大生命值，然后在此期间持续治疗0生命值。在回复生命值状态下，你获得15%体型增长、10%移动速度、以及25%韧性。"
             },
             {
-              "id": 228020,
+              "id": 8020,
               "name": "深渊面具",
-              "description": "350生命值\n50魔法抗性\n15技能急速\n损毁\n附近的敌方英雄受到的魔法伤害提升12%。"
+              "description": "350生命值\n45魔法抗性\n15技能急速\n损毁\n使附近的敌方英雄承受12%额外魔法伤害。"
             },
             {
-              "id": 443083,
+              "id": 3083,
               "name": "狂徒铠甲",
-              "description": "1100生命值\n4%移动速度\n狂徒之心\n需要1350额外生命值。\n每秒回复0生命值。如果你在4秒内没有受到伤害，就会每秒回复额外的0生命值。"
-            }
-          ]
-        },
-        {
-          "title": "备选装备",
-          "items": [
-            {
-              "id": 223110,
-              "name": "冰霜之心",
-              "description": "90护甲\n450法力\n15技能急速\n凛冬之抚\n附近敌人的攻击速度降低。"
-            },
-            {
-              "id": 223143,
-              "name": "兰顿之兆",
-              "description": "300生命值\n75护甲\n复原力\n暴击对你造成的伤害降低30%。\n谦卑\n减速附近的敌人们。\n主动(0秒)\n谦卑\n对附近敌人造成持续2秒的70%减速。"
-            },
-            {
-              "id": 223075,
-              "name": "荆棘之甲",
-              "description": "300生命值\n60护甲\n荆棘：\n在被一次攻击命中后，对攻击者造成魔法伤害并且如果目标是英雄，还会施加40%重伤效果。\n重伤会降低治疗效果和生命回复的效能。"
+              "description": "1000生命值\n100%基础生命回复\n狂徒之心\n如果你拥有2000额外生命值，并且在8秒内没有受到伤害，则每秒回复0生命值。\n狂徒之活力\n获得额外生命值，相当于你12%的装备生命值(0)。"
             }
           ]
         }
@@ -88,9 +86,22 @@
           "tier": "银色",
           "assets": [
             {
+              "id": 1319,
+              "name": "升级：献祭",
+              "description": "【璀璨回响】和【日炎圣盾】每当有目标受到【献祭】效果影响时，提供 金币 。获得250金币。",
+              "highlighted": true
+            },
+            {
               "id": 3262,
               "name": "史莱姆时间",
-              "description": "每几秒，自动施放来自你身体的一团粘液，对附近的敌人们造成魔法伤害。如果你命中了一个英雄，则会分泌出一个液团，在你走上去时治疗你。"
+              "description": "每几秒，自动施放来自你身体的一团粘液，对附近的敌人们造成魔法伤害。如果你命中了一个英雄，则会分泌出一个液团，在你走上去时治疗你。",
+              "highlighted": true
+            },
+            {
+              "id": 2127,
+              "name": "大师铸就",
+              "description": "使你的装备和强化符文伤害提升。",
+              "highlighted": true
             },
             {
               "id": 3265,
@@ -98,14 +109,9 @@
               "description": "获得20护甲，然后额外护甲提高25%。"
             },
             {
-              "id": 1319,
-              "name": "升级：献祭",
-              "description": "【璀璨回响】和【日炎圣盾】每当有目标受到【献祭】效果影响时，提供 金币 。获得250金币。"
-            },
-            {
-              "id": 2127,
-              "name": "大师铸就",
-              "description": "使你的装备和强化符文伤害提升。"
+              "id": 1181,
+              "name": "重量级打击手",
+              "description": "你的攻击造成相当于你最大生命值的额外物理伤害。"
             },
             {
               "id": 3134,
@@ -118,24 +124,9 @@
               "description": "获得20魔法抗性，然后额外魔法抗性提高25%。"
             },
             {
-              "id": 1181,
-              "name": "重量级打击手",
-              "description": "你的攻击造成相当于你最大生命值的额外物理伤害。"
-            },
-            {
               "id": 1025,
               "name": "俯冲轰炸",
               "description": "在你阵亡时爆炸，对附近的敌人们造成目标最大生命值的真实伤害。"
-            },
-            {
-              "id": 2131,
-              "name": "别停止引导",
-              "description": "你每引导一秒都会获得护盾值。"
-            },
-            {
-              "id": 3121,
-              "name": "水果化",
-              "description": "参与击杀会引发水果爆炸。水果可回复生命值和法力值。"
             },
             {
               "id": 1333,
@@ -148,24 +139,34 @@
               "description": "获得移动速度和减速抗性。"
             },
             {
-              "id": 1057,
-              "name": "山脉龙魂",
-              "description": "你获得山脉龙魂，在脱离战斗之后获得一个持续一小段时间的护盾。"
+              "id": 2131,
+              "name": "别停止引导",
+              "description": "你每引导一秒都会获得护盾值。"
             },
             {
-              "id": 1214,
-              "name": "旋转至胜",
-              "description": "你的旋转类技能获得技能急速并且多造成伤害！"
-            },
-            {
-              "id": 1028,
-              "name": "侵蚀",
-              "description": "对敌人造成伤害时会施加一层持续秒的护甲和魔法抗性击碎效果，至多在层时击碎。"
+              "id": 3121,
+              "name": "水果化",
+              "description": "参与击杀会引发水果爆炸。水果可回复生命值和法力值。"
             },
             {
               "id": 1060,
               "name": "海洋龙魂",
               "description": "获得【海洋龙魂】，在对敌方英雄造成伤害后提供高额的生命和法力回复。"
+            },
+            {
+              "id": 1136,
+              "name": "扇巴掌",
+              "description": "每当你定身或缚地一个敌人时，获得一层可叠加的适应之力。阵亡时损失层数。"
+            },
+            {
+              "id": 3094,
+              "name": "巫妖大脑",
+              "description": "获得法术强度。"
+            },
+            {
+              "id": 1214,
+              "name": "旋转至胜",
+              "description": "你的旋转类技能获得技能急速并且多造成伤害！"
             }
           ]
         },
@@ -178,40 +179,20 @@
               "description": "施放技能后，你的下一次普通攻击会对附近敌人造成额外物理伤害。",
               "exclusiveItems": [
                 {
-                  "id": 226665,
+                  "id": 6665,
                   "name": "千变者贾修"
                 },
                 {
-                  "id": 223143,
+                  "id": 3143,
                   "name": "兰顿之兆"
                 },
                 {
-                  "id": 223075,
+                  "id": 3075,
                   "name": "荆棘之甲"
                 }
               ],
-              "gameplay": "出门 ![装备:布甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/1029.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) x6，后续合成 ![装备:锁子甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/221031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) x4   ![装备:守望者铠甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3082.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) x2\n\n4个![装备:锁子甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/221031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)可以合成 ![装备:冰脉护手](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226662.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:荆棘之甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223075.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无终恨意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222502.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n2个 ![装备:守望者铠甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3082.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 可以合成 ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:冰霜之心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223110.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n如果是战士英雄，可以把 ![装备:无终恨意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/222502.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 换成 ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
+              "gameplay": "出门 ![装备:布甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/1029.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) x6，后续合成 ![装备:锁子甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/1031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) x4   ![装备:守望者铠甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3082.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) x2\n\n4个![装备:锁子甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/1031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)可以合成 ![装备:冰脉护手](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6662.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:荆棘之甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3075.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无终恨意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2502.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n2个 ![装备:守望者铠甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3082.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 可以合成 ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:冰霜之心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3110.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n如果是战士英雄，可以把 ![装备:无终恨意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2502.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 换成 ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
               "highlighted": true
-            },
-            {
-              "id": 3039,
-              "name": "拯救",
-              "description": "受到伤害导致你的生命值低于时，会释放一道冲击波，对附近敌人造成伤害并将其击退，同时为你周围大范围区域内的所有友方英雄回复生命值。"
-            },
-            {
-              "id": 2139,
-              "name": "豪猪",
-              "description": "承受来自英雄的伤害会积攒一次尖针迸发，这些尖针会从你身上飞出，对附近的敌人们造成伤害和减速。"
-            },
-            {
-              "id": 1401,
-              "name": "生机迸发",
-              "description": "获得【生机迸发】召唤师技能。【生机迸发】会猛然提升你的体型，击飞附近的敌人们并提供最大生命值。"
-            },
-            {
-              "id": 2102,
-              "name": "高压锅",
-              "description": "每一秒，对附近的敌方英雄们施加一层可无限叠加的灼烧，在秒的持续时间里每秒造成魔法伤害。"
             },
             {
               "id": 1353,
@@ -219,29 +200,14 @@
               "description": "参与击杀时，获得一个层数，使你的体型增大并提升最大生命值。阵亡时损失层数。"
             },
             {
-              "id": 1152,
-              "name": "钢化你心",
-              "description": "任务：持有【心之钢】且层数在层或以上。"
-            },
-            {
-              "id": 2119,
-              "name": "过量延伸者",
-              "description": "回城并进入到你的加农炮发射器。它的距离、飞行速度和伤害已经得到显著提升。"
-            },
-            {
               "id": 3263,
               "name": "超坚定风采",
               "description": "获得额外护甲、魔法抗性和韧性。当你低于40%最大生命值时，该加成会提升。"
             },
             {
-              "id": 1322,
-              "name": "罪恶快感",
-              "description": "参与击杀后，获得持续秒的移动速度和攻击速度。"
-            },
-            {
-              "id": 1149,
-              "name": "不动如山",
-              "description": "获得余震和冰川增幅基石符文。余震：在你定身一个敌方英雄后提供防御属性，稍后会在你的周围造成爆发性的魔法伤害。冰川增幅：定身一名敌方英雄时会引发道冰川射线来减速附近的敌人们并降低他们对你的队友们的伤害。"
+              "id": 1152,
+              "name": "钢化你心",
+              "description": "任务：持有【心之钢】且层数在层或以上。"
             },
             {
               "id": 1013,
@@ -249,14 +215,29 @@
               "description": "获得生命值，但你造成的伤害降低。"
             },
             {
+              "id": 2139,
+              "name": "豪猪",
+              "description": "承受来自英雄的伤害会积攒一次尖针迸发，这些尖针会从你身上飞出，对附近的敌人们造成伤害和减速。"
+            },
+            {
+              "id": 2102,
+              "name": "高压锅",
+              "description": "每一秒，对附近的敌方英雄们施加一层可无限叠加的灼烧，在秒的持续时间里每秒造成魔法伤害。"
+            },
+            {
               "id": 1020,
               "name": "黎明使者的坚决",
               "description": "在跌到生命值以下时，在3秒里持续回复共最大生命值。"
             },
             {
-              "id": 1150,
-              "name": "面包和果酱",
-              "description": "你的技能获得技能急速。"
+              "id": 1401,
+              "name": "生机迸发",
+              "description": "获得【生机迸发】召唤师技能。【生机迸发】会猛然提升你的体型，击飞附近的敌人们并提供最大生命值。"
+            },
+            {
+              "id": 2091,
+              "name": "无尽大杀四方",
+              "description": "在战斗状态下，自动施放一次环形斧头挥舞从而造成物理伤害。被斧刃命中的敌人们受到额外伤害并治疗你。"
             },
             {
               "id": 1375,
@@ -264,9 +245,31 @@
               "description": "定身一个敌方英雄时会提供最大生命值。"
             },
             {
-              "id": 2091,
-              "name": "无尽大杀四方",
-              "description": "在战斗状态下，自动施放一次环形斧头挥舞从而造成物理伤害。被斧刃命中的敌人们受到额外伤害并治疗你。"
+              "id": 1067,
+              "name": "活力焕发",
+              "description": "使用技能时回复生命值。"
+            },
+            {
+              "id": 1149,
+              "name": "不动如山",
+              "description": "获得余震和冰川增幅基石符文。余震：在你定身一个敌方英雄后提供防御属性，稍后会在你的周围造成爆发性的魔法伤害。冰川增幅：定身一名敌方英雄时会引发道冰川射线来减速附近的敌人们并降低他们对你的队友们的伤害。"
+            },
+            {
+              "id": 3129,
+              "name": "吸元秘术",
+              "description": "每秒，你的下次攻击造成额外物理伤害，并为你回复生命值。施放技能会缩减该效果的冷却时间。"
+            },
+            {
+              "id": 1029,
+              "name": "虚幻武器",
+              "tip": "开W自动叠钢",
+              "description": "你的技能可施加。每个目标有1秒冷却时间。"
+            },
+            {
+              "id": 3081,
+              "name": "命运之武器",
+              "description": "你的第一件传说级装备成为命运之武器，属性基于参与击杀英雄数提升。",
+              "gameplay": "**第一件传说装备推荐**  (小技巧：7级前先不要买成装，看是否有命运之武器)\n\n命运武器削弱后，穿透装备性价比不高了，以下为最新出装\n\n刺客和战士： ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 依赖攻速的战士例如亚索、永恩、卡特、大卑也可以出 ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\nADC：攻速流  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  暴击流 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)或者 ![装备:育恩塔尔荒野箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3032.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n法师： ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)或者 ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n坦克： ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:败魔](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)   根据对面阵容灵活选择，特别依赖心之钢的英雄也可出钢 ![装备:心之钢](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3084.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n软辅： ![装备:黎明核心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6621.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n一些双修英雄武器、天使等： ![装备:海克斯科技枪刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3146.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             }
           ]
         },
@@ -276,23 +279,8 @@
             {
               "id": 1361,
               "name": "艾卡西亚的陷落",
-              "description": "即刻：获得1个【斑比的熔渣】。\n任务：持有日炎圣盾和璀璨回响。\n奖励：将这些装备合成为虚空献祭。",
+              "description": "获得1个斑比的熔渣。持有日炎圣盾和璀璨回响后，将它们合成为虚空献祭。",
               "highlighted": true
-            },
-            {
-              "id": 1310,
-              "name": "小丑学院",
-              "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。"
-            },
-            {
-              "id": 1004,
-              "name": "回归基本功",
-              "description": "你的终极技能已被封印。获得技能伤害、治疗效果、护盾，和技能急速。"
-            },
-            {
-              "id": 1413,
-              "name": "和我一起困在这里",
-              "description": "使用你的终极技能时会嘲讽附近的敌人们并提供给你持续若干秒的伤害减免。"
             },
             {
               "id": 1041,
@@ -305,40 +293,15 @@
               "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
             },
             {
-              "id": 1349,
-              "name": "终极唤醒",
-              "description": "在施放你的终极技能后，重置你所有基础技能的冷却时间。(秒冷却时间)"
-            },
-            {
-              "id": 1115,
-              "name": "最万用的瞄准镜",
-              "description": "获得攻击距离，如果你是远程英雄则降低至攻击距离。"
-            },
-            {
-              "id": 1225,
-              "name": "双刀流",
-              "description": "在攻击时，发射一根次级弩箭，造成效能削减的附带。获得总攻击速度。"
-            },
-            {
-              "id": 1329,
-              "name": "史上最大雪球",
-              "description": "你的雪球获得技能急速。",
-              "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/226655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/223135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/224628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
-            },
-            {
-              "id": 1323,
-              "name": "残忍",
-              "description": "定身或缚地一个敌方英雄时，召唤一颗彗星至敌人上方。彗星会在秒后着陆，在区域内造成魔法伤害。这个效果对每次技能施放和每个目标都有秒冷却时间。"
-            },
-            {
               "id": 1018,
               "name": "巨像的勇气",
               "description": "定身或缚地一个敌方英雄后获得护盾值。"
             },
             {
-              "id": 1062,
-              "name": "全能龙魂",
-              "description": "获得3个随机龙魂。"
+              "id": 1329,
+              "name": "史上最大雪球",
+              "description": "你的雪球获得技能急速。",
+              "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
               "id": 1001,
@@ -346,9 +309,54 @@
               "description": "在承受或造成伤害时获得层数。每层，获得适应之力、护甲、魔法抗性、体型和韧性。"
             },
             {
+              "id": 1413,
+              "name": "和我一起困在这里",
+              "description": "使用你的终极技能时会嘲讽附近的敌人们并提供给你持续若干秒的伤害减免。"
+            },
+            {
+              "id": 1310,
+              "name": "小丑学院",
+              "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。"
+            },
+            {
               "id": 2115,
               "name": "软弹啪叽抓",
               "description": "偶尔对所有附近的敌方英雄放出软弹啪叽的手，然后用灵链系住。你的下次攻击将拉拽所有被系住的敌人。"
+            },
+            {
+              "id": 2005,
+              "name": "扳机炼狱",
+              "description": "获得悍勇本色。在你达到S评价等级时，自动使用炼狱扳机。 悍勇本色 - 使用与前一个不同的技能或攻击对敌人造成伤害时，会获得评价等级 (从F到S)。从每评价等级中获得移动速度。 炼狱扳机 - 倾泻出大量的子弹，对附近的敌人们造成物理伤害。"
+            },
+            {
+              "id": 1344,
+              "name": "最终形态",
+              "description": "在施放你的终极技能时，获得持续秒的最大生命值护盾、全能吸血和额外移动速度。(秒冷却时间)"
+            },
+            {
+              "id": 1323,
+              "name": "残忍",
+              "description": "定身或缚地一个敌方英雄时，召唤一颗彗星至敌人上方。彗星会在秒后着陆，在区域内造成魔法伤害。这个效果对每次技能施放和每个目标都有秒冷却时间。"
+            },
+            {
+              "id": 1062,
+              "name": "全能龙魂",
+              "description": "获得3个随机龙魂。"
+            },
+            {
+              "id": 1421,
+              "name": "舞会女王",
+              "description": "周期性地自动施放一道聚光灯降临在你身上。当它着陆时，获得洛的终极技能，魅惑你碰到的敌人们。"
+            },
+            {
+              "id": 1006,
+              "name": "利刃华尔兹",
+              "description": "让你进入不可被选取状态，在此期间对敌人进行突进并造成物理伤害次(造成50%附带伤害)。"
+            },
+            {
+              "id": 1388,
+              "name": "无限循环往复",
+              "description": "获得技能急速，外加每次参与击杀技能急速。"
             }
           ]
         }

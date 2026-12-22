@@ -2,12 +2,30 @@
   "schema": 1,
   "id": 43,
   "name": "卡尔玛",
-  "rank": 97,
-  "winRate": 48.97,
+  "rank": 102,
+  "winRate": 48.84,
   "tier": "T5",
+  "fatedWeapons": [
+    {
+      "id": 6621,
+      "name": "黎明核心",
+      "description": "45法术强度\n16%治疗和护盾强度\n100%基础法力回复\n最初之光\n每100%基础法力回复获得2%治疗和护盾强度和15法术强度。",
+      "labels": [
+        "胜率最高"
+      ]
+    },
+    {
+      "id": 4646,
+      "name": "风暴狂涌",
+      "description": "90法术强度\n15法术穿透\n6%移动速度\n风暴掠袭\n在2.5秒内对一个英雄造成相当于其25%最大生命值的伤害时，对其施加风啸。\n风啸\n在2秒后，造成魔法伤害。如果目标在风啸触发前阵亡，那么它会对附近的敌人们造成伤害。",
+      "labels": [
+        "最多人出"
+      ]
+    }
+  ],
   "builds": [
     {
-      "name": "常规出装",
+      "name": "辅助流",
       "author": "",
       "notes": "卡尔玛卡池比较混乱，根据符文来决定玩辅助还是AP。也可以看阵容来决定玩辅助还是AP",
       "skills": [
@@ -73,9 +91,319 @@
               "description": "10技能急速\n45移动速度\n艾欧尼亚的洞悉\n获得10召唤师技能急速。"
             }
           ]
+        }
+      ],
+      "augments": [
+        {
+          "tier": "银色",
+          "assets": [
+            {
+              "id": 1037,
+              "name": "急救用具",
+              "description": "获得治疗和护盾强度。",
+              "highlighted": true
+            },
+            {
+              "id": 3025,
+              "name": "音之屏障",
+              "description": "为一名友军提供护盾时，会在秒内提供持续衰减的移动速度和幽灵状态。",
+              "highlighted": true
+            },
+            {
+              "id": 3051,
+              "name": "蓝色屏障",
+              "description": "获得持续秒的护盾，数额相当于你花费的法力值。",
+              "highlighted": true
+            },
+            {
+              "id": 2144,
+              "name": "加固护盾",
+              "description": "来自【技能】的护盾变得更强并且受益于目标的已损失生命值。"
+            },
+            {
+              "id": 1076,
+              "name": "天音爆",
+              "description": "在为你的友军提供增益效果、治疗效果或护盾效果时，会对其附近的敌人们造成真实伤害和持续2秒的减速。(秒冷却时间)"
+            },
+            {
+              "id": 3121,
+              "name": "水果化",
+              "description": "参与击杀会引发水果爆炸。水果可回复生命值和法力值。"
+            },
+            {
+              "id": 2018,
+              "name": "纯粹主义者 - 术师",
+              "description": "获得百分比冷却缩减并将你的所有攻击速度转化为技能急速。"
+            },
+            {
+              "id": 1105,
+              "name": "家园卫士",
+              "description": "获得移动速度，在受到伤害后失效秒。"
+            },
+            {
+              "id": 3055,
+              "name": "终极循环往复",
+              "description": "获得终极技能急速。"
+            },
+            {
+              "id": 1056,
+              "name": "由心及物",
+              "description": "使你的最大生命值提升，数额相当于你一半的法力值。"
+            },
+            {
+              "id": 1060,
+              "name": "海洋龙魂",
+              "description": "获得【海洋龙魂】，在对敌方英雄造成伤害后提供高额的生命和法力回复。"
+            },
+            {
+              "id": 1333,
+              "name": "逃跑计划",
+              "description": "在降至生命值时，获得巨量持续衰减的护盾、持续衰减的移动速度和持续衰减的缩小效果。(秒冷却时间)"
+            },
+            {
+              "id": 3262,
+              "name": "史莱姆时间",
+              "description": "每几秒，自动施放来自你身体的一团粘液，对附近的敌人们造成魔法伤害。如果你命中了一个英雄，则会分泌出一个液团，在你走上去时治疗你。"
+            },
+            {
+              "id": 3059,
+              "name": "没法力，没问题",
+              "description": "来自你的装备的法力值转化为法术强度。使你的总法术强度提升。"
+            },
+            {
+              "id": 1314,
+              "name": "强力护盾",
+              "description": "当你获得护盾时，获得适应之力，持续秒。(秒冷却时间)"
+            },
+            {
+              "id": 2127,
+              "name": "大师铸就",
+              "description": "使你的装备和强化符文伤害提升。"
+            }
+          ]
         },
         {
-          "title": "AP出装（主Q副E）",
+          "tier": "金色",
+          "assets": [
+            {
+              "id": 3163,
+              "name": "迷人蝴蝶",
+              "description": "为友方英雄提供治疗或护盾时，会聚集蝴蝶。在收集只蝴蝶之后，对一个敌方英雄造成伤害时会将它们发射出去以造成魔法伤害。",
+              "gameplay": "先出  ![装备:禁忌雕像](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3114.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  x 5，后续合成  ![装备:月石再生器](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6617.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:耳语头环](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2526.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:黎明核心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6621.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:流水法杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6616.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:炽热香炉](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n如果有蛋白粉奶昔，直接出：![装备:冰霜之心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3110.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:耳语头环](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2526.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:败魔](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:自然之力](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4401.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
+              "highlighted": true
+            },
+            {
+              "id": 1420,
+              "name": "咏叹奏鸣",
+              "description": "以一个不断交替的旋律来自动施放【坚毅咏叹调】和【迅捷奏鸣曲】。",
+              "highlighted": true
+            },
+            {
+              "id": 1005,
+              "name": "喂呜喂呜",
+              "description": "在朝着低生命值的友军移动时，获得移动速度。你的治疗和护盾获得提升，基于你目标的低生命值程度。",
+              "highlighted": true
+            },
+            {
+              "id": 1373,
+              "name": "缩小引擎",
+              "description": "参与击杀后会让你变小并且获得技能急速和移动速度。",
+              "highlighted": true
+            },
+            {
+              "id": 3039,
+              "name": "拯救",
+              "description": "受到伤害导致你的生命值低于时，会释放一道冲击波，对附近敌人造成伤害并将其击退，同时为你周围大范围区域内的所有友方英雄回复生命值。",
+              "highlighted": true
+            },
+            {
+              "id": 1151,
+              "name": "面包和奶酪",
+              "description": "你的技能获得技能急速。",
+              "highlighted": true
+            },
+            {
+              "id": 1141,
+              "name": "全心为你",
+              "description": "你的治疗和护盾在用在一个友军身上时会变强。"
+            },
+            {
+              "id": 1118,
+              "name": "会心治疗",
+              "description": "你的治疗和护盾可以暴击，获得额外数额的效果。获得暴击几率。"
+            },
+            {
+              "id": 2133,
+              "name": "仁慈打击",
+              "description": "在使用【技能】之后，你的下一次普攻获得攻击距离、攻击速度并造成额外最大生命值魔法伤害。"
+            },
+            {
+              "id": 1068,
+              "name": "循环往复",
+              "description": "获得60技能急速。"
+            },
+            {
+              "id": 1301,
+              "name": "神圣干预",
+              "description": "在战斗开始秒后，召唤一颗护体星星缓慢地降落在你身上。在它着陆时，你和附近的友军们进入持续若干秒的免疫伤害状态。随后每秒自动施放这个效果。"
+            },
+            {
+              "id": 3086,
+              "name": "小蜜蜂！！！",
+              "description": "每过一段时间，你的下一个命中敌方英雄的技能会发射一个会爆炸的小蜜蜂巢穴，在一段短时间里造成魔法伤害和减速。小蜜蜂附带攻击特效。"
+            },
+            {
+              "id": 1098,
+              "name": "急急小子",
+              "description": "获得移动速度，相当于你的技能急速。"
+            },
+            {
+              "id": 2043,
+              "name": "自然即是治愈",
+              "description": "站在草丛中时，每秒回复最大生命值。"
+            },
+            {
+              "id": 1061,
+              "name": "回力OK镖",
+              "description": "每秒朝着一个附近的敌人自动施放投掷一个回力镖，对命中的敌人们造成自适应伤害。"
+            },
+            {
+              "id": 3071,
+              "name": "黄铜爆音",
+              "description": "将一个召唤师技能替换为黄铜爆音。黄铜爆音：蓄力吹响大喇叭，击退并对敌人造成魔法伤害。"
+            }
+          ]
+        },
+        {
+          "tier": "棱彩",
+          "assets": [
+            {
+              "id": 2104,
+              "name": "灵魄炸弹",
+              "description": "为友方英雄提供治疗和护盾时会为你积攒一颗【灵魄炸弹】。在满层时，投掷该炸弹至生命值最低的那个友军，从而对其和附近友军们提供治疗和护盾。",
+              "highlighted": true
+            },
+            {
+              "id": 1095,
+              "name": "风语者的祝福",
+              "description": "你的治疗效果和 护盾效果还会提升目标的 护甲和 魔法抗性，这些加成 持续3秒。",
+              "highlighted": true
+            },
+            {
+              "id": 1324,
+              "name": "蛋白粉奶昔",
+              "description": "获得治疗和护盾强度，基于额外护甲和魔法抗性。",
+              "highlighted": true
+            },
+            {
+              "id": 3149,
+              "name": "一起抱抱",
+              "description": "用【技能】为友方英雄提供治疗或护盾时，会对名其他附近友方英雄再次施放该技能。",
+              "highlighted": true
+            },
+            {
+              "id": 1388,
+              "name": "无限循环往复",
+              "description": "获得技能急速，外加每次参与击杀技能急速。",
+              "highlighted": true
+            },
+            {
+              "id": 2004,
+              "name": "信念者的强化",
+              "description": "为友军提供治疗或护盾会积攒【虔诚】。在攒满【虔诚】时，释放一道冲击波来处决低生命值的敌人们。"
+            },
+            {
+              "id": 1331,
+              "name": "至高天诺言",
+              "description": "警惕传送至你的友军并在着陆时提供持续秒的护盾值。"
+            },
+            {
+              "id": 1349,
+              "name": "终极唤醒",
+              "description": "在施放你的终极技能后，重置你所有基础技能的冷却时间。(秒冷却时间)"
+            },
+            {
+              "id": 1053,
+              "name": "科学狂人",
+              "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
+            },
+            {
+              "id": 1379,
+              "name": "升级：花晓之剑",
+              "description": "你的攻击造成更少伤害但你获得大幅攻击速度。使来自【花晓之剑】的治疗效果提升。"
+            },
+            {
+              "id": 2087,
+              "name": "大法师",
+              "description": "施放一个技能会返还另一个随机技能的花费，数额相当于原技能冷却时间。"
+            },
+            {
+              "id": 1389,
+              "name": "男爵之手",
+              "description": "获得适应之力。附近友方小兵都获得极大增强。"
+            },
+            {
+              "id": 1015,
+              "name": "死亡之环",
+              "description": "你造成的治疗效果和生命回复效果会对相距最近的那个敌方英雄造成该治疗数额的魔法伤害。"
+            },
+            {
+              "id": 1344,
+              "name": "最终形态",
+              "description": "在施放你的终极技能时，获得持续秒的最大生命值护盾、全能吸血和额外移动速度。(秒冷却时间)"
+            },
+            {
+              "id": 1062,
+              "name": "全能龙魂",
+              "description": "获得3个随机龙魂。"
+            },
+            {
+              "id": 2123,
+              "name": "超负荷",
+              "description": "使用另一个技能会重置技能的冷却时间。"
+            }
+          ]
+        }
+      ],
+      "traps": [
+        {
+          "id": 1113,
+          "name": "老练狙神",
+          "tip": "rq没用 不减cd",
+          "description": "用一个非终极技能狙击一个敌人时，返还该技能冷却时间(周期性技能返还)。"
+        }
+      ]
+    },
+    {
+      "name": "AP出装",
+      "author": "",
+      "notes": "卡尔玛卡池比较混乱，根据符文来决定玩辅助还是AP。也可以看阵容来决定玩辅助还是AP",
+      "skills": [
+        "Q",
+        "E"
+      ],
+      "spells": [
+        {
+          "id": 6,
+          "name": "幽灵疾步",
+          "description": "在期间内获得移动速度并无视单位的碰撞体积。"
+        },
+        {
+          "id": 4,
+          "name": "闪现",
+          "description": "使你朝着你的指针位置瞬间传送一小段距离。"
+        }
+      ],
+      "starting": [
+        {
+          "id": 3802,
+          "name": "遗失的章节",
+          "description": "40法术强度\n300法力\n10技能急速\n启蒙\n升级时会在3秒里持续回复共20%最大法力值。"
+        }
+      ],
+      "groups": [
+        {
+          "title": "AP出装",
           "items": [
             {
               "id": 3118,
@@ -115,12 +443,6 @@
           "tier": "银色",
           "assets": [
             {
-              "id": 1037,
-              "name": "急救用具",
-              "description": "获得治疗和护盾强度。",
-              "highlighted": true
-            },
-            {
               "id": 1105,
               "name": "家园卫士",
               "description": "获得移动速度，在受到伤害后失效秒。",
@@ -133,29 +455,14 @@
               "highlighted": true
             },
             {
-              "id": 2144,
-              "name": "加固护盾",
-              "description": "来自【技能】的护盾变得更强并且受益于目标的已损失生命值。"
-            },
-            {
               "id": 2018,
               "name": "纯粹主义者 - 术师",
               "description": "获得百分比冷却缩减并将你的所有攻击速度转化为技能急速。"
             },
             {
-              "id": 1076,
-              "name": "天音爆",
-              "description": "在为你的友军提供增益效果、治疗效果或护盾效果时，会对其附近的敌人们造成真实伤害和持续2秒的减速。(秒冷却时间)"
-            },
-            {
-              "id": 3055,
-              "name": "终极循环往复",
-              "description": "获得终极技能急速。"
-            },
-            {
-              "id": 3025,
-              "name": "音之屏障",
-              "description": "为一名友军提供护盾时，会在秒内提供持续衰减的移动速度和幽灵状态。"
+              "id": 1333,
+              "name": "逃跑计划",
+              "description": "在降至生命值时，获得巨量持续衰减的护盾、持续衰减的移动速度和持续衰减的缩小效果。(秒冷却时间)"
             },
             {
               "id": 1097,
@@ -163,24 +470,29 @@
               "description": "获得法术强度。"
             },
             {
-              "id": 3059,
-              "name": "没法力，没问题",
-              "description": "来自你的装备的法力值转化为法术强度。使你的总法术强度提升。"
-            },
-            {
               "id": 1205,
               "name": "物理转魔法",
               "description": "将额外攻击力转化为法术强度，并获得法术强度。"
             },
             {
-              "id": 3121,
-              "name": "水果化",
-              "description": "参与击杀会引发水果爆炸。水果可回复生命值和法力值。"
+              "id": 3059,
+              "name": "没法力，没问题",
+              "description": "来自你的装备的法力值转化为法术强度。使你的总法术强度提升。"
             },
             {
-              "id": 1056,
-              "name": "由心及物",
-              "description": "使你的最大生命值提升，数额相当于你一半的法力值。"
+              "id": 1318,
+              "name": "升级：中娅",
+              "description": "【中娅沙漏】的冷却时间降低至秒。你现在可以在【中娅沙漏】、【探索者的护臂】或【沃格勒特的巫师帽】主动效果持续期间移动。"
+            },
+            {
+              "id": 3055,
+              "name": "终极循环往复",
+              "description": "获得终极技能急速。"
+            },
+            {
+              "id": 1416,
+              "name": "海克斯科技龙魂",
+              "description": "周期性地使你的下一个伤害型技能或攻击触发一道闪电爆裂，连锁穿过敌人以造成伤害和减速。"
             },
             {
               "id": 1415,
@@ -193,9 +505,24 @@
               "description": "获得【海洋龙魂】，在对敌方英雄造成伤害后提供高额的生命和法力回复。"
             },
             {
-              "id": 1416,
-              "name": "海克斯科技龙魂",
-              "description": "周期性地使你的下一个伤害型技能或攻击触发一道闪电爆裂，连锁穿过敌人以造成伤害和减速。"
+              "id": 1056,
+              "name": "由心及物",
+              "description": "使你的最大生命值提升，数额相当于你一半的法力值。"
+            },
+            {
+              "id": 2127,
+              "name": "大师铸就",
+              "description": "使你的装备和强化符文伤害提升。"
+            },
+            {
+              "id": 1308,
+              "name": "火狐",
+              "description": "自动施放：每秒，获得移动速度并召唤3道烈焰环绕于你，瞄准距离内相距最近的那个可见英雄并造成自适应伤害。后续命中造成伤害。"
+            },
+            {
+              "id": 1112,
+              "name": "终极不可阻挡",
+              "description": "在你使用你的终极技能后，你获得持续秒的控制免疫。 (秒冷却时间)。"
             }
           ]
         },
@@ -203,10 +530,9 @@
           "tier": "金色",
           "assets": [
             {
-              "id": 3163,
-              "name": "迷人蝴蝶",
-              "description": "为友方英雄提供治疗或护盾时，会聚集蝴蝶。在收集只蝴蝶之后，对一个敌方英雄造成伤害时会将它们发射出去以造成魔法伤害。",
-              "gameplay": "先出  ![装备:禁忌雕像](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3114.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  x 5，后续合成  ![装备:月石再生器](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6617.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:耳语头环](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2526.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:黎明核心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6621.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:流水法杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6616.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:炽热香炉](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n如果有蛋白粉奶昔，直接出：![装备:冰霜之心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3110.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:耳语头环](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2526.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:败魔](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:自然之力](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4401.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
+              "id": 3086,
+              "name": "小蜜蜂！！！",
+              "description": "每过一段时间，你的下一个命中敌方英雄的技能会发射一个会爆炸的小蜜蜂巢穴，在一段短时间里造成魔法伤害和减速。小蜜蜂附带攻击特效。",
               "highlighted": true
             },
             {
@@ -222,15 +548,9 @@
               "highlighted": true
             },
             {
-              "id": 1420,
-              "name": "咏叹奏鸣",
-              "description": "以一个不断交替的旋律来自动施放【坚毅咏叹调】和【迅捷奏鸣曲】。",
-              "highlighted": true
-            },
-            {
-              "id": 1005,
-              "name": "喂呜喂呜",
-              "description": "在朝着低生命值的友军移动时，获得移动速度。你的治疗和护盾获得提升，基于你目标的低生命值程度。",
+              "id": 1151,
+              "name": "面包和奶酪",
+              "description": "你的技能获得技能急速。",
               "highlighted": true
             },
             {
@@ -240,25 +560,17 @@
               "highlighted": true
             },
             {
-              "id": 1151,
-              "name": "面包和奶酪",
-              "description": "你的技能获得技能急速。",
+              "id": 3163,
+              "name": "迷人蝴蝶",
+              "description": "为友方英雄提供治疗或护盾时，会聚集蝴蝶。在收集只蝴蝶之后，对一个敌方英雄造成伤害时会将它们发射出去以造成魔法伤害。",
+              "gameplay": "先出  ![装备:禁忌雕像](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3114.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  x 5，后续合成  ![装备:月石再生器](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6617.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:耳语头环](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2526.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:黎明核心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6621.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:流水法杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6616.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:炽热香炉](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n如果有蛋白粉奶昔，直接出：![装备:冰霜之心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3110.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:耳语头环](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2526.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:败魔](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:自然之力](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4401.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
               "highlighted": true
             },
             {
-              "id": 3086,
-              "name": "小蜜蜂！！！",
-              "description": "每过一段时间，你的下一个命中敌方英雄的技能会发射一个会爆炸的小蜜蜂巢穴，在一段短时间里造成魔法伤害和减速。小蜜蜂附带攻击特效。"
-            },
-            {
-              "id": 1141,
-              "name": "全心为你",
-              "description": "你的治疗和护盾在用在一个友军身上时会变强。"
-            },
-            {
-              "id": 1118,
-              "name": "会心治疗",
-              "description": "你的治疗和护盾可以暴击，获得额外数额的效果。获得暴击几率。"
+              "id": 1420,
+              "name": "咏叹奏鸣",
+              "description": "以一个不断交替的旋律来自动施放【坚毅咏叹调】和【迅捷奏鸣曲】。",
+              "highlighted": true
             },
             {
               "id": 3150,
@@ -266,14 +578,25 @@
               "description": "风暴狂涌 - 风啸现在总会在一个区域内引爆，基于最大生命值造成魔法伤害。被初段引爆命中的敌方英雄会被风啸标记。获得金币。"
             },
             {
+              "id": 2132,
+              "name": "术士果汁盒",
+              "description": "获得全能吸血。"
+            },
+            {
               "id": 3075,
               "name": "反冲",
               "description": "你的【技能】造成额外伤害并且你因反冲力而后退。"
             },
             {
-              "id": 2133,
-              "name": "仁慈打击",
-              "description": "在使用【技能】之后，你的下一次普攻获得攻击距离、攻击速度并造成额外最大生命值魔法伤害。"
+              "id": 1038,
+              "name": "有始有终",
+              "description": "获得先攻和黑暗收割基石符文。先攻：当你率先进入英雄战斗后，在秒内可以造成额外伤害，并且基于造成的伤害获得金币。黑暗收割：伤害一名低生命值的英雄时会造成自适应伤害并从该猎物身上收割灵魂。"
+            },
+            {
+              "id": 2083,
+              "name": "牙仙子",
+              "description": "爆裂敌人会掉落牙齿。拾取牙齿会提供给你永久的穿甲和法术穿透。",
+              "gameplay": "开局牙仙子，下面出装能最大程度的触发牙仙子\n\n**法师英雄出装：** ![装备:守护者法球](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3112.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**物理英雄出装：**  ![装备:守护者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3177.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
               "id": 3081,
@@ -287,21 +610,20 @@
               "description": "在你用技能命中敌人时永久获得法术强度。"
             },
             {
-              "id": 1038,
-              "name": "有始有终",
-              "description": "获得先攻和黑暗收割基石符文。先攻：当你率先进入英雄战斗后，在秒内可以造成额外伤害，并且基于造成的伤害获得金币。黑暗收割：伤害一名低生命值的英雄时会造成自适应伤害并从该猎物身上收割灵魂。"
+              "id": 1098,
+              "name": "急急小子",
+              "description": "获得移动速度，相当于你的技能急速。"
+            },
+            {
+              "id": 1180,
+              "name": "超强大脑",
+              "description": "获得护盾值。阵亡时重置。"
             }
           ]
         },
         {
           "tier": "棱彩",
           "assets": [
-            {
-              "id": 2104,
-              "name": "灵魄炸弹",
-              "description": "为友方英雄提供治疗和护盾时会为你积攒一颗【灵魄炸弹】。在满层时，投掷该炸弹至生命值最低的那个友军，从而对其和附近友军们提供治疗和护盾。",
-              "highlighted": true
-            },
             {
               "id": 1030,
               "name": "尤里卡",
@@ -315,41 +637,15 @@
               "highlighted": true
             },
             {
-              "id": 3149,
-              "name": "一起抱抱",
-              "description": "用【技能】为友方英雄提供治疗或护盾时，会对名其他附近友方英雄再次施放该技能。",
-              "highlighted": true
-            },
-            {
-              "id": 1095,
-              "name": "风语者的祝福",
-              "description": "你的治疗效果和 护盾效果还会提升目标的 护甲和 魔法抗性，这些加成 持续3秒。",
-              "highlighted": true
-            },
-            {
               "id": 1349,
               "name": "终极唤醒",
-              "description": "在施放你的终极技能后，重置你所有基础技能的冷却时间。(秒冷却时间)"
-            },
-            {
-              "id": 1324,
-              "name": "蛋白粉奶昔",
-              "description": "获得治疗和护盾强度，基于额外护甲和魔法抗性。"
-            },
-            {
-              "id": 2004,
-              "name": "信念者的强化",
-              "description": "为友军提供治疗或护盾会积攒【虔诚】。在攒满【虔诚】时，释放一道冲击波来处决低生命值的敌人们。"
+              "description": "在施放你的终极技能后，重置你所有基础技能的冷却时间。(秒冷却时间)",
+              "highlighted": true
             },
             {
               "id": 1156,
               "name": "沃格勒特的巫师帽",
               "description": "立刻获得一个无用大棒。"
-            },
-            {
-              "id": 2087,
-              "name": "大法师",
-              "description": "施放一个技能会返还另一个随机技能的花费，数额相当于原技能冷却时间。"
             },
             {
               "id": 1053,
@@ -362,15 +658,25 @@
               "description": "在施放你的终极技能时，获得持续秒的最大生命值护盾、全能吸血和额外移动速度。(秒冷却时间)"
             },
             {
-              "id": 1331,
-              "name": "至高天诺言",
-              "description": "警惕传送至你的友军并在着陆时提供持续秒的护盾值。"
-            },
-            {
               "id": 1048,
               "name": "珠光护手",
               "description": "你的技能可以造成暴击，造成总伤害。获得暴击几率。获得额外暴击几率。",
               "gameplay": "无论刺客或者法师拿到，都可出 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)，可以增加暴击伤害，比暴击书的性价比高"
+            },
+            {
+              "id": 1195,
+              "name": "巨人杀手",
+              "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
+            },
+            {
+              "id": 2087,
+              "name": "大法师",
+              "description": "施放一个技能会返还另一个随机技能的花费，数额相当于原技能冷却时间。"
+            },
+            {
+              "id": 1389,
+              "name": "男爵之手",
+              "description": "获得适应之力。附近友方小兵都获得极大增强。"
             },
             {
               "id": 2123,
@@ -378,9 +684,30 @@
               "description": "使用另一个技能会重置技能的冷却时间。"
             },
             {
-              "id": 1195,
-              "name": "巨人杀手",
-              "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
+              "id": 1062,
+              "name": "全能龙魂",
+              "description": "获得3个随机龙魂。"
+            },
+            {
+              "id": 1194,
+              "name": "精怪魔法",
+              "description": "你的终极技能的伤害会对敌人造成持续若干秒的变形效果。"
+            },
+            {
+              "id": 1329,
+              "name": "史上最大雪球",
+              "description": "你的雪球获得技能急速。",
+              "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
+            },
+            {
+              "id": 1011,
+              "name": "你摸不到",
+              "description": "施放你的终极技能会使你进入持续秒的的免疫伤害状态(秒冷却时间)。"
+            },
+            {
+              "id": 1335,
+              "name": "夺金",
+              "description": "用攻击或技能对一个英雄造成伤害时会造成额外魔法伤害，并为你提供金币和持续秒的移动速度(每个英雄有秒冷却时间)。"
             }
           ]
         }
