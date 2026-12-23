@@ -3,7 +3,7 @@
   "id": 233,
   "name": "贝蕾亚",
   "rank": 97,
-  "winRate": 48.95,
+  "winRate": 48.96,
   "tier": "T4",
   "balanceAdjustments": [
     {
@@ -96,41 +96,22 @@
           "tier": "银色",
           "assets": [
             {
+              "id": 1080,
+              "name": "会心防御",
+              "description": "你可以使用你的暴击几率(最大几率)来进行会心防御，使你有一定几率来使所受伤害降低。获得暴击几率。",
+              "highlighted": true
+            },
+            {
               "id": 1007,
               "name": "大力",
               "description": "获得 攻击力。",
               "highlighted": true
             },
             {
-              "id": 1315,
-              "name": "快中求稳",
-              "description": "在冲刺或闪烁后，获得持续秒的护盾值。 (秒冷却时间)",
-              "highlighted": true
-            },
-            {
-              "id": 1080,
-              "name": "会心防御",
-              "description": "你可以使用你的暴击几率(最大几率)来进行会心防御，使你有一定几率来使所受伤害降低。获得暴击几率。"
-            },
-            {
-              "id": 2009,
-              "name": "狂热者",
-              "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。"
-            },
-            {
-              "id": 1320,
-              "name": "升级：收集者",
-              "description": "使用【收集者】的被动处决敌人时的处决阈值提升，并且提供额外金币。"
-            },
-            {
-              "id": 1022,
-              "name": "灵巧",
-              "description": "获得攻击速度。"
-            },
-            {
               "id": 1087,
               "name": "台风",
-              "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。"
+              "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。",
+              "highlighted": true
             },
             {
               "id": 1206,
@@ -138,9 +119,29 @@
               "description": "将法术强度转化为额外攻击力，并获得攻击力。"
             },
             {
+              "id": 1333,
+              "name": "逃跑计划",
+              "description": "在降至生命值时，获得巨量持续衰减的护盾、持续衰减的移动速度和持续衰减的缩小效果。(秒冷却时间)"
+            },
+            {
+              "id": 1315,
+              "name": "快中求稳",
+              "description": "在冲刺或闪烁后，获得持续秒的护盾值。 (秒冷却时间)"
+            },
+            {
+              "id": 2009,
+              "name": "狂热者",
+              "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。"
+            },
+            {
               "id": 3085,
               "name": "灵魂乐流",
               "description": "施放【技能】会为你提供持续一段时间的攻击速度。"
+            },
+            {
+              "id": 1022,
+              "name": "灵巧",
+              "description": "获得攻击速度。"
             },
             {
               "id": 1415,
@@ -148,9 +149,14 @@
               "description": "造成技能伤害时，发射1+个飞弹，每个造成魔法伤害。"
             },
             {
-              "id": 1333,
-              "name": "逃跑计划",
-              "description": "在降至生命值时，获得巨量持续衰减的护盾、持续衰减的移动速度和持续衰减的缩小效果。(秒冷却时间)"
+              "id": 1320,
+              "name": "升级：收集者",
+              "description": "使用【收集者】的被动处决敌人时的处决阈值提升，并且提供额外金币。"
+            },
+            {
+              "id": 1073,
+              "name": "暗影疾奔",
+              "description": "在使用一个冲刺、跳跃、闪烁或传送类技能或离开潜行状态之后，获得持续秒的移动速度。"
             },
             {
               "id": 1138,
@@ -158,9 +164,9 @@
               "description": "获得全能吸血。"
             },
             {
-              "id": 1073,
-              "name": "暗影疾奔",
-              "description": "在使用一个冲刺、跳跃、闪烁或传送类技能或离开潜行状态之后，获得持续秒的移动速度。"
+              "id": 1136,
+              "name": "扇巴掌",
+              "description": "每当你定身或缚地一个敌人时，获得一层可叠加的适应之力。阵亡时损失层数。"
             },
             {
               "id": 1028,
@@ -171,11 +177,6 @@
               "id": 2157,
               "name": "升级：死亡之舞",
               "description": "获得250金币，所受伤害延迟结算，击杀时按额外攻击力治疗"
-            },
-            {
-              "id": 1136,
-              "name": "扇巴掌",
-              "description": "每当你定身或缚地一个敌人时，获得一层可叠加的适应之力。阵亡时损失层数。"
             }
           ]
         },
@@ -196,40 +197,11 @@
               "highlighted": true
             },
             {
-              "id": 1077,
-              "name": "灵魂虹吸",
-              "description": "获得暴击几率和作用于暴击的生命偷取。"
-            },
-            {
-              "id": 1092,
-              "name": "易损",
-              "description": "你的装备效果和持续伤害效果可以暴击来造成额外伤害。获得暴击几率。"
-            },
-            {
-              "id": 3131,
-              "name": "屹立不倒",
-              "description": "基于你的已损失生命值获得攻击速度和生命偷取。"
-            },
-            {
-              "id": 1047,
-              "name": "关键暴击",
-              "description": "获得暴击几率。"
-            },
-            {
-              "id": 1328,
-              "name": "暴击律动",
-              "description": "获得暴击几率。你的普攻在暴击时获得可叠加的攻击速度。(至多至层)"
-            },
-            {
               "id": 2083,
               "name": "牙仙子",
               "description": "爆裂敌人会掉落牙齿。拾取牙齿会提供给你永久的穿甲和法术穿透。",
-              "gameplay": "开局牙仙子，下面出装能最大程度的触发牙仙子\n\n**法师英雄出装：** ![装备:守护者法球](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3112.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**物理英雄出装：**  ![装备:守护者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3177.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
-            },
-            {
-              "id": 1336,
-              "name": "升级：无尽之刃",
-              "description": "获得 暴击几率和500金币。装备【无尽之刃】后，你的暴击会随机造成额外暴击伤害，最高可至你暴击几率的。"
+              "gameplay": "开局牙仙子，下面出装能最大程度的触发牙仙子\n\n**法师英雄出装：** ![装备:守护者法球](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3112.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**物理英雄出装：**  ![装备:守护者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3177.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
+              "highlighted": true
             },
             {
               "id": 3116,
@@ -237,9 +209,34 @@
               "description": "普攻和技能在命中时造成额外魔法伤害并对敌方英雄施加层数。在满层时，消耗所有层数，基于已损失生命值造成魔法伤害，并基于造成的伤害回复生命值。"
             },
             {
+              "id": 3131,
+              "name": "屹立不倒",
+              "description": "基于你的已损失生命值获得攻击速度和生命偷取。"
+            },
+            {
+              "id": 1375,
+              "name": "吞噬灵魂",
+              "description": "定身一个敌方英雄时会提供最大生命值。"
+            },
+            {
               "id": 3132,
               "name": "王冠之重",
               "description": "获得攻击力、法术强度和攻击速度，但移动速度降低。每次参与击杀都会获得一层【背负】以提升该效果。阵亡时失去一半层数"
+            },
+            {
+              "id": 1077,
+              "name": "灵魂虹吸",
+              "description": "获得暴击几率和作用于暴击的生命偷取。"
+            },
+            {
+              "id": 1047,
+              "name": "关键暴击",
+              "description": "获得暴击几率。"
+            },
+            {
+              "id": 1092,
+              "name": "易损",
+              "description": "你的装备效果和持续伤害效果可以暴击来造成额外伤害。获得暴击几率。"
             },
             {
               "id": 3086,
@@ -252,9 +249,14 @@
               "description": "获得先攻和黑暗收割基石符文。先攻：当你率先进入英雄战斗后，在秒内可以造成额外伤害，并且基于造成的伤害获得金币。黑暗收割：伤害一名低生命值的英雄时会造成自适应伤害并从该猎物身上收割灵魂。"
             },
             {
-              "id": 1375,
-              "name": "吞噬灵魂",
-              "description": "定身一个敌方英雄时会提供最大生命值。"
+              "id": 1328,
+              "name": "暴击律动",
+              "description": "获得暴击几率。你的普攻在暴击时获得可叠加的攻击速度。(至多至层)"
+            },
+            {
+              "id": 1322,
+              "name": "罪恶快感",
+              "description": "参与击杀后，获得持续秒的移动速度和攻击速度。"
             },
             {
               "id": 1071,
@@ -262,9 +264,9 @@
               "description": "获得攻击距离。"
             },
             {
-              "id": 1322,
-              "name": "罪恶快感",
-              "description": "参与击杀后，获得持续秒的移动速度和攻击速度。"
+              "id": 1336,
+              "name": "升级：无尽之刃",
+              "description": "获得 暴击几率和500金币。装备【无尽之刃】后，你的暴击会随机造成额外暴击伤害，最高可至你暴击几率的。"
             }
           ]
         },
@@ -272,9 +274,9 @@
           "tier": "棱彩",
           "assets": [
             {
-              "id": 1225,
-              "name": "双刀流",
-              "description": "在攻击时，发射一根次级弩箭，造成效能削减的附带。获得总攻击速度。",
+              "id": 1004,
+              "name": "回归基本功",
+              "description": "你的终极技能已被封印。获得技能伤害、治疗效果、护盾，和技能急速。",
               "highlighted": true
             },
             {
@@ -292,43 +294,24 @@
               "highlighted": true
             },
             {
-              "id": 1310,
-              "name": "小丑学院",
-              "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。",
-              "highlighted": true
-            },
-            {
-              "id": 1004,
-              "name": "回归基本功",
-              "description": "你的终极技能已被封印。获得技能伤害、治疗效果、护盾，和技能急速。",
-              "highlighted": true
-            },
-            {
               "id": 2141,
               "name": "终极九头蛇",
-              "description": "完成一个【九头蛇】装备时获得【提亚马特】；集齐巨型/贪欲/亵渎九头蛇后获得【终极九头蛇】",
-              "highlighted": true
+              "description": "完成一个【九头蛇】装备时获得【提亚马特】；集齐巨型/贪欲/亵渎九头蛇后获得【终极九头蛇】"
+            },
+            {
+              "id": 1310,
+              "name": "小丑学院",
+              "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。"
+            },
+            {
+              "id": 1225,
+              "name": "双刀流",
+              "description": "在攻击时，发射一根次级弩箭，造成效能削减的附带。获得总攻击速度。"
             },
             {
               "id": 1053,
               "name": "科学狂人",
-              "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。",
-              "highlighted": true
-            },
-            {
-              "id": 1079,
-              "name": "战争交响乐",
-              "description": "获得致命节奏和征服者基石符文。致命节奏：攻击一个敌方英雄会为你提供攻击速度，至多至层。在满层时，获得50额外攻击距离，并且将攻速上限提升至。征服者：攻击敌方英雄时提供适应之力层数。在达到层后，将你的一部分伤害转化为等额的治疗效果。"
-            },
-            {
-              "id": 2010,
-              "name": "双发快射",
-              "description": "你的暴击施加一次额外的攻击特效。获得暴击几率。"
-            },
-            {
-              "id": 1195,
-              "name": "巨人杀手",
-              "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
+              "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
             },
             {
               "id": 1019,
@@ -337,20 +320,14 @@
               "description": "你的冲刺、跳跃、闪烁或传送类技能获得技能急速。"
             },
             {
+              "id": 1079,
+              "name": "战争交响乐",
+              "description": "获得致命节奏和征服者基石符文。致命节奏：攻击一个敌方英雄会为你提供攻击速度，至多至层。在满层时，获得50额外攻击距离，并且将攻速上限提升至。征服者：攻击敌方英雄时提供适应之力层数。在达到层后，将你的一部分伤害转化为等额的治疗效果。"
+            },
+            {
               "id": 1154,
               "name": "海牛阿福的勇士",
               "description": "任务：参与击杀次。"
-            },
-            {
-              "id": 3016,
-              "name": "伤不过三",
-              "description": "对一个敌方英雄的每第三次连续的攻击造成真实伤害并永久提升由这个技能造成的伤害。"
-            },
-            {
-              "id": 3018,
-              "name": "大腕",
-              "description": "获得暴击伤害和额外攻击力。你的攻击速度转化为暴击伤害。",
-              "gameplay": "以下装备能最大程度的提高大腕的伤害：\n![装备:育恩塔尔荒野箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3032.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:猎魔人弩箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2512.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:海克斯注力刚壁](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3073.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
               "id": 1006,
@@ -358,9 +335,30 @@
               "description": "让你进入不可被选取状态，在此期间对敌人进行突进并造成物理伤害次(造成50%附带伤害)。"
             },
             {
+              "id": 1195,
+              "name": "巨人杀手",
+              "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
+            },
+            {
+              "id": 3016,
+              "name": "伤不过三",
+              "description": "对一个敌方英雄的每第三次连续的攻击造成真实伤害并永久提升由这个技能造成的伤害。"
+            },
+            {
+              "id": 2010,
+              "name": "双发快射",
+              "description": "你的暴击施加一次额外的攻击特效。获得暴击几率。"
+            },
+            {
               "id": 1081,
               "name": "踢踏舞",
               "description": "你的攻击会为你提供移动速度。获得攻击速度。"
+            },
+            {
+              "id": 3018,
+              "name": "大腕",
+              "description": "获得暴击伤害和额外攻击力。你的攻击速度转化为暴击伤害。",
+              "gameplay": "以下装备能最大程度的提高大腕的伤害：\n![装备:育恩塔尔荒野箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3032.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:猎魔人弩箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2512.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:海克斯注力刚壁](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3073.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             }
           ]
         }

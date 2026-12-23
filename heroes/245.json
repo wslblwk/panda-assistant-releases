@@ -163,14 +163,14 @@
               "description": "你每比目标多10移动速度，则对其多造成额外伤害。"
             },
             {
-              "id": 2018,
-              "name": "纯粹主义者 - 术师",
-              "description": "获得百分比冷却缩减并将你的所有攻击速度转化为技能急速。"
-            },
-            {
               "id": 1315,
               "name": "快中求稳",
               "description": "在冲刺或闪烁后，获得持续秒的护盾值。 (秒冷却时间)"
+            },
+            {
+              "id": 2018,
+              "name": "纯粹主义者 - 术师",
+              "description": "获得百分比冷却缩减并将你的所有攻击速度转化为技能急速。"
             },
             {
               "id": 1318,
@@ -284,9 +284,9 @@
               "description": "你的【咒刃】效果造成额外目标最大生命值物理伤害并治疗你自身。此外，获得250金币。"
             },
             {
-              "id": 2100,
-              "name": "急速之追求",
-              "description": "用技能命中敌方英雄以获得技能急速。"
+              "id": 1103,
+              "name": "面包和黄油",
+              "description": "你的Q获得技能急速。"
             }
           ]
         },
@@ -338,15 +338,15 @@
               "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
             },
             {
-              "id": 1053,
-              "name": "科学狂人",
-              "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
-            },
-            {
               "id": 1329,
               "name": "史上最大雪球",
               "description": "你的雪球获得技能急速。",
               "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
+            },
+            {
+              "id": 1053,
+              "name": "科学狂人",
+              "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
             },
             {
               "id": 1019,

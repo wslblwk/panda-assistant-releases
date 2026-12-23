@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 38,
   "name": "卡萨丁",
-  "rank": 61,
-  "winRate": 50.08,
+  "rank": 62,
+  "winRate": 50.06,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -154,14 +154,14 @@
               "description": "获得全能吸血。"
             },
             {
-              "id": 3094,
-              "name": "巫妖大脑",
-              "description": "获得法术强度。"
-            },
-            {
               "id": 2016,
               "name": "注魔",
               "description": "攻击特效消耗法力值以造成魔法伤害，这个伤害可以暴击。"
+            },
+            {
+              "id": 3094,
+              "name": "巫妖大脑",
+              "description": "获得法术强度。"
             },
             {
               "id": 1333,

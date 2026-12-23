@@ -3,7 +3,7 @@
   "id": 30,
   "name": "卡尔萨斯",
   "rank": 156,
-  "winRate": 45.92,
+  "winRate": 45.93,
   "tier": "T4",
   "balanceAdjustments": [
     {
@@ -207,16 +207,16 @@
               "description": "获得60技能急速。"
             },
             {
-              "id": 1211,
-              "name": "杀戮时间到了",
-              "description": "在施放你的终极技能后，将所有敌人打上死亡标记。这个标记会将对其造成的伤害储存起来，然后在秒后引爆，造成已储存的伤害(秒冷却时间)。"
-            },
-            {
               "id": 2083,
               "name": "牙仙子",
               "tip": "出公理圆弧",
               "description": "爆裂敌人会掉落牙齿。拾取牙齿会提供给你永久的穿甲和法术穿透。",
               "gameplay": "开局牙仙子，下面出装能最大程度的触发牙仙子\n\n**法师英雄出装：** ![装备:守护者法球](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3112.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**物理英雄出装：**  ![装备:守护者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3177.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
+            },
+            {
+              "id": 1211,
+              "name": "杀戮时间到了",
+              "description": "在施放你的终极技能后，将所有敌人打上死亡标记。这个标记会将对其造成的伤害储存起来，然后在秒后引爆，造成已储存的伤害(秒冷却时间)。"
             },
             {
               "id": 3081,
@@ -336,14 +336,14 @@
               "description": "你的终极技能的伤害会对敌人造成持续若干秒的变形效果。"
             },
             {
-              "id": 1332,
-              "name": "不祥契约",
-              "description": "基于已损失生命值，获得法术强度，移动速度和全能吸血。施放技能会消耗你的当前生命值。"
-            },
-            {
               "id": 1349,
               "name": "终极唤醒",
               "description": "在施放你的终极技能后，重置你所有基础技能的冷却时间。(秒冷却时间)"
+            },
+            {
+              "id": 1332,
+              "name": "不祥契约",
+              "description": "基于已损失生命值，获得法术强度，移动速度和全能吸血。施放技能会消耗你的当前生命值。"
             },
             {
               "id": 1335,

@@ -3,7 +3,7 @@
   "id": 28,
   "name": "伊芙琳",
   "rank": 138,
-  "winRate": 47.37,
+  "winRate": 47.38,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -190,14 +190,14 @@
               "description": "获得全能吸血。"
             },
             {
-              "id": 2018,
-              "name": "纯粹主义者 - 术师",
-              "description": "获得百分比冷却缩减并将你的所有攻击速度转化为技能急速。"
-            },
-            {
               "id": 1025,
               "name": "俯冲轰炸",
               "description": "在你阵亡时爆炸，对附近的敌人们造成目标最大生命值的真实伤害。"
+            },
+            {
+              "id": 2018,
+              "name": "纯粹主义者 - 术师",
+              "description": "获得百分比冷却缩减并将你的所有攻击速度转化为技能急速。"
             }
           ]
         },
@@ -266,11 +266,6 @@
               "description": "获得60技能急速。"
             },
             {
-              "id": 1129,
-              "name": "神射法师",
-              "description": "你的攻击造成相当于你100%法术强度的额外物理伤害。"
-            },
-            {
               "id": 1116,
               "name": "闪现向前",
               "description": "你的闪现有层充能，并且冷却时间为秒。层数拥有秒充能时间。"
@@ -279,6 +274,11 @@
               "id": 1996,
               "name": "升级：耀光",
               "description": "你的【咒刃】效果造成额外目标最大生命值物理伤害并治疗你自身。此外，获得250金币。"
+            },
+            {
+              "id": 1129,
+              "name": "神射法师",
+              "description": "你的攻击造成相当于你100%法术强度的额外物理伤害。"
             },
             {
               "id": 1084,
@@ -314,6 +314,13 @@
               "highlighted": true
             },
             {
+              "id": 1329,
+              "name": "史上最大雪球",
+              "description": "你的雪球获得技能急速。",
+              "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
+              "highlighted": true
+            },
+            {
               "id": 1048,
               "name": "珠光护手",
               "description": "你的技能可以造成暴击，造成总伤害。获得暴击几率。获得额外暴击几率。",
@@ -323,12 +330,6 @@
               "id": 1030,
               "name": "尤里卡",
               "description": "获得相当于法术强度的技能急速。"
-            },
-            {
-              "id": 1329,
-              "name": "史上最大雪球",
-              "description": "你的雪球获得技能急速。",
-              "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
               "id": 1053,

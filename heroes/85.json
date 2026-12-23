@@ -3,7 +3,7 @@
   "id": 85,
   "name": "凯南",
   "rank": 169,
-  "winRate": 44.83,
+  "winRate": 44.82,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -171,9 +171,9 @@
               "description": "使你的装备和强化符文伤害提升。"
             },
             {
-              "id": 1138,
-              "name": "渴血",
-              "description": "获得全能吸血。"
+              "id": 1026,
+              "name": "唯快不破",
+              "description": "你每比目标多10移动速度，则对其多造成额外伤害。"
             }
           ]
         },

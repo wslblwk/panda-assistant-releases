@@ -2,7 +2,7 @@
   "schema": 1,
   "id": 11,
   "name": "易",
-  "rank": 17,
+  "rank": 18,
   "winRate": 53.47,
   "tier": "T1",
   "fatedWeapons": [
@@ -324,15 +324,15 @@
               "highlighted": true
             },
             {
-              "id": 2141,
-              "name": "终极九头蛇",
-              "description": "完成一个【九头蛇】装备时获得【提亚马特】；集齐巨型/贪欲/亵渎九头蛇后获得【终极九头蛇】",
-              "highlighted": true
-            },
-            {
               "id": 1310,
               "name": "小丑学院",
               "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。",
+              "highlighted": true
+            },
+            {
+              "id": 2141,
+              "name": "终极九头蛇",
+              "description": "完成一个【九头蛇】装备时获得【提亚马特】；集齐巨型/贪欲/亵渎九头蛇后获得【终极九头蛇】",
               "highlighted": true
             },
             {

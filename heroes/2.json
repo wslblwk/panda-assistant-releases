@@ -3,7 +3,7 @@
   "id": 2,
   "name": "奥拉夫",
   "rank": 139,
-  "winRate": 47.33,
+  "winRate": 47.34,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -173,9 +173,9 @@
               "description": "使你的装备和强化符文伤害提升。"
             },
             {
-              "id": 2144,
-              "name": "加固护盾",
-              "description": "来自【技能】的护盾变得更强并且受益于目标的已损失生命值。"
+              "id": 1026,
+              "name": "唯快不破",
+              "description": "你每比目标多10移动速度，则对其多造成额外伤害。"
             }
           ]
         },

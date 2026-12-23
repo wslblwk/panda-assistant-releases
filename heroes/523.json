@@ -3,7 +3,7 @@
   "id": 523,
   "name": "厄斐琉斯",
   "rank": 93,
-  "winRate": 49.12,
+  "winRate": 49.11,
   "tier": "T5",
   "specialMechanisms": [
     {
@@ -164,14 +164,14 @@
               "description": "获得移动速度，在受到伤害后失效秒。"
             },
             {
-              "id": 1087,
-              "name": "台风",
-              "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。"
-            },
-            {
               "id": 1051,
               "name": "点亮他们！",
               "description": "每第4次攻击发射4个飞弹以造成魔法伤害。"
+            },
+            {
+              "id": 1087,
+              "name": "台风",
+              "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。"
             },
             {
               "id": 1034,
@@ -184,10 +184,9 @@
               "description": "使你的装备和强化符文伤害提升。"
             },
             {
-              "id": 3063,
-              "name": "溺水之赠礼",
-              "description": "额外生命值转化为穿甲。获得穿甲。",
-              "gameplay": "如果刺客拿到，比如劫、男刀等，可出以下装备，穿甲属性拉满：\n\n![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:朔极之矛](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3161.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:焚天](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6610.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:霸王血铠](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2501.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:黑色切割者](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3071.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:公理圆弧](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6696.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
+              "id": 1028,
+              "name": "侵蚀",
+              "description": "对敌人造成伤害时会施加一层持续秒的护甲和魔法抗性击碎效果，至多在层时击碎。"
             }
           ]
         },

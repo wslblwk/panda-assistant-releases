@@ -3,7 +3,7 @@
   "id": 10,
   "name": "凯尔",
   "rank": 5,
-  "winRate": 55.23,
+  "winRate": 55.24,
   "tier": "T2",
   "balanceAdjustments": [
     {
@@ -174,14 +174,14 @@
               "description": "获得法术强度。"
             },
             {
-              "id": 1305,
-              "name": "练腿日",
-              "description": "获得移动速度和减速抗性。"
-            },
-            {
               "id": 1028,
               "name": "侵蚀",
               "description": "对敌人造成伤害时会施加一层持续秒的护甲和魔法抗性击碎效果，至多在层时击碎。"
+            },
+            {
+              "id": 1305,
+              "name": "练腿日",
+              "description": "获得移动速度和减速抗性。"
             },
             {
               "id": 2127,
