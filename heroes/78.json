@@ -3,7 +3,7 @@
   "id": 78,
   "name": "波比",
   "rank": 14,
-  "winRate": 53.72,
+  "winRate": 53.7,
   "tier": "T5",
   "specialMechanisms": [
     {
@@ -276,9 +276,9 @@
               "description": "用你的【技能】定身或缚地敌方英雄时造成额外伤害并对你进行治疗。"
             },
             {
-              "id": 1002,
-              "name": "尖端发明家",
-              "description": "获得装备急速(相当于装备冷却缩减)。"
+              "id": 1068,
+              "name": "循环往复",
+              "description": "获得60技能急速。"
             }
           ]
         },

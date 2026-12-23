@@ -3,7 +3,7 @@
   "id": 203,
   "name": "千珏",
   "rank": 145,
-  "winRate": 46.99,
+  "winRate": 47,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -209,6 +209,12 @@
               "highlighted": true
             },
             {
+              "id": 3039,
+              "name": "拯救",
+              "description": "受到伤害导致你的生命值低于时，会释放一道冲击波，对附近敌人造成伤害并将其击退，同时为你周围大范围区域内的所有友方英雄回复生命值。",
+              "highlighted": true
+            },
+            {
               "id": 1071,
               "name": "更万用的瞄准镜",
               "description": "获得攻击距离。"
@@ -273,11 +279,6 @@
               "id": 1047,
               "name": "关键暴击",
               "description": "获得暴击几率。"
-            },
-            {
-              "id": 1373,
-              "name": "缩小引擎",
-              "description": "参与击杀后会让你变小并且获得技能急速和移动速度。"
             }
           ]
         },

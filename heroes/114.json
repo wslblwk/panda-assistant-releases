@@ -3,7 +3,7 @@
   "id": 114,
   "name": "菲奥娜",
   "rank": 3,
-  "winRate": 55.88,
+  "winRate": 55.89,
   "tier": "T3",
   "balanceAdjustments": [
     {
@@ -96,15 +96,15 @@
           "tier": "银色",
           "assets": [
             {
-              "id": 1007,
-              "name": "大力",
-              "description": "获得 攻击力。",
-              "highlighted": true
-            },
-            {
               "id": 1073,
               "name": "暗影疾奔",
               "description": "在使用一个冲刺、跳跃、闪烁或传送类技能或离开潜行状态之后，获得持续秒的移动速度。",
+              "highlighted": true
+            },
+            {
+              "id": 1007,
+              "name": "大力",
+              "description": "获得 攻击力。",
               "highlighted": true
             },
             {

@@ -3,7 +3,7 @@
   "id": 267,
   "name": "娜美",
   "rank": 68,
-  "winRate": 49.92,
+  "winRate": 49.91,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -312,14 +312,14 @@
               "description": "施放一个技能会返还另一个随机技能的花费，数额相当于原技能冷却时间。"
             },
             {
-              "id": 2004,
-              "name": "信念者的强化",
-              "description": "为友军提供治疗或护盾会积攒【虔诚】。在攒满【虔诚】时，释放一道冲击波来处决低生命值的敌人们。"
-            },
-            {
               "id": 1324,
               "name": "蛋白粉奶昔",
               "description": "获得治疗和护盾强度，基于额外护甲和魔法抗性。"
+            },
+            {
+              "id": 2004,
+              "name": "信念者的强化",
+              "description": "为友军提供治疗或护盾会积攒【虔诚】。在攒满【虔诚】时，释放一道冲击波来处决低生命值的敌人们。"
             },
             {
               "id": 2123,
@@ -342,15 +342,15 @@
               "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
             },
             {
-              "id": 2055,
-              "name": "多重射击",
-              "description": "任务：用【】技能命中敌方英雄次。"
-            },
-            {
               "id": 1329,
               "name": "史上最大雪球",
               "description": "你的雪球获得技能急速。",
               "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
+            },
+            {
+              "id": 2055,
+              "name": "多重射击",
+              "description": "任务：用【】技能命中敌方英雄次。"
             },
             {
               "id": 1156,

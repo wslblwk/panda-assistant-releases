@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 518,
   "name": "妮蔻",
-  "rank": 151,
-  "winRate": 46.42,
+  "rank": 152,
+  "winRate": 46.43,
   "tier": "T5",
   "fatedWeapons": [
     {
@@ -129,14 +129,14 @@
               "description": "在你使用你的终极技能后，你获得持续秒的控制免疫。 (秒冷却时间)。"
             },
             {
-              "id": 1025,
-              "name": "俯冲轰炸",
-              "description": "在你阵亡时爆炸，对附近的敌人们造成目标最大生命值的真实伤害。"
-            },
-            {
               "id": 1416,
               "name": "海克斯科技龙魂",
               "description": "周期性地使你的下一个伤害型技能或攻击触发一道闪电爆裂，连锁穿过敌人以造成伤害和减速。"
+            },
+            {
+              "id": 1025,
+              "name": "俯冲轰炸",
+              "description": "在你阵亡时爆炸，对附近的敌人们造成目标最大生命值的真实伤害。"
             },
             {
               "id": 2127,
@@ -212,14 +212,14 @@
               "gameplay": "开局牙仙子，下面出装能最大程度的触发牙仙子\n\n**法师英雄出装：** ![装备:守护者法球](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3112.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**物理英雄出装：**  ![装备:守护者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3177.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 1133,
-              "name": "魔法飞弹",
-              "description": "造成技能伤害会对其发射个飞弹，每个造成基于飞行距离的百分比最大生命值的真实伤害。"
-            },
-            {
               "id": 3060,
               "name": "单曲红人",
               "description": "每拥有技能急速，【技能】技能的伤害就会提升，但它不再受益于技能急速。"
+            },
+            {
+              "id": 1133,
+              "name": "魔法飞弹",
+              "description": "造成技能伤害会对其发射个飞弹，每个造成基于飞行距离的百分比最大生命值的真实伤害。"
             },
             {
               "id": 2077,
@@ -227,14 +227,14 @@
               "description": "用你的【技能】定身或缚地敌方英雄时造成额外伤害并对你进行治疗。"
             },
             {
-              "id": 3118,
-              "name": "奥术公理",
-              "description": "在你对一名敌方英雄造成伤害后，如果该英雄在秒内阵亡，则会返还你终极技能的部分总冷却时间。"
-            },
-            {
               "id": 1116,
               "name": "闪现向前",
               "description": "你的闪现有层充能，并且冷却时间为秒。层数拥有秒充能时间。"
+            },
+            {
+              "id": 3075,
+              "name": "反冲",
+              "description": "你的【技能】造成额外伤害并且你因反冲力而后退。"
             },
             {
               "id": 1113,
@@ -242,9 +242,9 @@
               "description": "用一个非终极技能狙击一个敌人时，返还该技能冷却时间(周期性技能返还)。"
             },
             {
-              "id": 3075,
-              "name": "反冲",
-              "description": "你的【技能】造成额外伤害并且你因反冲力而后退。"
+              "id": 3118,
+              "name": "奥术公理",
+              "description": "在你对一名敌方英雄造成伤害后，如果该英雄在秒内阵亡，则会返还你终极技能的部分总冷却时间。"
             },
             {
               "id": 1211,
@@ -325,14 +325,14 @@
               "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
             },
             {
-              "id": 1344,
-              "name": "最终形态",
-              "description": "在施放你的终极技能时，获得持续秒的最大生命值护盾、全能吸血和额外移动速度。(秒冷却时间)"
-            },
-            {
               "id": 2055,
               "name": "多重射击",
               "description": "任务：用【】技能命中敌方英雄次。"
+            },
+            {
+              "id": 1344,
+              "name": "最终形态",
+              "description": "在施放你的终极技能时，获得持续秒的最大生命值护盾、全能吸血和额外移动速度。(秒冷却时间)"
             },
             {
               "id": 1088,

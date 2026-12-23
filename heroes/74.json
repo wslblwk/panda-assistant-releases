@@ -3,7 +3,7 @@
   "id": 74,
   "name": "黑默丁格",
   "rank": 57,
-  "winRate": 50.41,
+  "winRate": 50.43,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -120,12 +120,6 @@
               "highlighted": true
             },
             {
-              "id": 1105,
-              "name": "家园卫士",
-              "description": "获得移动速度，在受到伤害后失效秒。",
-              "highlighted": true
-            },
-            {
               "id": 1044,
               "name": "冰寒",
               "description": "你的减速效果可使移动速度降低额外的100。"
@@ -149,6 +143,11 @@
               "id": 1097,
               "name": "巫师式思考",
               "description": "获得法术强度。"
+            },
+            {
+              "id": 1105,
+              "name": "家园卫士",
+              "description": "获得移动速度，在受到伤害后失效秒。"
             },
             {
               "id": 2018,
@@ -264,14 +263,14 @@
               "description": "任务：用技能狙击个敌方英雄"
             },
             {
-              "id": 3075,
-              "name": "反冲",
-              "description": "你的【技能】造成额外伤害并且你因反冲力而后退。"
-            },
-            {
               "id": 1180,
               "name": "超强大脑",
               "description": "获得护盾值。阵亡时重置。"
+            },
+            {
+              "id": 3075,
+              "name": "反冲",
+              "description": "你的【技能】造成额外伤害并且你因反冲力而后退。"
             },
             {
               "id": 1038,

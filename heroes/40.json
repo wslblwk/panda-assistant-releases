@@ -3,7 +3,7 @@
   "id": 40,
   "name": "迦娜",
   "rank": 23,
-  "winRate": 52.57,
+  "winRate": 52.58,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -98,7 +98,8 @@
             {
               "id": 1037,
               "name": "急救用具",
-              "description": "获得治疗和护盾强度。"
+              "description": "获得治疗和护盾强度。",
+              "highlighted": true
             },
             {
               "id": 2144,
@@ -161,14 +162,14 @@
               "description": "获得【海洋龙魂】，在对敌方英雄造成伤害后提供高额的生命和法力回复。"
             },
             {
-              "id": 1097,
-              "name": "巫师式思考",
-              "description": "获得法术强度。"
-            },
-            {
               "id": 1305,
               "name": "练腿日",
               "description": "获得移动速度和减速抗性。"
+            },
+            {
+              "id": 1097,
+              "name": "巫师式思考",
+              "description": "获得法术强度。"
             },
             {
               "id": 2127,

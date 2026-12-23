@@ -294,6 +294,12 @@
           "tier": "棱彩",
           "assets": [
             {
+              "id": 1030,
+              "name": "尤里卡",
+              "description": "获得相当于法术强度的技能急速。",
+              "highlighted": true
+            },
+            {
               "id": 2072,
               "name": "咒语裂变",
               "description": "在命中时、最大距离时或再次施放时，你的技能飞弹会分裂为两部分。",
@@ -310,11 +316,6 @@
               "name": "多重射击",
               "description": "任务：用【】技能命中敌方英雄次。",
               "highlighted": true
-            },
-            {
-              "id": 1030,
-              "name": "尤里卡",
-              "description": "获得相当于法术强度的技能急速。"
             },
             {
               "id": 1048,

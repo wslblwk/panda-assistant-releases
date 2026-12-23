@@ -3,7 +3,7 @@
   "id": 16,
   "name": "索拉卡",
   "rank": 48,
-  "winRate": 50.93,
+  "winRate": 50.91,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -103,6 +103,12 @@
           "tier": "银色",
           "assets": [
             {
+              "id": 3051,
+              "name": "蓝色屏障",
+              "description": "获得持续秒的护盾，数额相当于你花费的法力值。",
+              "highlighted": true
+            },
+            {
               "id": 1037,
               "name": "急救用具",
               "description": "获得治疗和护盾强度。"
@@ -131,11 +137,6 @@
               "id": 2018,
               "name": "纯粹主义者 - 术师",
               "description": "获得百分比冷却缩减并将你的所有攻击速度转化为技能急速。"
-            },
-            {
-              "id": 3051,
-              "name": "蓝色屏障",
-              "description": "获得持续秒的护盾，数额相当于你花费的法力值。"
             },
             {
               "id": 1060,

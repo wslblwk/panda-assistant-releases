@@ -3,7 +3,7 @@
   "id": 83,
   "name": "约里克",
   "rank": 166,
-  "winRate": 45.41,
+  "winRate": 45.43,
   "tier": "T5",
   "specialMechanisms": [
     {
@@ -346,14 +346,14 @@
               "description": "你的终极技能的伤害会对敌人造成持续若干秒的变形效果。"
             },
             {
-              "id": 1154,
-              "name": "海牛阿福的勇士",
-              "description": "任务：参与击杀次。"
-            },
-            {
               "id": 1062,
               "name": "全能龙魂",
               "description": "获得3个随机龙魂。"
+            },
+            {
+              "id": 1154,
+              "name": "海牛阿福的勇士",
+              "description": "任务：参与击杀次。"
             },
             {
               "id": 1004,

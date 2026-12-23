@@ -3,7 +3,7 @@
   "id": 12,
   "name": "阿利斯塔",
   "rank": 34,
-  "winRate": 51.73,
+  "winRate": 51.72,
   "tier": "T3",
   "balanceAdjustments": [
     {
@@ -325,16 +325,15 @@
               "highlighted": true
             },
             {
-              "id": 1053,
-              "name": "科学狂人",
-              "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。",
-              "highlighted": true
-            },
-            {
               "id": 1015,
               "name": "死亡之环",
               "description": "你造成的治疗效果和生命回复效果会对相距最近的那个敌方英雄造成该治疗数额的魔法伤害。",
               "highlighted": true
+            },
+            {
+              "id": 1053,
+              "name": "科学狂人",
+              "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
             },
             {
               "id": 2062,

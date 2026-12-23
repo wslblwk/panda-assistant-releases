@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 89,
   "name": "蕾欧娜",
-  "rank": 61,
-  "winRate": 50.06,
+  "rank": 62,
+  "winRate": 50.04,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -118,6 +118,12 @@
               "highlighted": true
             },
             {
+              "id": 2127,
+              "name": "大师铸就",
+              "description": "使你的装备和强化符文伤害提升。",
+              "highlighted": true
+            },
+            {
               "id": 3265,
               "name": "坚不可破",
               "description": "获得20护甲，然后额外护甲提高25%。"
@@ -156,11 +162,6 @@
               "id": 3264,
               "name": "秘术卫士",
               "description": "获得20魔法抗性，然后额外魔法抗性提高25%。"
-            },
-            {
-              "id": 2127,
-              "name": "大师铸就",
-              "description": "使你的装备和强化符文伤害提升。"
             },
             {
               "id": 1305,

@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 13,
   "name": "瑞兹",
-  "rank": 8,
-  "winRate": 54.22,
+  "rank": 9,
+  "winRate": 54.2,
   "tier": "T2",
   "fatedWeapons": [
     {
@@ -171,14 +171,14 @@
               "description": "来自你的装备的法力值转化为法术强度。使你的总法术强度提升。"
             },
             {
-              "id": 2136,
-              "name": "可靠武器",
-              "description": "用【技能】打击敌方英雄时会铸造一条友谊纽带。"
-            },
-            {
               "id": 1415,
               "name": "双生火焰",
               "description": "造成技能伤害时，发射1+个飞弹，每个造成魔法伤害。"
+            },
+            {
+              "id": 2136,
+              "name": "可靠武器",
+              "description": "用【技能】打击敌方英雄时会铸造一条友谊纽带。"
             },
             {
               "id": 1105,
@@ -252,14 +252,14 @@
               "gameplay": "开局牙仙子，下面出装能最大程度的触发牙仙子\n\n**法师英雄出装：** ![装备:守护者法球](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3112.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**物理英雄出装：**  ![装备:守护者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3177.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 1180,
-              "name": "超强大脑",
-              "description": "获得护盾值。阵亡时重置。"
-            },
-            {
               "id": 3116,
               "name": "将他们放倒倒倒",
               "description": "普攻和技能在命中时造成额外魔法伤害并对敌方英雄施加层数。在满层时，消耗所有层数，基于已损失生命值造成魔法伤害，并基于造成的伤害回复生命值。"
+            },
+            {
+              "id": 1180,
+              "name": "超强大脑",
+              "description": "获得护盾值。阵亡时重置。"
             },
             {
               "id": 1373,
