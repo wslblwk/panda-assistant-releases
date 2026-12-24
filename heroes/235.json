@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 235,
   "name": "赛娜",
-  "rank": 128,
-  "winRate": 47.76,
+  "rank": 127,
+  "winRate": 47.78,
   "tier": "T5",
   "fatedWeapons": [
     {
@@ -249,14 +249,14 @@
               "description": "被【技能】伤害过的敌方英雄会被标记。攻击带标记的敌人会造成额外魔法伤害并缩减【技能】的冷却时间。"
             },
             {
-              "id": 1103,
-              "name": "面包和黄油",
-              "description": "你的Q获得技能急速。"
-            },
-            {
               "id": 1068,
               "name": "循环往复",
               "description": "获得60技能急速。"
+            },
+            {
+              "id": 1103,
+              "name": "面包和黄油",
+              "description": "你的Q获得技能急速。"
             },
             {
               "id": 2100,
@@ -269,9 +269,9 @@
               "description": "你的法力值消耗翻倍。你的技能的治疗效果、护盾效果和伤害获得提升，提升幅度基于你的最大法力值。"
             },
             {
-              "id": 2077,
-              "name": "贪欲束缚",
-              "description": "用你的【技能】定身或缚地敌方英雄时造成额外伤害并对你进行治疗。"
+              "id": 1301,
+              "name": "神圣干预",
+              "description": "在战斗开始秒后，召唤一颗护体星星缓慢地降落在你身上。在它着陆时，你和附近的友军们进入持续若干秒的免疫伤害状态。随后每秒自动施放这个效果。"
             }
           ]
         },
@@ -332,14 +332,14 @@
               "description": "你造成的治疗效果和生命回复效果会对相距最近的那个敌方英雄造成该治疗数额的魔法伤害。"
             },
             {
-              "id": 1388,
-              "name": "无限循环往复",
-              "description": "获得技能急速，外加每次参与击杀技能急速。"
-            },
-            {
               "id": 1004,
               "name": "回归基本功",
               "description": "你的终极技能已被封印。获得技能伤害、治疗效果、护盾，和技能急速。"
+            },
+            {
+              "id": 1388,
+              "name": "无限循环往复",
+              "description": "获得技能急速，外加每次参与击杀技能急速。"
             },
             {
               "id": 1062,
@@ -707,14 +707,14 @@
               "gameplay": "以下装备能最大程度的提高大腕的伤害：\n![装备:育恩塔尔荒野箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3032.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:猎魔人弩箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2512.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:海克斯注力刚壁](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3073.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 1154,
-              "name": "海牛阿福的勇士",
-              "description": "任务：参与击杀次。"
-            },
-            {
               "id": 1058,
               "name": "秘术冲拳",
               "description": "使你的各个基础技能的冷却时间缩减其剩余冷却时间。"
+            },
+            {
+              "id": 1154,
+              "name": "海牛阿福的勇士",
+              "description": "任务：参与击杀次。"
             },
             {
               "id": 1079,

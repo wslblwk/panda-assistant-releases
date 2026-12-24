@@ -3,7 +3,7 @@
   "id": 40,
   "name": "迦娜",
   "rank": 23,
-  "winRate": 52.58,
+  "winRate": 52.57,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -147,14 +147,14 @@
               "description": "用技能伤害敌方英雄时会治疗你。"
             },
             {
-              "id": 3055,
-              "name": "终极循环往复",
-              "description": "获得终极技能急速。"
-            },
-            {
               "id": 1056,
               "name": "由心及物",
               "description": "使你的最大生命值提升，数额相当于你一半的法力值。"
+            },
+            {
+              "id": 3055,
+              "name": "终极循环往复",
+              "description": "获得终极技能急速。"
             },
             {
               "id": 1060,

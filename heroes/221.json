@@ -252,15 +252,15 @@
               "description": "获得攻击距离。"
             },
             {
+              "id": 1092,
+              "name": "易损",
+              "description": "你的装备效果和持续伤害效果可以暴击来造成额外伤害。获得暴击几率。"
+            },
+            {
               "id": 2096,
               "name": "小小的额外帮助",
               "tip": "R",
               "description": "在你的技能持续期间获得攻击距离和攻击速度。"
-            },
-            {
-              "id": 1092,
-              "name": "易损",
-              "description": "你的装备效果和持续伤害效果可以暴击来造成额外伤害。获得暴击几率。"
             },
             {
               "id": 1328,
@@ -360,14 +360,14 @@
               "gameplay": "以下装备能最大程度的提高大腕的伤害：\n![装备:育恩塔尔荒野箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3032.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:猎魔人弩箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2512.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:海克斯注力刚壁](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3073.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 2141,
-              "name": "终极九头蛇",
-              "description": "完成一个【九头蛇】装备时获得【提亚马特】；集齐巨型/贪欲/亵渎九头蛇后获得【终极九头蛇】"
-            },
-            {
               "id": 1154,
               "name": "海牛阿福的勇士",
               "description": "任务：参与击杀次。"
+            },
+            {
+              "id": 2141,
+              "name": "终极九头蛇",
+              "description": "完成一个【九头蛇】装备时获得【提亚马特】；集齐巨型/贪欲/亵渎九头蛇后获得【终极九头蛇】"
             },
             {
               "id": 1011,

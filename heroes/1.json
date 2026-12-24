@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 1,
   "name": "安妮",
-  "rank": 77,
-  "winRate": 49.69,
+  "rank": 78,
+  "winRate": 49.68,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -193,9 +193,9 @@
               "highlighted": true
             },
             {
-              "id": 2132,
-              "name": "术士果汁盒",
-              "description": "获得全能吸血。",
+              "id": 1373,
+              "name": "缩小引擎",
+              "description": "参与击杀后会让你变小并且获得技能急速和移动速度。",
               "highlighted": true
             },
             {
@@ -214,9 +214,9 @@
               "description": "获得60技能急速。"
             },
             {
-              "id": 1373,
-              "name": "缩小引擎",
-              "description": "参与击杀后会让你变小并且获得技能急速和移动速度。"
+              "id": 2132,
+              "name": "术士果汁盒",
+              "description": "获得全能吸血。"
             },
             {
               "id": 3081,

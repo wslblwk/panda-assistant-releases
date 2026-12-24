@@ -3,7 +3,7 @@
   "id": 11,
   "name": "易",
   "rank": 18,
-  "winRate": 53.46,
+  "winRate": 53.45,
   "tier": "T1",
   "fatedWeapons": [
     {
@@ -286,14 +286,14 @@
               "description": "获得暴击几率。你的普攻在暴击时获得可叠加的攻击速度。(至多至层)"
             },
             {
-              "id": 1047,
-              "name": "关键暴击",
-              "description": "获得暴击几率。"
-            },
-            {
               "id": 1068,
               "name": "循环往复",
               "description": "获得60技能急速。"
+            },
+            {
+              "id": 1047,
+              "name": "关键暴击",
+              "description": "获得暴击几率。"
             },
             {
               "id": 2083,

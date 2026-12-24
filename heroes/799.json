@@ -3,7 +3,7 @@
   "id": 799,
   "name": "安蓓萨",
   "rank": 16,
-  "winRate": 53.53,
+  "winRate": 53.54,
   "tier": "T3",
   "fatedWeapons": [
     {
@@ -132,15 +132,15 @@
               "description": "你的旋转类技能获得技能急速并且多造成伤害！"
             },
             {
+              "id": 1314,
+              "name": "强力护盾",
+              "description": "当你获得护盾时，获得适应之力，持续秒。(秒冷却时间)"
+            },
+            {
               "id": 3063,
               "name": "溺水之赠礼",
               "description": "额外生命值转化为穿甲。获得穿甲。",
               "gameplay": "如果刺客拿到，比如劫、男刀等，可出以下装备，穿甲属性拉满：\n\n![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:朔极之矛](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3161.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:焚天](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6610.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:霸王血铠](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2501.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:黑色切割者](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3071.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:公理圆弧](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6696.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
-            },
-            {
-              "id": 1314,
-              "name": "强力护盾",
-              "description": "当你获得护盾时，获得适应之力，持续秒。(秒冷却时间)"
             },
             {
               "id": 2127,
@@ -220,14 +220,14 @@
               "description": "获得先攻和黑暗收割基石符文。先攻：当你率先进入英雄战斗后，在秒内可以造成额外伤害，并且基于造成的伤害获得金币。黑暗收割：伤害一名低生命值的英雄时会造成自适应伤害并从该猎物身上收割灵魂。"
             },
             {
-              "id": 2140,
-              "name": "升级：贪欲九头蛇",
-              "description": "你对敌人的技能命中会触发顺劈。提升【贪欲九头蛇】的生命偷取至20%。\n获得500金币."
-            },
-            {
               "id": 3004,
               "name": "罪恶快感！",
               "description": "将一个召唤师技能替换为罪恶快感！罪恶快感！驾驭一枚飞弹，它会在命中敌方英雄、建筑物或墙体后爆炸。爆炸半径内的敌人会受到物理伤害。"
+            },
+            {
+              "id": 2140,
+              "name": "升级：贪欲九头蛇",
+              "description": "你对敌人的技能命中会触发顺劈。提升【贪欲九头蛇】的生命偷取至20%。\n获得500金币."
             },
             {
               "id": 1068,
