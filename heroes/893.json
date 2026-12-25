@@ -219,14 +219,14 @@
               "gameplay": "**第一件传说装备推荐**  (小技巧：7级前先不要买成装，看是否有命运之武器)\n\n命运武器削弱后，穿透装备性价比不高了，以下为最新出装\n\n刺客和战士： ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 依赖攻速的战士例如亚索、永恩、卡特、大卑也可以出 ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\nADC：攻速流  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  暴击流 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)或者 ![装备:育恩塔尔荒野箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3032.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n法师： ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)或者 ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n坦克： ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:败魔](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)   根据对面阵容灵活选择，特别依赖心之钢的英雄也可出钢 ![装备:心之钢](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3084.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n软辅： ![装备:黎明核心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6621.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n一些双修英雄武器、天使等： ![装备:海克斯科技枪刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3146.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 1068,
-              "name": "循环往复",
-              "description": "获得60技能急速。"
-            },
-            {
               "id": 1373,
               "name": "缩小引擎",
               "description": "参与击杀后会让你变小并且获得技能急速和移动速度。"
+            },
+            {
+              "id": 1068,
+              "name": "循环往复",
+              "description": "获得60技能急速。"
             },
             {
               "id": 1390,
@@ -325,14 +325,14 @@
               "description": "你的终极技能的伤害会对敌人造成持续若干秒的变形效果。"
             },
             {
-              "id": 2062,
-              "name": "回响施放",
-              "description": "施放你的技能时会朝你的鼠标位置派出一个复制体并再次施放该技能。"
-            },
-            {
               "id": 1332,
               "name": "不祥契约",
               "description": "基于已损失生命值，获得法术强度，移动速度和全能吸血。施放技能会消耗你的当前生命值。"
+            },
+            {
+              "id": 2062,
+              "name": "回响施放",
+              "description": "施放你的技能时会朝你的鼠标位置派出一个复制体并再次施放该技能。"
             },
             {
               "id": 1329,
@@ -346,14 +346,14 @@
               "description": "施放一个技能会返还另一个随机技能的花费，数额相当于原技能冷却时间。"
             },
             {
-              "id": 1335,
-              "name": "夺金",
-              "description": "用攻击或技能对一个英雄造成伤害时会造成额外魔法伤害，并为你提供金币和持续秒的移动速度(每个英雄有秒冷却时间)。"
-            },
-            {
               "id": 1310,
               "name": "小丑学院",
               "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。"
+            },
+            {
+              "id": 1335,
+              "name": "夺金",
+              "description": "用攻击或技能对一个英雄造成伤害时会造成额外魔法伤害，并为你提供金币和持续秒的移动速度(每个英雄有秒冷却时间)。"
             },
             {
               "id": 1062,

@@ -3,7 +3,7 @@
   "id": 254,
   "name": "蔚",
   "rank": 141,
-  "winRate": 47.29,
+  "winRate": 47.28,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -102,15 +102,15 @@
               "highlighted": true
             },
             {
-              "id": 1319,
-              "name": "升级：献祭",
-              "description": "【璀璨回响】和【日炎圣盾】每当有目标受到【献祭】效果影响时，提供 金币 。获得250金币。",
-              "highlighted": true
-            },
-            {
               "id": 1315,
               "name": "快中求稳",
               "description": "在冲刺或闪烁后，获得持续秒的护盾值。 (秒冷却时间)",
+              "highlighted": true
+            },
+            {
+              "id": 1319,
+              "name": "升级：献祭",
+              "description": "【璀璨回响】和【日炎圣盾】每当有目标受到【献祭】效果影响时，提供 金币 。获得250金币。",
               "highlighted": true
             },
             {
@@ -174,9 +174,9 @@
               "description": "附近每有一个敌方英雄，你就会获得攻击速度、护甲和魔法抗性。"
             },
             {
-              "id": 1320,
-              "name": "升级：收集者",
-              "description": "使用【收集者】的被动处决敌人时的处决阈值提升，并且提供额外金币。"
+              "id": 2127,
+              "name": "大师铸就",
+              "description": "使你的装备和强化符文伤害提升。"
             }
           ]
         },

@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 910,
   "name": "彗",
-  "rank": 24,
-  "winRate": 52.56,
+  "rank": 23,
+  "winRate": 52.58,
   "tier": "T3",
   "balanceAdjustments": [
     {
@@ -103,12 +103,6 @@
               "highlighted": true
             },
             {
-              "id": 3051,
-              "name": "蓝色屏障",
-              "description": "获得持续秒的护盾，数额相当于你花费的法力值。",
-              "highlighted": true
-            },
-            {
               "id": 1205,
               "name": "物理转魔法",
               "description": "将额外攻击力转化为法术强度，并获得法术强度。"
@@ -152,6 +146,11 @@
               "id": 1416,
               "name": "海克斯科技龙魂",
               "description": "周期性地使你的下一个伤害型技能或攻击触发一道闪电爆裂，连锁穿过敌人以造成伤害和减速。"
+            },
+            {
+              "id": 3051,
+              "name": "蓝色屏障",
+              "description": "获得持续秒的护盾，数额相当于你花费的法力值。"
             },
             {
               "id": 1056,

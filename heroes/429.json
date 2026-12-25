@@ -3,7 +3,7 @@
   "id": 429,
   "name": "卡莉丝塔",
   "rank": 95,
-  "winRate": 49.07,
+  "winRate": 49.06,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -322,14 +322,14 @@
               "gameplay": "![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:收集者](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6676.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) \n\n亮剑开局来直接出狂妄，后面来的话就不要出了，直接补死舞"
             },
             {
-              "id": 1054,
-              "name": "物法皆修",
-              "description": "你的每次攻击为你提供可叠加的法术强度，并且你的每次技能为你提供可叠加的攻击力，"
-            },
-            {
               "id": 1053,
               "name": "科学狂人",
               "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
+            },
+            {
+              "id": 1054,
+              "name": "物法皆修",
+              "description": "你的每次攻击为你提供可叠加的法术强度，并且你的每次技能为你提供可叠加的攻击力，"
             },
             {
               "id": 1027,
@@ -357,9 +357,9 @@
               "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。"
             },
             {
-              "id": 2141,
-              "name": "终极九头蛇",
-              "description": "完成一个【九头蛇】装备时获得【提亚马特】；集齐巨型/贪欲/亵渎九头蛇后获得【终极九头蛇】"
+              "id": 2098,
+              "name": "吃过路兵",
+              "description": "周期性地识别出敌方英雄身上的破绽。 用攻击或技能命中它们时，会造成最大生命值真实伤害、回复生命值并提供移动速度。这些效果可以叠加。"
             }
           ]
         }

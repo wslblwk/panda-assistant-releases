@@ -3,7 +3,7 @@
   "id": 29,
   "name": "图奇",
   "rank": 132,
-  "winRate": 47.65,
+  "winRate": 47.66,
   "tier": "T5",
   "fatedWeapons": [
     {
@@ -131,25 +131,25 @@
               "description": "你可以使用你的暴击几率(最大几率)来进行会心防御，使你有一定几率来使所受伤害降低。获得暴击几率。"
             },
             {
+              "id": 1034,
+              "name": "防护面纱",
+              "description": "获得一层法术护盾来格挡下一个敌方技能。秒冷却时间。"
+            },
+            {
               "id": 2009,
               "name": "狂热者",
               "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。"
             },
             {
-              "id": 1034,
-              "name": "防护面纱",
-              "description": "获得一层法术护盾来格挡下一个敌方技能。秒冷却时间。"
+              "id": 1051,
+              "name": "点亮他们！",
+              "description": "每第4次攻击发射4个飞弹以造成魔法伤害。"
             },
             {
               "id": 3063,
               "name": "溺水之赠礼",
               "description": "额外生命值转化为穿甲。获得穿甲。",
               "gameplay": "如果刺客拿到，比如劫、男刀等，可出以下装备，穿甲属性拉满：\n\n![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:朔极之矛](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3161.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:焚天](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6610.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:霸王血铠](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2501.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:黑色切割者](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3071.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:公理圆弧](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6696.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
-            },
-            {
-              "id": 1051,
-              "name": "点亮他们！",
-              "description": "每第4次攻击发射4个飞弹以造成魔法伤害。"
             },
             {
               "id": 1105,
@@ -307,14 +307,14 @@
               "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
             },
             {
-              "id": 3079,
-              "name": "死之舞",
-              "description": "将一个召唤师技能替换为与死亡共舞一曲。与死亡共舞一曲：向前闪烁并进入不可被击杀状态。在秒内参与击杀一个英雄，否则你会直接阵亡。"
-            },
-            {
               "id": 1115,
               "name": "最万用的瞄准镜",
               "description": "获得攻击距离，如果你是远程英雄则降低至攻击距离。"
+            },
+            {
+              "id": 3079,
+              "name": "死之舞",
+              "description": "将一个召唤师技能替换为与死亡共舞一曲。与死亡共舞一曲：向前闪烁并进入不可被击杀状态。在秒内参与击杀一个英雄，否则你会直接阵亡。"
             },
             {
               "id": 2141,
@@ -322,14 +322,14 @@
               "description": "完成一个【九头蛇】装备时获得【提亚马特】；集齐巨型/贪欲/亵渎九头蛇后获得【终极九头蛇】"
             },
             {
-              "id": 1081,
-              "name": "踢踏舞",
-              "description": "你的攻击会为你提供移动速度。获得攻击速度。"
-            },
-            {
               "id": 1344,
               "name": "最终形态",
               "description": "在施放你的终极技能时，获得持续秒的最大生命值护盾、全能吸血和额外移动速度。(秒冷却时间)"
+            },
+            {
+              "id": 1081,
+              "name": "踢踏舞",
+              "description": "你的攻击会为你提供移动速度。获得攻击速度。"
             },
             {
               "id": 3048,
@@ -563,14 +563,14 @@
               "description": "受到伤害导致你的生命值低于时，会释放一道冲击波，对附近敌人造成伤害并将其击退，同时为你周围大范围区域内的所有友方英雄回复生命值。"
             },
             {
-              "id": 1129,
-              "name": "神射法师",
-              "description": "你的攻击造成相当于你100%法术强度的额外物理伤害。"
-            },
-            {
               "id": 1038,
               "name": "有始有终",
               "description": "获得先攻和黑暗收割基石符文。先攻：当你率先进入英雄战斗后，在秒内可以造成额外伤害，并且基于造成的伤害获得金币。黑暗收割：伤害一名低生命值的英雄时会造成自适应伤害并从该猎物身上收割灵魂。"
+            },
+            {
+              "id": 1129,
+              "name": "神射法师",
+              "description": "你的攻击造成相当于你100%法术强度的额外物理伤害。"
             },
             {
               "id": 3116,
@@ -667,14 +667,14 @@
               "description": "获得3个随机龙魂。"
             },
             {
-              "id": 3079,
-              "name": "死之舞",
-              "description": "将一个召唤师技能替换为与死亡共舞一曲。与死亡共舞一曲：向前闪烁并进入不可被击杀状态。在秒内参与击杀一个英雄，否则你会直接阵亡。"
-            },
-            {
               "id": 1344,
               "name": "最终形态",
               "description": "在施放你的终极技能时，获得持续秒的最大生命值护盾、全能吸血和额外移动速度。(秒冷却时间)"
+            },
+            {
+              "id": 3079,
+              "name": "死之舞",
+              "description": "将一个召唤师技能替换为与死亡共舞一曲。与死亡共舞一曲：向前闪烁并进入不可被击杀状态。在秒内参与击杀一个英雄，否则你会直接阵亡。"
             },
             {
               "id": 2135,

@@ -3,7 +3,7 @@
   "id": 43,
   "name": "卡尔玛",
   "rank": 102,
-  "winRate": 48.81,
+  "winRate": 48.79,
   "tier": "T5",
   "fatedWeapons": [
     {
@@ -444,15 +444,15 @@
               "highlighted": true
             },
             {
-              "id": 1318,
-              "name": "升级：中娅",
-              "description": "【中娅沙漏】的冷却时间降低至秒。你现在可以在【中娅沙漏】、【探索者的护臂】或【沃格勒特的巫师帽】主动效果持续期间移动。",
-              "highlighted": true
-            },
-            {
               "id": 1205,
               "name": "物理转魔法",
               "description": "将额外攻击力转化为法术强度，并获得法术强度。",
+              "highlighted": true
+            },
+            {
+              "id": 1318,
+              "name": "升级：中娅",
+              "description": "【中娅沙漏】的冷却时间降低至秒。你现在可以在【中娅沙漏】、【探索者的护臂】或【沃格勒特的巫师帽】主动效果持续期间移动。",
               "highlighted": true
             },
             {
@@ -461,14 +461,14 @@
               "description": "获得移动速度，在受到伤害后失效秒。"
             },
             {
-              "id": 3059,
-              "name": "没法力，没问题",
-              "description": "来自你的装备的法力值转化为法术强度。使你的总法术强度提升。"
-            },
-            {
               "id": 1097,
               "name": "巫师式思考",
               "description": "获得法术强度。"
+            },
+            {
+              "id": 3059,
+              "name": "没法力，没问题",
+              "description": "来自你的装备的法力值转化为法术强度。使你的总法术强度提升。"
             },
             {
               "id": 3051,
@@ -538,16 +538,16 @@
               "highlighted": true
             },
             {
-              "id": 3075,
-              "name": "反冲",
-              "description": "你的【技能】造成额外伤害并且你因反冲力而后退。",
-              "highlighted": true
-            },
-            {
               "id": 2083,
               "name": "牙仙子",
               "description": "爆裂敌人会掉落牙齿。拾取牙齿会提供给你永久的穿甲和法术穿透。",
-              "gameplay": "开局牙仙子，下面出装能最大程度的触发牙仙子\n\n**法师英雄出装：** ![装备:守护者法球](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3112.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**物理英雄出装：**  ![装备:守护者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3177.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
+              "gameplay": "开局牙仙子，下面出装能最大程度的触发牙仙子\n\n**法师英雄出装：** ![装备:守护者法球](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3112.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**物理英雄出装：**  ![装备:守护者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3177.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
+              "highlighted": true
+            },
+            {
+              "id": 3075,
+              "name": "反冲",
+              "description": "你的【技能】造成额外伤害并且你因反冲力而后退。"
             },
             {
               "id": 1038,
@@ -670,11 +670,6 @@
               "description": "获得3个随机龙魂。"
             },
             {
-              "id": 1011,
-              "name": "你摸不到",
-              "description": "施放你的终极技能会使你进入持续秒的的免疫伤害状态(秒冷却时间)。"
-            },
-            {
               "id": 1329,
               "name": "史上最大雪球",
               "description": "你的雪球获得技能急速。",
@@ -694,6 +689,11 @@
               "id": 2123,
               "name": "超负荷",
               "description": "使用另一个技能会重置技能的冷却时间。"
+            },
+            {
+              "id": 2104,
+              "name": "灵魄炸弹",
+              "description": "为友方英雄提供治疗和护盾时会为你积攒一颗【灵魄炸弹】。在满层时，投掷该炸弹至生命值最低的那个友军，从而对其和附近友军们提供治疗和护盾。"
             },
             {
               "id": 3149,

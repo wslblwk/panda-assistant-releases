@@ -2,7 +2,7 @@
   "schema": 1,
   "id": 887,
   "name": "格温",
-  "rank": 8,
+  "rank": 9,
   "winRate": 54.21,
   "tier": "T3",
   "fatedWeapons": [
@@ -142,14 +142,14 @@
               "description": "获得法术强度。"
             },
             {
-              "id": 1097,
-              "name": "巫师式思考",
-              "description": "获得法术强度。"
-            },
-            {
               "id": 1022,
               "name": "灵巧",
               "description": "获得攻击速度。"
+            },
+            {
+              "id": 1097,
+              "name": "巫师式思考",
+              "description": "获得法术强度。"
             },
             {
               "id": 1315,

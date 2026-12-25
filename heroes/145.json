@@ -228,15 +228,15 @@
               "highlighted": true
             },
             {
+              "id": 1373,
+              "name": "缩小引擎",
+              "description": "参与击杀后会让你变小并且获得技能急速和移动速度。"
+            },
+            {
               "id": 2083,
               "name": "牙仙子",
               "description": "爆裂敌人会掉落牙齿。拾取牙齿会提供给你永久的穿甲和法术穿透。",
               "gameplay": "开局牙仙子，下面出装能最大程度的触发牙仙子\n\n**法师英雄出装：** ![装备:守护者法球](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3112.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**物理英雄出装：**  ![装备:守护者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3177.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
-            },
-            {
-              "id": 1373,
-              "name": "缩小引擎",
-              "description": "参与击杀后会让你变小并且获得技能急速和移动速度。"
             },
             {
               "id": 2132,
@@ -255,14 +255,14 @@
               "description": "用技能命中敌方英雄以获得技能急速。"
             },
             {
-              "id": 1150,
-              "name": "面包和果酱",
-              "description": "你的技能获得技能急速。"
-            },
-            {
               "id": 1180,
               "name": "超强大脑",
               "description": "获得护盾值。阵亡时重置。"
+            },
+            {
+              "id": 1150,
+              "name": "面包和果酱",
+              "description": "你的技能获得技能急速。"
             },
             {
               "id": 1068,
@@ -650,15 +650,15 @@
               "description": "获得攻击距离。"
             },
             {
+              "id": 1077,
+              "name": "灵魂虹吸",
+              "description": "获得暴击几率和作用于暴击的生命偷取。"
+            },
+            {
               "id": 2096,
               "name": "小小的额外帮助",
               "tip": "E",
               "description": "在你的技能持续期间获得攻击距离和攻击速度。"
-            },
-            {
-              "id": 1077,
-              "name": "灵魂虹吸",
-              "description": "获得暴击几率和作用于暴击的生命偷取。"
             },
             {
               "id": 3132,
@@ -731,15 +731,15 @@
               "highlighted": true
             },
             {
-              "id": 2010,
-              "name": "双发快射",
-              "description": "你的暴击施加一次额外的攻击特效。获得暴击几率。",
+              "id": 1081,
+              "name": "踢踏舞",
+              "description": "你的攻击会为你提供移动速度。获得攻击速度。",
               "highlighted": true
             },
             {
-              "id": 1081,
-              "name": "踢踏舞",
-              "description": "你的攻击会为你提供移动速度。获得攻击速度。"
+              "id": 2010,
+              "name": "双发快射",
+              "description": "你的暴击施加一次额外的攻击特效。获得暴击几率。"
             },
             {
               "id": 1115,
