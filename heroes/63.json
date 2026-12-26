@@ -203,15 +203,16 @@
           "tier": "金色",
           "assets": [
             {
+              "id": 2132,
+              "name": "术士果汁盒",
+              "description": "获得全能吸血。",
+              "highlighted": true
+            },
+            {
               "id": 1373,
               "name": "缩小引擎",
               "description": "参与击杀后会让你变小并且获得技能急速和移动速度。",
               "highlighted": true
-            },
-            {
-              "id": 2132,
-              "name": "术士果汁盒",
-              "description": "获得全能吸血。"
             },
             {
               "id": 3086,

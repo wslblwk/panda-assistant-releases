@@ -3,7 +3,7 @@
   "id": 268,
   "name": "阿兹尔",
   "rank": 116,
-  "winRate": 48.02,
+  "winRate": 48.03,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -123,6 +123,12 @@
           "tier": "银色",
           "assets": [
             {
+              "id": 2009,
+              "name": "狂热者",
+              "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。",
+              "highlighted": true
+            },
+            {
               "id": 3085,
               "name": "灵魂乐流",
               "description": "施放【技能】会为你提供持续一段时间的攻击速度。",
@@ -133,11 +139,6 @@
               "name": "渴血",
               "description": "获得全能吸血。",
               "highlighted": true
-            },
-            {
-              "id": 2009,
-              "name": "狂热者",
-              "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。"
             },
             {
               "id": 1022,
@@ -235,6 +236,12 @@
               "highlighted": true
             },
             {
+              "id": 1180,
+              "name": "超强大脑",
+              "description": "获得护盾值。阵亡时重置。",
+              "highlighted": true
+            },
+            {
               "id": 1104,
               "name": "仆从大师",
               "description": "你的召唤物获得体型提升、生命值和伤害。"
@@ -277,9 +284,9 @@
               "description": "普攻和技能在命中时造成额外魔法伤害并对敌方英雄施加层数。在满层时，消耗所有层数，基于已损失生命值造成魔法伤害，并基于造成的伤害回复生命值。"
             },
             {
-              "id": 3150,
-              "name": "升级：风暴狂涌",
-              "description": "风暴狂涌 - 风啸现在总会在一个区域内引爆，基于最大生命值造成魔法伤害。被初段引爆命中的敌方英雄会被风啸标记。获得金币。"
+              "id": 3058,
+              "name": "嗡嗡怪兽",
+              "description": "攻击力转化为攻击速度。普攻附带额外魔法伤害攻击特效。"
             },
             {
               "id": 2083,
@@ -288,14 +295,9 @@
               "gameplay": "开局牙仙子，下面出装能最大程度的触发牙仙子\n\n**法师英雄出装：** ![装备:守护者法球](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3112.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**物理英雄出装：**  ![装备:守护者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3177.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 3058,
-              "name": "嗡嗡怪兽",
-              "description": "攻击力转化为攻击速度。普攻附带额外魔法伤害攻击特效。"
-            },
-            {
-              "id": 1068,
-              "name": "循环往复",
-              "description": "获得60技能急速。"
+              "id": 3150,
+              "name": "升级：风暴狂涌",
+              "description": "风暴狂涌 - 风啸现在总会在一个区域内引爆，基于最大生命值造成魔法伤害。被初段引爆命中的敌方英雄会被风啸标记。获得金币。"
             }
           ]
         },
@@ -303,15 +305,15 @@
           "tier": "棱彩",
           "assets": [
             {
-              "id": 1156,
-              "name": "沃格勒特的巫师帽",
-              "description": "立刻获得一个无用大棒。",
-              "highlighted": true
-            },
-            {
               "id": 1004,
               "name": "回归基本功",
               "description": "你的终极技能已被封印。获得技能伤害、治疗效果、护盾，和技能急速。",
+              "highlighted": true
+            },
+            {
+              "id": 1156,
+              "name": "沃格勒特的巫师帽",
+              "description": "立刻获得一个无用大棒。",
               "highlighted": true
             },
             {
@@ -382,9 +384,9 @@
               "description": "任务：参与击杀次。"
             },
             {
-              "id": 1310,
-              "name": "小丑学院",
-              "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。"
+              "id": 1081,
+              "name": "踢踏舞",
+              "description": "你的攻击会为你提供移动速度。获得攻击速度。"
             }
           ]
         }

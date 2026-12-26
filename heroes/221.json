@@ -3,7 +3,7 @@
   "id": 221,
   "name": "泽丽",
   "rank": 148,
-  "winRate": 46.8,
+  "winRate": 46.74,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -141,6 +141,12 @@
               "highlighted": true
             },
             {
+              "id": 1026,
+              "name": "唯快不破",
+              "description": "你每比目标多10移动速度，则对其多造成额外伤害。",
+              "highlighted": true
+            },
+            {
               "id": 1022,
               "name": "灵巧",
               "description": "获得攻击速度。"
@@ -159,11 +165,6 @@
               "id": 1206,
               "name": "魔法转物理",
               "description": "将法术强度转化为额外攻击力，并获得攻击力。"
-            },
-            {
-              "id": 1026,
-              "name": "唯快不破",
-              "description": "你每比目标多10移动速度，则对其多造成额外伤害。"
             },
             {
               "id": 1051,

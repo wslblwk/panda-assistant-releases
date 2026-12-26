@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 134,
   "name": "辛德拉",
-  "rank": 54,
-  "winRate": 50.67,
+  "rank": 53,
+  "winRate": 50.69,
   "tier": "T4",
   "balanceAdjustments": [
     {
@@ -271,9 +271,9 @@
               "description": "获得移动速度，相当于你的技能急速。"
             },
             {
-              "id": 2103,
-              "name": "狙神飞星",
-              "description": "任务：用技能狙击个敌方英雄"
+              "id": 1133,
+              "name": "魔法飞弹",
+              "description": "造成技能伤害会对其发射个飞弹，每个造成基于飞行距离的百分比最大生命值的真实伤害。"
             }
           ]
         },

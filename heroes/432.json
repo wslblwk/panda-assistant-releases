@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 432,
   "name": "巴德",
-  "rank": 133,
-  "winRate": 47.65,
+  "rank": 132,
+  "winRate": 47.68,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -106,15 +106,15 @@
           "tier": "银色",
           "assets": [
             {
-              "id": 3059,
-              "name": "没法力，没问题",
-              "description": "来自你的装备的法力值转化为法术强度。使你的总法术强度提升。",
-              "highlighted": true
-            },
-            {
               "id": 1205,
               "name": "物理转魔法",
               "description": "将额外攻击力转化为法术强度，并获得法术强度。",
+              "highlighted": true
+            },
+            {
+              "id": 3059,
+              "name": "没法力，没问题",
+              "description": "来自你的装备的法力值转化为法术强度。使你的总法术强度提升。",
               "highlighted": true
             },
             {
@@ -139,14 +139,14 @@
               "description": "获得法术强度。"
             },
             {
-              "id": 1305,
-              "name": "练腿日",
-              "description": "获得移动速度和减速抗性。"
-            },
-            {
               "id": 3121,
               "name": "水果化",
               "description": "参与击杀会引发水果爆炸。水果可回复生命值和法力值。"
+            },
+            {
+              "id": 1305,
+              "name": "练腿日",
+              "description": "获得移动速度和减速抗性。"
             },
             {
               "id": 1333,
@@ -159,14 +159,14 @@
               "description": "施放【技能】会为你提供持续一段时间的攻击速度。"
             },
             {
-              "id": 1022,
-              "name": "灵巧",
-              "description": "获得攻击速度。"
-            },
-            {
               "id": 2127,
               "name": "大师铸就",
               "description": "使你的装备和强化符文伤害提升。"
+            },
+            {
+              "id": 1022,
+              "name": "灵巧",
+              "description": "获得攻击速度。"
             },
             {
               "id": 1136,
@@ -218,14 +218,14 @@
               "gameplay": "先出  ![装备:禁忌雕像](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3114.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  x 5，后续合成  ![装备:月石再生器](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6617.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:耳语头环](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2526.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:黎明核心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6621.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:流水法杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6616.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:炽热香炉](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n如果有蛋白粉奶昔，直接出：![装备:冰霜之心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3110.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:耳语头环](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2526.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:败魔](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:自然之力](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4401.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 1129,
-              "name": "神射法师",
-              "description": "你的攻击造成相当于你100%法术强度的额外物理伤害。"
-            },
-            {
               "id": 1420,
               "name": "咏叹奏鸣",
               "description": "以一个不断交替的旋律来自动施放【坚毅咏叹调】和【迅捷奏鸣曲】。"
+            },
+            {
+              "id": 1129,
+              "name": "神射法师",
+              "description": "你的攻击造成相当于你100%法术强度的额外物理伤害。"
             },
             {
               "id": 3078,
@@ -259,11 +259,6 @@
               "description": "你的【咒刃】效果造成额外目标最大生命值物理伤害并治疗你自身。此外，获得250金币。"
             },
             {
-              "id": 1067,
-              "name": "活力焕发",
-              "description": "使用技能时回复生命值。"
-            },
-            {
               "id": 1353,
               "name": "坦克引擎",
               "tip": "出肉，然后和回城联动",
@@ -273,6 +268,11 @@
               "id": 1118,
               "name": "会心治疗",
               "description": "你的治疗和护盾可以暴击，获得额外数额的效果。获得暴击几率。"
+            },
+            {
+              "id": 1067,
+              "name": "活力焕发",
+              "description": "使用技能时回复生命值。"
             },
             {
               "id": 1301,
@@ -291,26 +291,16 @@
               "highlighted": true
             },
             {
-              "id": 1379,
-              "name": "升级：花晓之剑",
-              "description": "你的攻击造成更少伤害但你获得大幅攻击速度。使来自【花晓之剑】的治疗效果提升。",
-              "highlighted": true
-            },
-            {
               "id": 1156,
               "name": "沃格勒特的巫师帽",
               "description": "立刻获得一个无用大棒。",
               "highlighted": true
             },
             {
-              "id": 1053,
-              "name": "科学狂人",
-              "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
-            },
-            {
-              "id": 1389,
-              "name": "男爵之手",
-              "description": "获得适应之力。附近友方小兵都获得极大增强。"
+              "id": 1379,
+              "name": "升级：花晓之剑",
+              "description": "你的攻击造成更少伤害但你获得大幅攻击速度。使来自【花晓之剑】的治疗效果提升。",
+              "highlighted": true
             },
             {
               "id": 1095,
@@ -318,19 +308,29 @@
               "description": "你的治疗效果和 护盾效果还会提升目标的 护甲和 魔法抗性，这些加成 持续3秒。"
             },
             {
+              "id": 1389,
+              "name": "男爵之手",
+              "description": "获得适应之力。附近友方小兵都获得极大增强。"
+            },
+            {
+              "id": 1053,
+              "name": "科学狂人",
+              "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
+            },
+            {
               "id": 1324,
               "name": "蛋白粉奶昔",
               "description": "获得治疗和护盾强度，基于额外护甲和魔法抗性。"
             },
             {
-              "id": 1154,
-              "name": "海牛阿福的勇士",
-              "description": "任务：参与击杀次。"
-            },
-            {
               "id": 1195,
               "name": "巨人杀手",
               "description": "体型变小，获得移动速度，并基于敌方英雄体型大于你的程度造成到额外伤害。"
+            },
+            {
+              "id": 1154,
+              "name": "海牛阿福的勇士",
+              "description": "任务：参与击杀次。"
             },
             {
               "id": 2104,
@@ -663,14 +663,14 @@
               "description": "获得适应之力。附近友方小兵都获得极大增强。"
             },
             {
-              "id": 1154,
-              "name": "海牛阿福的勇士",
-              "description": "任务：参与击杀次。"
-            },
-            {
               "id": 1310,
               "name": "小丑学院",
               "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。"
+            },
+            {
+              "id": 1154,
+              "name": "海牛阿福的勇士",
+              "description": "任务：参与击杀次。"
             },
             {
               "id": 1054,
