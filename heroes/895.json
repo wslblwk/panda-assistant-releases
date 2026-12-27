@@ -3,24 +3,14 @@
   "id": 895,
   "name": "尼菈",
   "rank": 32,
-  "winRate": 51.93,
+  "winRate": 51.95,
   "tier": "T5",
   "fatedWeapons": [
-    {
-      "id": 6695,
-      "name": "巨蛇之牙",
-      "description": "55攻击力\n15穿甲\n掠盾者\n对一名敌方英雄造成伤害时，会使其获得的护盾值降低0%，持续3秒。\n如果该敌方英雄尚未被掠盾者影响，会使其身上的所有护盾降低0%。",
-      "labels": [
-        "胜率最高"
-      ]
-    },
     {
       "id": 2517,
       "name": "无穷饥渴",
       "description": "65攻击力\n5%全能吸血\n20%韧性\n饥馑\n获得技能急速，基于你的额外攻击力。\n盛宴\n如果一名在近期曾被你造成过伤害的英雄阵亡，则获得持续适中时长的全能吸血。",
-      "labels": [
-        "最多人出"
-      ]
+      "labels": []
     }
   ],
   "builds": [
@@ -109,15 +99,15 @@
               "highlighted": true
             },
             {
-              "id": 3085,
-              "name": "灵魂乐流",
-              "description": "施放【技能】会为你提供持续一段时间的攻击速度。",
-              "highlighted": true
-            },
-            {
               "id": 1080,
               "name": "会心防御",
               "description": "你可以使用你的暴击几率(最大几率)来进行会心防御，使你有一定几率来使所受伤害降低。获得暴击几率。",
+              "highlighted": true
+            },
+            {
+              "id": 3085,
+              "name": "灵魂乐流",
+              "description": "施放【技能】会为你提供持续一段时间的攻击速度。",
               "highlighted": true
             },
             {
@@ -132,14 +122,14 @@
               "description": "获得全能吸血。"
             },
             {
-              "id": 1022,
-              "name": "灵巧",
-              "description": "获得攻击速度。"
-            },
-            {
               "id": 1320,
               "name": "升级：收集者",
               "description": "使用【收集者】的被动处决敌人时的处决阈值提升，并且提供额外金币。"
+            },
+            {
+              "id": 1022,
+              "name": "灵巧",
+              "description": "获得攻击速度。"
             },
             {
               "id": 2157,
@@ -274,9 +264,9 @@
               "description": "任务：用【技能】命中敌人次。"
             },
             {
-              "id": 3039,
-              "name": "拯救",
-              "description": "受到伤害导致你的生命值低于时，会释放一道冲击波，对附近敌人造成伤害并将其击退，同时为你周围大范围区域内的所有友方英雄回复生命值。"
+              "id": 1322,
+              "name": "罪恶快感",
+              "description": "参与击杀后，获得持续秒的移动速度和攻击速度。"
             }
           ]
         },
@@ -368,10 +358,9 @@
               "description": "任务：参与击杀次。"
             },
             {
-              "id": 1329,
-              "name": "史上最大雪球",
-              "description": "你的雪球获得技能急速。",
-              "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
+              "id": 1058,
+              "name": "秘术冲拳",
+              "description": "使你的各个基础技能的冷却时间缩减其剩余冷却时间。"
             }
           ]
         }

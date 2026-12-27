@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 240,
   "name": "克烈",
-  "rank": 81,
-  "winRate": 49.65,
+  "rank": 76,
+  "winRate": 49.7,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -154,14 +154,14 @@
               "description": "获得移动速度和减速抗性。"
             },
             {
-              "id": 2127,
-              "name": "大师铸就",
-              "description": "使你的装备和强化符文伤害提升。"
-            },
-            {
               "id": 1022,
               "name": "灵巧",
               "description": "获得攻击速度。"
+            },
+            {
+              "id": 2127,
+              "name": "大师铸就",
+              "description": "使你的装备和强化符文伤害提升。"
             },
             {
               "id": 1073,
@@ -243,14 +243,14 @@
               "description": "获得生命值，但你造成的伤害降低。"
             },
             {
-              "id": 2091,
-              "name": "无尽大杀四方",
-              "description": "在战斗状态下，自动施放一次环形斧头挥舞从而造成物理伤害。被斧刃命中的敌人们受到额外伤害并治疗你。"
-            },
-            {
               "id": 1071,
               "name": "更万用的瞄准镜",
               "description": "获得攻击距离。"
+            },
+            {
+              "id": 2091,
+              "name": "无尽大杀四方",
+              "description": "在战斗状态下，自动施放一次环形斧头挥舞从而造成物理伤害。被斧刃命中的敌人们受到额外伤害并治疗你。"
             },
             {
               "id": 1029,
@@ -328,14 +328,14 @@
               "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 1115,
-              "name": "最万用的瞄准镜",
-              "description": "获得攻击距离，如果你是远程英雄则降低至攻击距离。"
-            },
-            {
               "id": 1310,
               "name": "小丑学院",
               "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。"
+            },
+            {
+              "id": 1115,
+              "name": "最万用的瞄准镜",
+              "description": "获得攻击距离，如果你是远程英雄则降低至攻击距离。"
             },
             {
               "id": 1225,

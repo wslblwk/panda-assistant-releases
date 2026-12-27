@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 62,
   "name": "孙悟空",
-  "rank": 93,
-  "winRate": 49.1,
+  "rank": 94,
+  "winRate": 49.09,
   "tier": "T4",
   "fatedWeapons": [
     {
@@ -177,14 +177,14 @@
               "description": "获得全能吸血。"
             },
             {
-              "id": 2127,
-              "name": "大师铸就",
-              "description": "使你的装备和强化符文伤害提升。"
-            },
-            {
               "id": 1025,
               "name": "俯冲轰炸",
               "description": "在你阵亡时爆炸，对附近的敌人们造成目标最大生命值的真实伤害。"
+            },
+            {
+              "id": 2127,
+              "name": "大师铸就",
+              "description": "使你的装备和强化符文伤害提升。"
             },
             {
               "id": 1305,
@@ -250,14 +250,14 @@
               "description": "任务：持有【心之钢】且层数在层或以上。"
             },
             {
-              "id": 3116,
-              "name": "将他们放倒倒倒",
-              "description": "普攻和技能在命中时造成额外魔法伤害并对敌方英雄施加层数。在满层时，消耗所有层数，基于已损失生命值造成魔法伤害，并基于造成的伤害回复生命值。"
-            },
-            {
               "id": 1029,
               "name": "虚幻武器",
               "description": "你的技能可施加。每个目标有1秒冷却时间。"
+            },
+            {
+              "id": 3116,
+              "name": "将他们放倒倒倒",
+              "description": "普攻和技能在命中时造成额外魔法伤害并对敌方英雄施加层数。在满层时，消耗所有层数，基于已损失生命值造成魔法伤害，并基于造成的伤害回复生命值。"
             },
             {
               "id": 2083,
@@ -343,14 +343,14 @@
               "description": "使你的各个基础技能的冷却时间缩减其剩余冷却时间。"
             },
             {
-              "id": 1388,
-              "name": "无限循环往复",
-              "description": "获得技能急速，外加每次参与击杀技能急速。"
-            },
-            {
               "id": 1019,
               "name": "全凭身法",
               "description": "你的冲刺、跳跃、闪烁或传送类技能获得技能急速。"
+            },
+            {
+              "id": 1388,
+              "name": "无限循环往复",
+              "description": "获得技能急速，外加每次参与击杀技能急速。"
             },
             {
               "id": 1004,
@@ -368,15 +368,15 @@
               "description": "在施放你的终极技能后，重置你所有基础技能的冷却时间。(秒冷却时间)"
             },
             {
+              "id": 1001,
+              "name": "泰坦的坚决",
+              "description": "在承受或造成伤害时获得层数。每层，获得适应之力、护甲、魔法抗性、体型和韧性。"
+            },
+            {
               "id": 1329,
               "name": "史上最大雪球",
               "description": "你的雪球获得技能急速。",
               "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
-            },
-            {
-              "id": 1001,
-              "name": "泰坦的坚决",
-              "description": "在承受或造成伤害时获得层数。每层，获得适应之力、护甲、魔法抗性、体型和韧性。"
             },
             {
               "id": 2005,

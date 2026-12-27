@@ -183,9 +183,9 @@
               "description": "使你的最大生命值提升，数额相当于你一半的法力值。"
             },
             {
-              "id": 1007,
-              "name": "大力",
-              "description": "获得 攻击力。"
+              "id": 1025,
+              "name": "俯冲轰炸",
+              "description": "在你阵亡时爆炸，对附近的敌人们造成目标最大生命值的真实伤害。"
             }
           ]
         },
@@ -337,6 +337,11 @@
               "description": "获得3个随机龙魂。"
             },
             {
+              "id": 1389,
+              "name": "男爵之手",
+              "description": "获得适应之力。附近友方小兵都获得极大增强。"
+            },
+            {
               "id": 2115,
               "name": "软弹啪叽抓",
               "description": "偶尔对所有附近的敌方英雄放出软弹啪叽的手，然后用灵链系住。你的下次攻击将拉拽所有被系住的敌人。"
@@ -355,11 +360,6 @@
               "id": 3016,
               "name": "伤不过三",
               "description": "对一个敌方英雄的每第三次连续的攻击造成真实伤害并永久提升由这个技能造成的伤害。"
-            },
-            {
-              "id": 2098,
-              "name": "吃过路兵",
-              "description": "周期性地识别出敌方英雄身上的破绽。 用攻击或技能命中它们时，会造成最大生命值真实伤害、回复生命值并提供移动速度。这些效果可以叠加。"
             },
             {
               "id": 1329,
@@ -507,19 +507,14 @@
               "description": "造成技能伤害时，发射1+个飞弹，每个造成魔法伤害。"
             },
             {
-              "id": 1051,
-              "name": "点亮他们！",
-              "description": "每第4次攻击发射4个飞弹以造成魔法伤害。"
-            },
-            {
               "id": 1105,
               "name": "家园卫士",
               "description": "获得移动速度，在受到伤害后失效秒。"
             },
             {
-              "id": 1046,
-              "name": "炼狱龙魂",
-              "description": "你获得炼狱龙魂，使用技能或攻击命中敌人时造成额外伤害。"
+              "id": 1051,
+              "name": "点亮他们！",
+              "description": "每第4次攻击发射4个飞弹以造成魔法伤害。"
             },
             {
               "id": 1060,
@@ -530,6 +525,11 @@
               "id": 1170,
               "name": "万用瞄准镜",
               "description": "获得攻击距离。"
+            },
+            {
+              "id": 1025,
+              "name": "俯冲轰炸",
+              "description": "在你阵亡时爆炸，对附近的敌人们造成目标最大生命值的真实伤害。"
             },
             {
               "id": 1181,
@@ -554,16 +554,16 @@
               "highlighted": true
             },
             {
+              "id": 1084,
+              "name": "穿针引线",
+              "description": "获得护甲穿透和法术穿透。",
+              "highlighted": true
+            },
+            {
               "id": 2083,
               "name": "牙仙子",
               "description": "爆裂敌人会掉落牙齿。拾取牙齿会提供给你永久的穿甲和法术穿透。",
               "gameplay": "开局牙仙子，下面出装能最大程度的触发牙仙子\n\n**法师英雄出装：** ![装备:守护者法球](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3112.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**物理英雄出装：**  ![装备:守护者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3177.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
-              "highlighted": true
-            },
-            {
-              "id": 1084,
-              "name": "穿针引线",
-              "description": "获得护甲穿透和法术穿透。",
               "highlighted": true
             },
             {
@@ -582,9 +582,9 @@
               "description": "参与击杀后会让你变小并且获得技能急速和移动速度。"
             },
             {
-              "id": 1322,
-              "name": "罪恶快感",
-              "description": "参与击杀后，获得持续秒的移动速度和攻击速度。"
+              "id": 1038,
+              "name": "有始有终",
+              "description": "获得先攻和黑暗收割基石符文。先攻：当你率先进入英雄战斗后，在秒内可以造成额外伤害，并且基于造成的伤害获得金币。黑暗收割：伤害一名低生命值的英雄时会造成自适应伤害并从该猎物身上收割灵魂。"
             },
             {
               "id": 3004,
@@ -592,9 +592,9 @@
               "description": "将一个召唤师技能替换为罪恶快感！罪恶快感！驾驭一枚飞弹，它会在命中敌方英雄、建筑物或墙体后爆炸。爆炸半径内的敌人会受到物理伤害。"
             },
             {
-              "id": 3118,
-              "name": "奥术公理",
-              "description": "在你对一名敌方英雄造成伤害后，如果该英雄在秒内阵亡，则会返还你终极技能的部分总冷却时间。"
+              "id": 1322,
+              "name": "罪恶快感",
+              "description": "参与击杀后，获得持续秒的移动速度和攻击速度。"
             },
             {
               "id": 3086,

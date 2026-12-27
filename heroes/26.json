@@ -3,7 +3,7 @@
   "id": 26,
   "name": "基兰",
   "rank": 29,
-  "winRate": 52.44,
+  "winRate": 52.45,
   "tier": "T4",
   "fatedWeapons": [
     {
@@ -275,14 +275,14 @@
               "description": "任务：用【技能】命中敌人次。"
             },
             {
-              "id": 1103,
-              "name": "面包和黄油",
-              "description": "你的Q获得技能急速。"
-            },
-            {
               "id": 2132,
               "name": "术士果汁盒",
               "description": "获得全能吸血。"
+            },
+            {
+              "id": 1103,
+              "name": "面包和黄油",
+              "description": "你的Q获得技能急速。"
             },
             {
               "id": 1390,

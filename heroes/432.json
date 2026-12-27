@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 432,
   "name": "巴德",
-  "rank": 132,
-  "winRate": 47.68,
+  "rank": 130,
+  "winRate": 47.71,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -139,14 +139,14 @@
               "description": "获得法术强度。"
             },
             {
-              "id": 3121,
-              "name": "水果化",
-              "description": "参与击杀会引发水果爆炸。水果可回复生命值和法力值。"
-            },
-            {
               "id": 1305,
               "name": "练腿日",
               "description": "获得移动速度和减速抗性。"
+            },
+            {
+              "id": 3121,
+              "name": "水果化",
+              "description": "参与击杀会引发水果爆炸。水果可回复生命值和法力值。"
             },
             {
               "id": 1333,
@@ -179,14 +179,14 @@
               "description": "在为你的友军提供增益效果、治疗效果或护盾效果时，会对其附近的敌人们造成真实伤害和持续2秒的减速。(秒冷却时间)"
             },
             {
-              "id": 2016,
-              "name": "注魔",
-              "description": "攻击特效消耗法力值以造成魔法伤害，这个伤害可以暴击。"
-            },
-            {
               "id": 1051,
               "name": "点亮他们！",
               "description": "每第4次攻击发射4个飞弹以造成魔法伤害。"
+            },
+            {
+              "id": 1087,
+              "name": "台风",
+              "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。"
             }
           ]
         },
@@ -206,16 +206,16 @@
               "highlighted": true
             },
             {
-              "id": 1005,
-              "name": "喂呜喂呜",
-              "description": "在朝着低生命值的友军移动时，获得移动速度。你的治疗和护盾获得提升，基于你目标的低生命值程度。",
-              "highlighted": true
-            },
-            {
               "id": 3163,
               "name": "迷人蝴蝶",
               "description": "为友方英雄提供治疗或护盾时，会聚集蝴蝶。在收集只蝴蝶之后，对一个敌方英雄造成伤害时会将它们发射出去以造成魔法伤害。",
-              "gameplay": "先出  ![装备:禁忌雕像](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3114.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  x 5，后续合成  ![装备:月石再生器](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6617.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:耳语头环](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2526.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:黎明核心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6621.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:流水法杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6616.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:炽热香炉](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n如果有蛋白粉奶昔，直接出：![装备:冰霜之心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3110.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:耳语头环](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2526.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:败魔](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:自然之力](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4401.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
+              "gameplay": "先出  ![装备:禁忌雕像](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3114.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  x 5，后续合成  ![装备:月石再生器](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6617.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:耳语头环](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2526.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:黎明核心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6621.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:流水法杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6616.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:炽热香炉](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n如果有蛋白粉奶昔，直接出：![装备:冰霜之心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3110.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:耳语头环](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2526.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:败魔](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2504.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:自然之力](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4401.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
+              "highlighted": true
+            },
+            {
+              "id": 1005,
+              "name": "喂呜喂呜",
+              "description": "在朝着低生命值的友军移动时，获得移动速度。你的治疗和护盾获得提升，基于你目标的低生命值程度。"
             },
             {
               "id": 1420,
@@ -265,14 +265,14 @@
               "description": "参与击杀时，获得一个层数，使你的体型增大并提升最大生命值。阵亡时损失层数。"
             },
             {
-              "id": 1118,
-              "name": "会心治疗",
-              "description": "你的治疗和护盾可以暴击，获得额外数额的效果。获得暴击几率。"
-            },
-            {
               "id": 1067,
               "name": "活力焕发",
               "description": "使用技能时回复生命值。"
+            },
+            {
+              "id": 1118,
+              "name": "会心治疗",
+              "description": "你的治疗和护盾可以暴击，获得额外数额的效果。获得暴击几率。"
             },
             {
               "id": 1301,
@@ -313,14 +313,14 @@
               "description": "获得适应之力。附近友方小兵都获得极大增强。"
             },
             {
-              "id": 1053,
-              "name": "科学狂人",
-              "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
-            },
-            {
               "id": 1324,
               "name": "蛋白粉奶昔",
               "description": "获得治疗和护盾强度，基于额外护甲和魔法抗性。"
+            },
+            {
+              "id": 1053,
+              "name": "科学狂人",
+              "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
             },
             {
               "id": 1195,
@@ -509,14 +509,14 @@
               "description": "获得攻击速度。"
             },
             {
-              "id": 2016,
-              "name": "注魔",
-              "description": "攻击特效消耗法力值以造成魔法伤害，这个伤害可以暴击。"
-            },
-            {
               "id": 1305,
               "name": "练腿日",
               "description": "获得移动速度和减速抗性。"
+            },
+            {
+              "id": 2016,
+              "name": "注魔",
+              "description": "攻击特效消耗法力值以造成魔法伤害，这个伤害可以暴击。"
             },
             {
               "id": 1051,
@@ -648,14 +648,14 @@
               "description": "获得相当于法术强度的技能急速。"
             },
             {
-              "id": 1053,
-              "name": "科学狂人",
-              "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
-            },
-            {
               "id": 1332,
               "name": "不祥契约",
               "description": "基于已损失生命值，获得法术强度，移动速度和全能吸血。施放技能会消耗你的当前生命值。"
+            },
+            {
+              "id": 1053,
+              "name": "科学狂人",
+              "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
             },
             {
               "id": 1389,

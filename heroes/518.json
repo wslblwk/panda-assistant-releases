@@ -3,14 +3,24 @@
   "id": 518,
   "name": "妮蔻",
   "rank": 152,
-  "winRate": 46.43,
+  "winRate": 46.42,
   "tier": "T5",
   "fatedWeapons": [
+    {
+      "id": 3089,
+      "name": "灭世者的死亡之帽",
+      "description": "130法术强度\n魔法乐章\n使你的总法术强度提升30%。",
+      "labels": [
+        "胜率最高"
+      ]
+    },
     {
       "id": 4646,
       "name": "风暴狂涌",
       "description": "90法术强度\n15法术穿透\n6%移动速度\n风暴掠袭\n在2.5秒内对一个英雄造成相当于其25%最大生命值的伤害时，对其施加风啸。\n风啸\n在2秒后，造成魔法伤害。如果目标在风啸触发前阵亡，那么它会对附近的敌人们造成伤害。",
-      "labels": []
+      "labels": [
+        "最多人出"
+      ]
     }
   ],
   "builds": [
@@ -119,14 +129,14 @@
               "description": "造成技能伤害时，发射1+个飞弹，每个造成魔法伤害。"
             },
             {
-              "id": 3059,
-              "name": "没法力，没问题",
-              "description": "来自你的装备的法力值转化为法术强度。使你的总法术强度提升。"
-            },
-            {
               "id": 1416,
               "name": "海克斯科技龙魂",
               "description": "周期性地使你的下一个伤害型技能或攻击触发一道闪电爆裂，连锁穿过敌人以造成伤害和减速。"
+            },
+            {
+              "id": 3059,
+              "name": "没法力，没问题",
+              "description": "来自你的装备的法力值转化为法术强度。使你的总法术强度提升。"
             },
             {
               "id": 1112,
@@ -232,11 +242,6 @@
               "description": "你的闪现有层充能，并且冷却时间为秒。层数拥有秒充能时间。"
             },
             {
-              "id": 1113,
-              "name": "老练狙神",
-              "description": "用一个非终极技能狙击一个敌人时，返还该技能冷却时间(周期性技能返还)。"
-            },
-            {
               "id": 3118,
               "name": "奥术公理",
               "description": "在你对一名敌方英雄造成伤害后，如果该英雄在秒内阵亡，则会返还你终极技能的部分总冷却时间。"
@@ -245,6 +250,11 @@
               "id": 3075,
               "name": "反冲",
               "description": "你的【技能】造成额外伤害并且你因反冲力而后退。"
+            },
+            {
+              "id": 1113,
+              "name": "老练狙神",
+              "description": "用一个非终极技能狙击一个敌人时，返还该技能冷却时间(周期性技能返还)。"
             },
             {
               "id": 1211,
@@ -256,6 +266,13 @@
         {
           "tier": "棱彩",
           "assets": [
+            {
+              "id": 1329,
+              "name": "史上最大雪球",
+              "description": "你的雪球获得技能急速。",
+              "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
+              "highlighted": true
+            },
             {
               "id": 1310,
               "name": "小丑学院",
@@ -271,12 +288,6 @@
               "id": 2062,
               "name": "回响施放",
               "description": "施放你的技能时会朝你的鼠标位置派出一个复制体并再次施放该技能。"
-            },
-            {
-              "id": 1329,
-              "name": "史上最大雪球",
-              "description": "你的雪球获得技能急速。",
-              "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
               "id": 1048,
@@ -325,14 +336,14 @@
               "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
             },
             {
-              "id": 2055,
-              "name": "多重射击",
-              "description": "任务：用【】技能命中敌方英雄次。"
-            },
-            {
               "id": 1344,
               "name": "最终形态",
               "description": "在施放你的终极技能时，获得持续秒的最大生命值护盾、全能吸血和额外移动速度。(秒冷却时间)"
+            },
+            {
+              "id": 2055,
+              "name": "多重射击",
+              "description": "任务：用【】技能命中敌方英雄次。"
             },
             {
               "id": 1088,
