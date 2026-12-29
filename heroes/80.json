@@ -3,7 +3,7 @@
   "id": 80,
   "name": "潘森",
   "rank": 52,
-  "winRate": 50.71,
+  "winRate": 50.72,
   "tier": "T3",
   "specialMechanisms": [
     {
@@ -133,14 +133,14 @@
               "description": "获得移动速度和减速抗性。"
             },
             {
-              "id": 1315,
-              "name": "快中求稳",
-              "description": "在冲刺或闪烁后，获得持续秒的护盾值。 (秒冷却时间)"
-            },
-            {
               "id": 1073,
               "name": "暗影疾奔",
               "description": "在使用一个冲刺、跳跃、闪烁或传送类技能或离开潜行状态之后，获得持续秒的移动速度。"
+            },
+            {
+              "id": 1315,
+              "name": "快中求稳",
+              "description": "在冲刺或闪烁后，获得持续秒的护盾值。 (秒冷却时间)"
             },
             {
               "id": 2127,
@@ -163,14 +163,14 @@
               "description": "在你阵亡时爆炸，对附近的敌人们造成目标最大生命值的真实伤害。"
             },
             {
-              "id": 1320,
-              "name": "升级：收集者",
-              "description": "使用【收集者】的被动处决敌人时的处决阈值提升，并且提供额外金币。"
-            },
-            {
               "id": 2026,
               "name": "杀意翻涌",
               "description": "在朝着低生命值的敌人时，获得额外移动速度。"
+            },
+            {
+              "id": 1320,
+              "name": "升级：收集者",
+              "description": "使用【收集者】的被动处决敌人时的处决阈值提升，并且提供额外金币。"
             },
             {
               "id": 1046,
@@ -208,15 +208,15 @@
               "highlighted": true
             },
             {
+              "id": 1038,
+              "name": "有始有终",
+              "description": "获得先攻和黑暗收割基石符文。先攻：当你率先进入英雄战斗后，在秒内可以造成额外伤害，并且基于造成的伤害获得金币。黑暗收割：伤害一名低生命值的英雄时会造成自适应伤害并从该猎物身上收割灵魂。"
+            },
+            {
               "id": 2083,
               "name": "牙仙子",
               "description": "爆裂敌人会掉落牙齿。拾取牙齿会提供给你永久的穿甲和法术穿透。",
               "gameplay": "开局牙仙子，下面出装能最大程度的触发牙仙子\n\n**法师英雄出装：** ![装备:守护者法球](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3112.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**物理英雄出装：**  ![装备:守护者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3177.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
-            },
-            {
-              "id": 1038,
-              "name": "有始有终",
-              "description": "获得先攻和黑暗收割基石符文。先攻：当你率先进入英雄战斗后，在秒内可以造成额外伤害，并且基于造成的伤害获得金币。黑暗收割：伤害一名低生命值的英雄时会造成自适应伤害并从该猎物身上收割灵魂。"
             },
             {
               "id": 3039,
@@ -335,15 +335,15 @@
               "gameplay": "无论刺客或者法师拿到，都可出 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)，可以增加暴击伤害，比暴击书的性价比高"
             },
             {
+              "id": 1388,
+              "name": "无限循环往复",
+              "description": "获得技能急速，外加每次参与击杀技能急速。"
+            },
+            {
               "id": 1329,
               "name": "史上最大雪球",
               "description": "你的雪球获得技能急速。",
               "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
-            },
-            {
-              "id": 1388,
-              "name": "无限循环往复",
-              "description": "获得技能急速，外加每次参与击杀技能急速。"
             },
             {
               "id": 2005,
@@ -499,14 +499,14 @@
               "description": "附近每有一个敌方英雄，你就会获得攻击速度、护甲和魔法抗性。"
             },
             {
-              "id": 1333,
-              "name": "逃跑计划",
-              "description": "在降至生命值时，获得巨量持续衰减的护盾、持续衰减的移动速度和持续衰减的缩小效果。(秒冷却时间)"
-            },
-            {
               "id": 1056,
               "name": "由心及物",
               "description": "使你的最大生命值提升，数额相当于你一半的法力值。"
+            },
+            {
+              "id": 1333,
+              "name": "逃跑计划",
+              "description": "在降至生命值时，获得巨量持续衰减的护盾、持续衰减的移动速度和持续衰减的缩小效果。(秒冷却时间)"
             },
             {
               "id": 1060,
@@ -698,14 +698,14 @@
               "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。"
             },
             {
-              "id": 1058,
-              "name": "秘术冲拳",
-              "description": "使你的各个基础技能的冷却时间缩减其剩余冷却时间。"
-            },
-            {
               "id": 1388,
               "name": "无限循环往复",
               "description": "获得技能急速，外加每次参与击杀技能急速。"
+            },
+            {
+              "id": 1058,
+              "name": "秘术冲拳",
+              "description": "使你的各个基础技能的冷却时间缩减其剩余冷却时间。"
             },
             {
               "id": 2005,

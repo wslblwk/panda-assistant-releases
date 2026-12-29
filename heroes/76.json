@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 76,
   "name": "奈德丽",
-  "rank": 140,
-  "winRate": 47.28,
+  "rank": 141,
+  "winRate": 47.27,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -342,14 +342,14 @@
               "gameplay": "无论刺客或者法师拿到，都可出 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)，可以增加暴击伤害，比暴击书的性价比高"
             },
             {
-              "id": 1053,
-              "name": "科学狂人",
-              "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
-            },
-            {
               "id": 2055,
               "name": "多重射击",
               "description": "任务：用【】技能命中敌方英雄次。"
+            },
+            {
+              "id": 1053,
+              "name": "科学狂人",
+              "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
             },
             {
               "id": 1329,

@@ -3,7 +3,7 @@
   "id": 221,
   "name": "泽丽",
   "rank": 148,
-  "winRate": 46.72,
+  "winRate": 46.68,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -177,14 +177,14 @@
               "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。"
             },
             {
-              "id": 1170,
-              "name": "万用瞄准镜",
-              "description": "获得攻击距离。"
-            },
-            {
               "id": 2125,
               "name": "前进时间到",
               "description": "激活【技能】会在其持续期间为你提供移动速度。"
+            },
+            {
+              "id": 1170,
+              "name": "万用瞄准镜",
+              "description": "获得攻击距离。"
             },
             {
               "id": 1028,
@@ -361,14 +361,14 @@
               "gameplay": "以下装备能最大程度的提高大腕的伤害：\n![装备:育恩塔尔荒野箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3032.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:猎魔人弩箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2512.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:海克斯注力刚壁](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3073.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 1154,
-              "name": "海牛阿福的勇士",
-              "description": "任务：参与击杀次。"
-            },
-            {
               "id": 1011,
               "name": "你摸不到",
               "description": "施放你的终极技能会使你进入持续秒的的免疫伤害状态(秒冷却时间)。"
+            },
+            {
+              "id": 1154,
+              "name": "海牛阿福的勇士",
+              "description": "任务：参与击杀次。"
             },
             {
               "id": 2141,

@@ -3,7 +3,7 @@
   "id": 235,
   "name": "赛娜",
   "rank": 123,
-  "winRate": 47.86,
+  "winRate": 47.88,
   "tier": "T5",
   "fatedWeapons": [
     {
@@ -100,15 +100,15 @@
           "tier": "银色",
           "assets": [
             {
-              "id": 1037,
-              "name": "急救用具",
-              "description": "获得治疗和护盾强度。",
-              "highlighted": true
-            },
-            {
               "id": 1204,
               "name": "叠角龙",
               "description": "在你获得一个技能、强化符文或装备的永久层数时，多获得！",
+              "highlighted": true
+            },
+            {
+              "id": 1037,
+              "name": "急救用具",
+              "description": "获得治疗和护盾强度。",
               "highlighted": true
             },
             {
@@ -123,14 +123,14 @@
               "description": "获得移动速度，在受到伤害后失效秒。"
             },
             {
-              "id": 3121,
-              "name": "水果化",
-              "description": "参与击杀会引发水果爆炸。水果可回复生命值和法力值。"
-            },
-            {
               "id": 3051,
               "name": "蓝色屏障",
               "description": "获得持续秒的护盾，数额相当于你花费的法力值。"
+            },
+            {
+              "id": 3121,
+              "name": "水果化",
+              "description": "参与击杀会引发水果爆炸。水果可回复生命值和法力值。"
             },
             {
               "id": 3025,

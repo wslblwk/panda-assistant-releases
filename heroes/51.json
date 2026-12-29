@@ -3,7 +3,7 @@
   "id": 51,
   "name": "凯特琳",
   "rank": 67,
-  "winRate": 49.93,
+  "winRate": 49.94,
   "tier": "T2",
   "fatedWeapons": [
     {
@@ -156,14 +156,14 @@
               "gameplay": "如果刺客拿到，比如劫、男刀等，可出以下装备，穿甲属性拉满：\n\n![装备:狂妄](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6697.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:朔极之矛](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3161.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:焚天](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6610.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:霸王血铠](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2501.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:黑色切割者](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3071.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:公理圆弧](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6696.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 3052,
-              "name": "远射天资",
-              "description": "在接近最大攻击距离处打出的攻击会附带额外物理伤害攻击特效。"
-            },
-            {
               "id": 3055,
               "name": "终极循环往复",
               "description": "获得终极技能急速。"
+            },
+            {
+              "id": 3052,
+              "name": "远射天资",
+              "description": "在接近最大攻击距离处打出的攻击会附带额外物理伤害攻击特效。"
             },
             {
               "id": 1087,

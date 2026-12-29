@@ -3,7 +3,7 @@
   "id": 22,
   "name": "艾希",
   "rank": 171,
-  "winRate": 44.38,
+  "winRate": 44.39,
   "tier": "T5",
   "specialMechanisms": [
     {
@@ -148,6 +148,11 @@
               "description": "你的减速效果可使移动速度降低额外的100。"
             },
             {
+              "id": 2009,
+              "name": "狂热者",
+              "description": "你的攻击会对一个额外目标发射一个飞弹，从而造成削减过的伤害并施加。"
+            },
+            {
               "id": 1416,
               "name": "海克斯科技龙魂",
               "description": "周期性地使你的下一个伤害型技能或攻击触发一道闪电爆裂，连锁穿过敌人以造成伤害和减速。"
@@ -176,11 +181,6 @@
               "id": 1060,
               "name": "海洋龙魂",
               "description": "获得【海洋龙魂】，在对敌方英雄造成伤害后提供高额的生命和法力回复。"
-            },
-            {
-              "id": 1046,
-              "name": "炼狱龙魂",
-              "description": "你获得炼狱龙魂，使用技能或攻击命中敌人时造成额外伤害。"
             },
             {
               "id": 1205,
@@ -262,14 +262,14 @@
               "description": "获得全能吸血。"
             },
             {
-              "id": 1098,
-              "name": "急急小子",
-              "description": "获得移动速度，相当于你的技能急速。"
-            },
-            {
               "id": 1113,
               "name": "老练狙神",
               "description": "用一个非终极技能狙击一个敌人时，返还该技能冷却时间(周期性技能返还)。"
+            },
+            {
+              "id": 1098,
+              "name": "急急小子",
+              "description": "获得移动速度，相当于你的技能急速。"
             },
             {
               "id": 3118,
@@ -520,14 +520,14 @@
               "description": "在接近最大攻击距离处打出的攻击会附带额外物理伤害攻击特效。"
             },
             {
-              "id": 1026,
-              "name": "唯快不破",
-              "description": "你每比目标多10移动速度，则对其多造成额外伤害。"
-            },
-            {
               "id": 1305,
               "name": "练腿日",
               "description": "获得移动速度和减速抗性。"
+            },
+            {
+              "id": 1026,
+              "name": "唯快不破",
+              "description": "你每比目标多10移动速度，则对其多造成额外伤害。"
             },
             {
               "id": 3055,
@@ -710,6 +710,18 @@
               "gameplay": "以下装备能最大程度的提高大腕的伤害：\n![装备:育恩塔尔荒野箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3032.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:猎魔人弩箭](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2512.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:海克斯注力刚壁](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3073.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
+              "id": 2087,
+              "name": "大法师",
+              "tip": "E点两级（16级后点4级）冷却可以和R对齐，CD需要220",
+              "description": "施放一个技能会返还另一个随机技能的花费，数额相当于原技能冷却时间。",
+              "exclusiveItems": [
+                {
+                  "id": 3003,
+                  "name": "大天使之杖"
+                }
+              ]
+            },
+            {
               "id": 1154,
               "name": "海牛阿福的勇士",
               "description": "任务：参与击杀次。"
@@ -724,18 +736,6 @@
               "id": 1053,
               "name": "科学狂人",
               "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
-            },
-            {
-              "id": 2087,
-              "name": "大法师",
-              "tip": "E点两级（16级后点4级）冷却可以和R对齐，CD需要220",
-              "description": "施放一个技能会返还另一个随机技能的花费，数额相当于原技能冷却时间。",
-              "exclusiveItems": [
-                {
-                  "id": 3003,
-                  "name": "大天使之杖"
-                }
-              ]
             }
           ]
         }

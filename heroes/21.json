@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 21,
   "name": "厄运小姐",
-  "rank": 54,
-  "winRate": 50.69,
+  "rank": 53,
+  "winRate": 50.7,
   "tier": "T2",
   "balanceAdjustments": [
     {
@@ -107,15 +107,15 @@
               "highlighted": true
             },
             {
-              "id": 1028,
-              "name": "侵蚀",
-              "description": "对敌人造成伤害时会施加一层持续秒的护甲和魔法抗性击碎效果，至多在层时击碎。",
-              "highlighted": true
-            },
-            {
               "id": 2018,
               "name": "纯粹主义者 - 术师",
               "description": "获得百分比冷却缩减并将你的所有攻击速度转化为技能急速。",
+              "highlighted": true
+            },
+            {
+              "id": 1028,
+              "name": "侵蚀",
+              "description": "对敌人造成伤害时会施加一层持续秒的护甲和魔法抗性击碎效果，至多在层时击碎。",
               "highlighted": true
             },
             {
@@ -356,15 +356,15 @@
               "description": "你的技能会瞄准你前方2个额外的敌人。"
             },
             {
+              "id": 1332,
+              "name": "不祥契约",
+              "description": "基于已损失生命值，获得法术强度，移动速度和全能吸血。施放技能会消耗你的当前生命值。"
+            },
+            {
               "id": 1048,
               "name": "珠光护手",
               "description": "你的技能可以造成暴击，造成总伤害。获得暴击几率。获得额外暴击几率。",
               "gameplay": "无论刺客或者法师拿到，都可出 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)，可以增加暴击伤害，比暴击书的性价比高"
-            },
-            {
-              "id": 1332,
-              "name": "不祥契约",
-              "description": "基于已损失生命值，获得法术强度，移动速度和全能吸血。施放技能会消耗你的当前生命值。"
             },
             {
               "id": 1329,
@@ -735,14 +735,14 @@
               "description": "获得适应之力。附近友方小兵都获得极大增强。"
             },
             {
+              "id": 1058,
+              "name": "秘术冲拳",
+              "description": "使你的各个基础技能的冷却时间缩减其剩余冷却时间。"
+            },
+            {
               "id": 1062,
               "name": "全能龙魂",
               "description": "获得3个随机龙魂。"
-            },
-            {
-              "id": 2098,
-              "name": "吃过路兵",
-              "description": "周期性地识别出敌方英雄身上的破绽。 用攻击或技能命中它们时，会造成最大生命值真实伤害、回复生命值并提供移动速度。这些效果可以叠加。"
             },
             {
               "id": 1335,
