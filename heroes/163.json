@@ -3,7 +3,7 @@
   "id": 163,
   "name": "塔莉垭",
   "rank": 61,
-  "winRate": 50.09,
+  "winRate": 50.1,
   "tier": "T5",
   "fatedWeapons": [
     {
@@ -290,9 +290,9 @@
               "description": "获得移动速度，相当于你的技能急速。"
             },
             {
-              "id": 1180,
-              "name": "超强大脑",
-              "description": "获得护盾值。阵亡时重置。"
+              "id": 2100,
+              "name": "急速之追求",
+              "description": "用技能命中敌方英雄以获得技能急速。"
             }
           ]
         },

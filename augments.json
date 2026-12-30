@@ -2,6 +2,10 @@
   "schema": 1,
   "augments": [
     {
+      "id": 1001,
+      "gameplay": "![装备:原生质护带](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2525.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n这个装备很适配泰坦的坚决"
+    },
+    {
       "id": 1048,
       "gameplay": "无论刺客或者法师拿到，都可出 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)，可以增加暴击伤害，比暴击书的性价比高"
     },

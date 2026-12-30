@@ -3,7 +3,7 @@
   "id": 78,
   "name": "波比",
   "rank": 15,
-  "winRate": 53.67,
+  "winRate": 53.65,
   "tier": "T5",
   "specialMechanisms": [
     {
@@ -179,14 +179,14 @@
               "description": "在使用一个冲刺、跳跃、闪烁或传送类技能或离开潜行状态之后，获得持续秒的移动速度。"
             },
             {
-              "id": 1138,
-              "name": "渴血",
-              "description": "获得全能吸血。"
-            },
-            {
               "id": 2026,
               "name": "杀意翻涌",
               "description": "在朝着低生命值的敌人时，获得额外移动速度。"
+            },
+            {
+              "id": 1138,
+              "name": "渴血",
+              "description": "获得全能吸血。"
             }
           ]
         },
@@ -311,7 +311,8 @@
             {
               "id": 1001,
               "name": "泰坦的坚决",
-              "description": "在承受或造成伤害时获得层数。每层，获得适应之力、护甲、魔法抗性、体型和韧性。"
+              "description": "在承受或造成伤害时获得层数。每层，获得适应之力、护甲、魔法抗性、体型和韧性。",
+              "gameplay": "![装备:原生质护带](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2525.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n这个装备很适配泰坦的坚决"
             },
             {
               "id": 1329,

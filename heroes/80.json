@@ -3,7 +3,7 @@
   "id": 80,
   "name": "潘森",
   "rank": 52,
-  "winRate": 50.72,
+  "winRate": 50.71,
   "tier": "T3",
   "specialMechanisms": [
     {
@@ -158,6 +158,11 @@
               "description": "获得一层法术护盾来格挡下一个敌方技能。秒冷却时间。"
             },
             {
+              "id": 1320,
+              "name": "升级：收集者",
+              "description": "使用【收集者】的被动处决敌人时的处决阈值提升，并且提供额外金币。"
+            },
+            {
               "id": 1025,
               "name": "俯冲轰炸",
               "description": "在你阵亡时爆炸，对附近的敌人们造成目标最大生命值的真实伤害。"
@@ -166,11 +171,6 @@
               "id": 2026,
               "name": "杀意翻涌",
               "description": "在朝着低生命值的敌人时，获得额外移动速度。"
-            },
-            {
-              "id": 1320,
-              "name": "升级：收集者",
-              "description": "使用【收集者】的被动处决敌人时的处决阈值提升，并且提供额外金币。"
             },
             {
               "id": 1046,
@@ -219,11 +219,6 @@
               "gameplay": "开局牙仙子，下面出装能最大程度的触发牙仙子\n\n**法师英雄出装：** ![装备:守护者法球](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3112.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) ![装备:海克斯科技发电机](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3145.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n**物理英雄出装：**  ![装备:守护者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3177.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:电震涡流剑](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6699.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 3039,
-              "name": "拯救",
-              "description": "受到伤害导致你的生命值低于时，会释放一道冲击波，对附近敌人造成伤害并将其击退，同时为你周围大范围区域内的所有友方英雄回复生命值。"
-            },
-            {
               "id": 3086,
               "name": "小蜜蜂！！！",
               "description": "每过一段时间，你的下一个命中敌方英雄的技能会发射一个会爆炸的小蜜蜂巢穴，在一段短时间里造成魔法伤害和减速。小蜜蜂附带攻击特效。"
@@ -252,6 +247,11 @@
               "id": 1150,
               "name": "面包和果酱",
               "description": "你的技能获得技能急速。"
+            },
+            {
+              "id": 1116,
+              "name": "闪现向前",
+              "description": "你的闪现有层充能，并且冷却时间为秒。层数拥有秒充能时间。"
             },
             {
               "id": 1068,
@@ -285,15 +285,15 @@
               "highlighted": true
             },
             {
-              "id": 2141,
-              "name": "终极九头蛇",
-              "description": "完成一个【九头蛇】装备时获得【提亚马特】；集齐巨型/贪欲/亵渎九头蛇后获得【终极九头蛇】",
-              "highlighted": true
-            },
-            {
               "id": 1310,
               "name": "小丑学院",
               "description": "背刺：你从背后袭击敌人时，会造成额外物理伤害。",
+              "highlighted": true
+            },
+            {
+              "id": 2141,
+              "name": "终极九头蛇",
+              "description": "完成一个【九头蛇】装备时获得【提亚马特】；集齐巨型/贪欲/亵渎九头蛇后获得【终极九头蛇】",
               "highlighted": true
             },
             {
@@ -335,15 +335,15 @@
               "gameplay": "无论刺客或者法师拿到，都可出 ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)，可以增加暴击伤害，比暴击书的性价比高"
             },
             {
-              "id": 1388,
-              "name": "无限循环往复",
-              "description": "获得技能急速，外加每次参与击杀技能急速。"
-            },
-            {
               "id": 1329,
               "name": "史上最大雪球",
               "description": "你的雪球获得技能急速。",
               "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
+            },
+            {
+              "id": 1388,
+              "name": "无限循环往复",
+              "description": "获得技能急速，外加每次参与击杀技能急速。"
             },
             {
               "id": 2005,
@@ -356,14 +356,14 @@
               "description": "你的冲刺、跳跃、闪烁或传送类技能获得技能急速。"
             },
             {
+              "id": 3079,
+              "name": "死之舞",
+              "description": "将一个召唤师技能替换为与死亡共舞一曲。与死亡共舞一曲：向前闪烁并进入不可被击杀状态。在秒内参与击杀一个英雄，否则你会直接阵亡。"
+            },
+            {
               "id": 1006,
               "name": "利刃华尔兹",
               "description": "让你进入不可被选取状态，在此期间对敌人进行突进并造成物理伤害次(造成50%附带伤害)。"
-            },
-            {
-              "id": 1058,
-              "name": "秘术冲拳",
-              "description": "使你的各个基础技能的冷却时间缩减其剩余冷却时间。"
             },
             {
               "id": 1041,
@@ -499,14 +499,14 @@
               "description": "附近每有一个敌方英雄，你就会获得攻击速度、护甲和魔法抗性。"
             },
             {
-              "id": 1056,
-              "name": "由心及物",
-              "description": "使你的最大生命值提升，数额相当于你一半的法力值。"
-            },
-            {
               "id": 1333,
               "name": "逃跑计划",
               "description": "在降至生命值时，获得巨量持续衰减的护盾、持续衰减的移动速度和持续衰减的缩小效果。(秒冷却时间)"
+            },
+            {
+              "id": 1056,
+              "name": "由心及物",
+              "description": "使你的最大生命值提升，数额相当于你一半的法力值。"
             },
             {
               "id": 1060,
@@ -654,7 +654,8 @@
             {
               "id": 1001,
               "name": "泰坦的坚决",
-              "description": "在承受或造成伤害时获得层数。每层，获得适应之力、护甲、魔法抗性、体型和韧性。"
+              "description": "在承受或造成伤害时获得层数。每层，获得适应之力、护甲、魔法抗性、体型和韧性。",
+              "gameplay": "![装备:原生质护带](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2525.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n这个装备很适配泰坦的坚决"
             },
             {
               "id": 1018,

@@ -3,7 +3,7 @@
   "id": 44,
   "name": "塔里克",
   "rank": 43,
-  "winRate": 51.38,
+  "winRate": 51.41,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -229,14 +229,14 @@
               "description": "获得生命值，但你造成的伤害降低。"
             },
             {
-              "id": 3263,
-              "name": "超坚定风采",
-              "description": "获得额外护甲、魔法抗性和韧性。当你低于40%最大生命值时，该加成会提升。"
-            },
-            {
               "id": 1067,
               "name": "活力焕发",
               "description": "使用技能时回复生命值。"
+            },
+            {
+              "id": 3263,
+              "name": "超坚定风采",
+              "description": "获得额外护甲、魔法抗性和韧性。当你低于40%最大生命值时，该加成会提升。"
             },
             {
               "id": 2077,
@@ -331,7 +331,8 @@
             {
               "id": 1001,
               "name": "泰坦的坚决",
-              "description": "在承受或造成伤害时获得层数。每层，获得适应之力、护甲、魔法抗性、体型和韧性。"
+              "description": "在承受或造成伤害时获得层数。每层，获得适应之力、护甲、魔法抗性、体型和韧性。",
+              "gameplay": "![装备:原生质护带](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2525.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n这个装备很适配泰坦的坚决"
             },
             {
               "id": 1053,

@@ -3,7 +3,7 @@
   "id": 20,
   "name": "努努和威朗普",
   "rank": 162,
-  "winRate": 45.6,
+  "winRate": 45.59,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -160,14 +160,14 @@
               "description": "参与击杀会引发水果爆炸。水果可回复生命值和法力值。"
             },
             {
-              "id": 1305,
-              "name": "练腿日",
-              "description": "获得移动速度和减速抗性。"
-            },
-            {
               "id": 1136,
               "name": "扇巴掌",
               "description": "每当你定身或缚地一个敌人时，获得一层可叠加的适应之力。阵亡时损失层数。"
+            },
+            {
+              "id": 1305,
+              "name": "练腿日",
+              "description": "获得移动速度和减速抗性。"
             },
             {
               "id": 3094,
@@ -185,14 +185,14 @@
               "description": "使你的装备和强化符文伤害提升。"
             },
             {
-              "id": 2073,
-              "name": "虹吸",
-              "description": "用技能伤害敌方英雄时会治疗你。"
-            },
-            {
               "id": 1026,
               "name": "唯快不破",
               "description": "你每比目标多10移动速度，则对其多造成额外伤害。"
+            },
+            {
+              "id": 2073,
+              "name": "虹吸",
+              "description": "用技能伤害敌方英雄时会治疗你。"
             }
           ]
         },
@@ -298,6 +298,7 @@
               "id": 1001,
               "name": "泰坦的坚决",
               "description": "在承受或造成伤害时获得层数。每层，获得适应之力、护甲、魔法抗性、体型和韧性。",
+              "gameplay": "![装备:原生质护带](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2525.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n这个装备很适配泰坦的坚决",
               "highlighted": true
             },
             {

@@ -3,7 +3,7 @@
   "id": 145,
   "name": "卡莎",
   "rank": 105,
-  "winRate": 48.35,
+  "winRate": 48.36,
   "tier": "T2",
   "specialMechanisms": [
     {
@@ -731,15 +731,15 @@
               "highlighted": true
             },
             {
-              "id": 1081,
-              "name": "踢踏舞",
-              "description": "你的攻击会为你提供移动速度。获得攻击速度。",
+              "id": 2010,
+              "name": "双发快射",
+              "description": "你的暴击施加一次额外的攻击特效。获得暴击几率。",
               "highlighted": true
             },
             {
-              "id": 2010,
-              "name": "双发快射",
-              "description": "你的暴击施加一次额外的攻击特效。获得暴击几率。"
+              "id": 1081,
+              "name": "踢踏舞",
+              "description": "你的攻击会为你提供移动速度。获得攻击速度。"
             },
             {
               "id": 1115,

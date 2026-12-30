@@ -292,14 +292,15 @@
               "highlighted": true
             },
             {
+              "id": 1019,
+              "name": "全凭身法",
+              "description": "你的冲刺、跳跃、闪烁或传送类技能获得技能急速。",
+              "highlighted": true
+            },
+            {
               "id": 1041,
               "name": "歌利亚巨人",
               "description": "体型变大，获得生命值和适应之力。"
-            },
-            {
-              "id": 1019,
-              "name": "全凭身法",
-              "description": "你的冲刺、跳跃、闪烁或传送类技能获得技能急速。"
             },
             {
               "id": 1053,
@@ -309,7 +310,8 @@
             {
               "id": 1001,
               "name": "泰坦的坚决",
-              "description": "在承受或造成伤害时获得层数。每层，获得适应之力、护甲、魔法抗性、体型和韧性。"
+              "description": "在承受或造成伤害时获得层数。每层，获得适应之力、护甲、魔法抗性、体型和韧性。",
+              "gameplay": "![装备:原生质护带](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2525.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n这个装备很适配泰坦的坚决"
             },
             {
               "id": 1344,

@@ -160,14 +160,14 @@
               "description": "获得法术强度。"
             },
             {
-              "id": 1181,
-              "name": "重量级打击手",
-              "description": "你的攻击造成相当于你最大生命值的额外物理伤害。"
-            },
-            {
               "id": 1007,
               "name": "大力",
               "description": "获得 攻击力。"
+            },
+            {
+              "id": 1181,
+              "name": "重量级打击手",
+              "description": "你的攻击造成相当于你最大生命值的额外物理伤害。"
             },
             {
               "id": 1305,
@@ -307,6 +307,7 @@
                   "name": "心之钢"
                 }
               ],
+              "gameplay": "![装备:原生质护带](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2525.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n这个装备很适配泰坦的坚决",
               "highlighted": true
             },
             {
