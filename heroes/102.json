@@ -3,7 +3,7 @@
   "id": 102,
   "name": "希瓦娜",
   "rank": 27,
-  "winRate": 52.48,
+  "winRate": 52.49,
   "tier": "T4",
   "fatedWeapons": [
     {
@@ -146,14 +146,14 @@
               "description": "使你的装备和强化符文伤害提升。"
             },
             {
-              "id": 1138,
-              "name": "渴血",
-              "description": "获得全能吸血。"
-            },
-            {
               "id": 3134,
               "name": "孤勇者",
               "description": "附近每有一个敌方英雄，你就会获得攻击速度、护甲和魔法抗性。"
+            },
+            {
+              "id": 1138,
+              "name": "渴血",
+              "description": "获得全能吸血。"
             },
             {
               "id": 1007,
@@ -189,7 +189,7 @@
               "id": 3049,
               "name": "装甲冲击",
               "description": "施放技能后，你的下一次普通攻击会对附近敌人造成额外物理伤害。",
-              "gameplay": "出门 ![装备:布甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/1029.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) x6，后续合成 ![装备:锁子甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/1031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) x4   ![装备:守望者铠甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3082.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) x2\n\n4个![装备:锁子甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/1031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)可以合成 ![装备:冰脉护手](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6662.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:荆棘之甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3075.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无终恨意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2502.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n2个 ![装备:守望者铠甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3082.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 可以合成 ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:冰霜之心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3110.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n如果是战士英雄，可以把 ![装备:无终恨意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2502.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 换成 ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
+              "gameplay": "出门 ![装备:布甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/1029.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) x6，后续合成 ![装备:锁子甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/1031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) x4   ![装备:守望者铠甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3082.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) x2\n\n4个![装备:锁子甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/1031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)可以合成 ![装备:冰脉护手](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6662.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:荆棘之甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3075.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:千变者贾修](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6665.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无终恨意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2502.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n2个 ![装备:守望者铠甲](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3082.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 可以合成 ![装备:兰顿之兆](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3143.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:冰霜之心](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3110.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)\n\n后期可考虑出 ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) \n\n如果是战士英雄，可以把 ![装备:无终恨意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2502.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1) 换成 ![装备:死亡之舞](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6333.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)",
               "highlighted": true
             },
             {
@@ -475,14 +475,14 @@
               "description": "获得移动速度，在受到伤害后失效秒。"
             },
             {
-              "id": 1205,
-              "name": "物理转魔法",
-              "description": "将额外攻击力转化为法术强度，并获得法术强度。"
-            },
-            {
               "id": 3085,
               "name": "灵魂乐流",
               "description": "施放【技能】会为你提供持续一段时间的攻击速度。"
+            },
+            {
+              "id": 1205,
+              "name": "物理转魔法",
+              "description": "将额外攻击力转化为法术强度，并获得法术强度。"
             },
             {
               "id": 2018,
@@ -672,14 +672,14 @@
               "description": "使用另一个技能会重置技能的冷却时间。"
             },
             {
-              "id": 2087,
-              "name": "大法师",
-              "description": "施放一个技能会返还另一个随机技能的花费，数额相当于原技能冷却时间。"
-            },
-            {
               "id": 1389,
               "name": "男爵之手",
               "description": "获得适应之力。附近友方小兵都获得极大增强。"
+            },
+            {
+              "id": 2087,
+              "name": "大法师",
+              "description": "施放一个技能会返还另一个随机技能的花费，数额相当于原技能冷却时间。"
             },
             {
               "id": 1053,

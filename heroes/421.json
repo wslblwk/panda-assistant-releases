@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 421,
   "name": "雷克塞",
-  "rank": 97,
-  "winRate": 49.02,
+  "rank": 96,
+  "winRate": 49.03,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -135,14 +135,14 @@
               "description": "获得 攻击力。"
             },
             {
-              "id": 3265,
-              "name": "坚不可破",
-              "description": "获得20护甲，然后额外护甲提高25%。"
-            },
-            {
               "id": 1214,
               "name": "旋转至胜",
               "description": "你的旋转类技能获得技能急速并且多造成伤害！"
+            },
+            {
+              "id": 3265,
+              "name": "坚不可破",
+              "description": "获得20护甲，然后额外护甲提高25%。"
             },
             {
               "id": 3134,
@@ -267,14 +267,14 @@
               "description": "基于你的已损失生命值获得攻击速度和生命偷取。"
             },
             {
-              "id": 1020,
-              "name": "黎明使者的坚决",
-              "description": "在跌到生命值以下时，在3秒里持续回复共最大生命值。"
-            },
-            {
               "id": 3086,
               "name": "小蜜蜂！！！",
               "description": "每过一段时间，你的下一个命中敌方英雄的技能会发射一个会爆炸的小蜜蜂巢穴，在一段短时间里造成魔法伤害和减速。小蜜蜂附带攻击特效。"
+            },
+            {
+              "id": 1020,
+              "name": "黎明使者的坚决",
+              "description": "在跌到生命值以下时，在3秒里持续回复共最大生命值。"
             },
             {
               "id": 1029,
@@ -323,14 +323,14 @@
               "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 1004,
-              "name": "回归基本功",
-              "description": "你的终极技能已被封印。获得技能伤害、治疗效果、护盾，和技能急速。"
-            },
-            {
               "id": 2141,
               "name": "终极九头蛇",
               "description": "完成一个【九头蛇】装备时获得【提亚马特】；集齐巨型/贪欲/亵渎九头蛇后获得【终极九头蛇】"
+            },
+            {
+              "id": 1004,
+              "name": "回归基本功",
+              "description": "你的终极技能已被封印。获得技能伤害、治疗效果、护盾，和技能急速。"
             },
             {
               "id": 1310,
@@ -343,14 +343,14 @@
               "description": "获得悍勇本色。在你达到S评价等级时，自动使用炼狱扳机。 悍勇本色 - 使用与前一个不同的技能或攻击对敌人造成伤害时，会获得评价等级 (从F到S)。从每评价等级中获得移动速度。 炼狱扳机 - 倾泻出大量的子弹，对附近的敌人们造成物理伤害。"
             },
             {
-              "id": 2115,
-              "name": "软弹啪叽抓",
-              "description": "偶尔对所有附近的敌方英雄放出软弹啪叽的手，然后用灵链系住。你的下次攻击将拉拽所有被系住的敌人。"
-            },
-            {
               "id": 1006,
               "name": "利刃华尔兹",
               "description": "让你进入不可被选取状态，在此期间对敌人进行突进并造成物理伤害次(造成50%附带伤害)。"
+            },
+            {
+              "id": 2115,
+              "name": "软弹啪叽抓",
+              "description": "偶尔对所有附近的敌方英雄放出软弹啪叽的手，然后用灵链系住。你的下次攻击将拉拽所有被系住的敌人。"
             },
             {
               "id": 1062,
@@ -364,14 +364,14 @@
               "gameplay": "以下装备都能大幅度增高弹跳蜜蜂的伤害\n\n技能频率快的英雄：亚索、刀妹、剑姬、EZ、永恩等\n\n![装备:三相之力](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3078.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  + 其他核心装备\n\n一刀流秒人类英雄：VN、德莱文、船长、小丑等\n\n![装备:夺萃之镰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3508.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:海克斯镜片 C44](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2523.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 1018,
-              "name": "巨像的勇气",
-              "description": "定身或缚地一个敌方英雄后获得护盾值。"
-            },
-            {
               "id": 1115,
               "name": "最万用的瞄准镜",
               "description": "获得攻击距离，如果你是远程英雄则降低至攻击距离。"
+            },
+            {
+              "id": 1018,
+              "name": "巨像的勇气",
+              "description": "定身或缚地一个敌方英雄后获得护盾值。"
             }
           ]
         }
@@ -573,14 +573,14 @@
               "description": "定身一个敌方英雄时会提供最大生命值。"
             },
             {
-              "id": 3263,
-              "name": "超坚定风采",
-              "description": "获得额外护甲、魔法抗性和韧性。当你低于40%最大生命值时，该加成会提升。"
-            },
-            {
               "id": 1020,
               "name": "黎明使者的坚决",
               "description": "在跌到生命值以下时，在3秒里持续回复共最大生命值。"
+            },
+            {
+              "id": 3263,
+              "name": "超坚定风采",
+              "description": "获得额外护甲、魔法抗性和韧性。当你低于40%最大生命值时，该加成会提升。"
             },
             {
               "id": 3129,

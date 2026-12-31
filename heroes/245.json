@@ -3,7 +3,7 @@
   "id": 245,
   "name": "艾克",
   "rank": 20,
-  "winRate": 53.35,
+  "winRate": 53.34,
   "tier": "T2",
   "balanceAdjustments": [
     {
@@ -284,9 +284,9 @@
               "description": "你的【咒刃】效果造成额外目标最大生命值物理伤害并治疗你自身。此外，获得250金币。"
             },
             {
-              "id": 2100,
-              "name": "急速之追求",
-              "description": "用技能命中敌方英雄以获得技能急速。"
+              "id": 1103,
+              "name": "面包和黄油",
+              "description": "你的Q获得技能急速。"
             }
           ]
         },

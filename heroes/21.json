@@ -107,15 +107,15 @@
               "highlighted": true
             },
             {
-              "id": 2018,
-              "name": "纯粹主义者 - 术师",
-              "description": "获得百分比冷却缩减并将你的所有攻击速度转化为技能急速。",
-              "highlighted": true
-            },
-            {
               "id": 1028,
               "name": "侵蚀",
               "description": "对敌人造成伤害时会施加一层持续秒的护甲和魔法抗性击碎效果，至多在层时击碎。",
+              "highlighted": true
+            },
+            {
+              "id": 2018,
+              "name": "纯粹主义者 - 术师",
+              "description": "获得百分比冷却缩减并将你的所有攻击速度转化为技能急速。",
               "highlighted": true
             },
             {
@@ -196,15 +196,15 @@
               "highlighted": true
             },
             {
-              "id": 3086,
-              "name": "小蜜蜂！！！",
-              "description": "每过一段时间，你的下一个命中敌方英雄的技能会发射一个会爆炸的小蜜蜂巢穴，在一段短时间里造成魔法伤害和减速。小蜜蜂附带攻击特效。",
-              "highlighted": true
-            },
-            {
               "id": 1373,
               "name": "缩小引擎",
               "description": "参与击杀后会让你变小并且获得技能急速和移动速度。",
+              "highlighted": true
+            },
+            {
+              "id": 3086,
+              "name": "小蜜蜂！！！",
+              "description": "每过一段时间，你的下一个命中敌方英雄的技能会发射一个会爆炸的小蜜蜂巢穴，在一段短时间里造成魔法伤害和减速。小蜜蜂附带攻击特效。",
               "highlighted": true
             },
             {

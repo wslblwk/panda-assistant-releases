@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 240,
   "name": "克烈",
-  "rank": 73,
-  "winRate": 49.74,
+  "rank": 71,
+  "winRate": 49.76,
   "tier": "T5",
   "balanceAdjustments": [
     {
@@ -154,14 +154,14 @@
               "description": "获得移动速度和减速抗性。"
             },
             {
-              "id": 1022,
-              "name": "灵巧",
-              "description": "获得攻击速度。"
-            },
-            {
               "id": 2127,
               "name": "大师铸就",
               "description": "使你的装备和强化符文伤害提升。"
+            },
+            {
+              "id": 1022,
+              "name": "灵巧",
+              "description": "获得攻击速度。"
             },
             {
               "id": 1073,
@@ -189,9 +189,9 @@
               "description": "在朝着低生命值的敌人时，获得额外移动速度。"
             },
             {
-              "id": 3265,
-              "name": "坚不可破",
-              "description": "获得20护甲，然后额外护甲提高25%。"
+              "id": 3264,
+              "name": "秘术卫士",
+              "description": "获得20魔法抗性，然后额外魔法抗性提高25%。"
             }
           ]
         },
