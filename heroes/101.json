@@ -201,6 +201,12 @@
               "highlighted": true
             },
             {
+              "id": 2103,
+              "name": "狙神飞星",
+              "description": "任务：用技能狙击个敌方英雄",
+              "highlighted": true
+            },
+            {
               "id": 1133,
               "name": "魔法飞弹",
               "tip": "打前排选",
@@ -215,11 +221,6 @@
               "id": 3060,
               "name": "单曲红人",
               "description": "每拥有技能急速，【技能】技能的伤害就会提升，但它不再受益于技能急速。"
-            },
-            {
-              "id": 2103,
-              "name": "狙神飞星",
-              "description": "任务：用技能狙击个敌方英雄"
             },
             {
               "id": 1390,
@@ -337,15 +338,15 @@
               "description": "任务：参与击杀次。"
             },
             {
+              "id": 1332,
+              "name": "不祥契约",
+              "description": "基于已损失生命值，获得法术强度，移动速度和全能吸血。施放技能会消耗你的当前生命值。"
+            },
+            {
               "id": 1329,
               "name": "史上最大雪球",
               "description": "你的雪球获得技能急速。",
               "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
-            },
-            {
-              "id": 1332,
-              "name": "不祥契约",
-              "description": "基于已损失生命值，获得法术强度，移动速度和全能吸血。施放技能会消耗你的当前生命值。"
             },
             {
               "id": 1325,

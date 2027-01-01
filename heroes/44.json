@@ -224,14 +224,14 @@
               "description": "任务：持有【心之钢】且层数在层或以上。"
             },
             {
-              "id": 1013,
-              "name": "星界躯体",
-              "description": "获得生命值，但你造成的伤害降低。"
-            },
-            {
               "id": 1067,
               "name": "活力焕发",
               "description": "使用技能时回复生命值。"
+            },
+            {
+              "id": 1013,
+              "name": "星界躯体",
+              "description": "获得生命值，但你造成的伤害降低。"
             },
             {
               "id": 3263,
@@ -351,14 +351,14 @@
               "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 1331,
-              "name": "至高天诺言",
-              "description": "警惕传送至你的友军并在着陆时提供持续秒的护盾值。"
-            },
-            {
               "id": 1379,
               "name": "升级：花晓之剑",
               "description": "你的攻击造成更少伤害但你获得大幅攻击速度。使来自【花晓之剑】的治疗效果提升。"
+            },
+            {
+              "id": 1331,
+              "name": "至高天诺言",
+              "description": "警惕传送至你的友军并在着陆时提供持续秒的护盾值。"
             },
             {
               "id": 1018,
@@ -366,14 +366,14 @@
               "description": "定身或缚地一个敌方英雄后获得护盾值。"
             },
             {
-              "id": 1004,
-              "name": "回归基本功",
-              "description": "你的终极技能已被封印。获得技能伤害、治疗效果、护盾，和技能急速。"
-            },
-            {
               "id": 2004,
               "name": "信念者的强化",
               "description": "为友军提供治疗或护盾会积攒【虔诚】。在攒满【虔诚】时，释放一道冲击波来处决低生命值的敌人们。"
+            },
+            {
+              "id": 1004,
+              "name": "回归基本功",
+              "description": "你的终极技能已被封印。获得技能伤害、治疗效果、护盾，和技能急速。"
             }
           ]
         }

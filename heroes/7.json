@@ -3,7 +3,7 @@
   "id": 7,
   "name": "乐芙兰",
   "rank": 173,
-  "winRate": 44.01,
+  "winRate": 44,
   "tier": "T5",
   "specialMechanisms": [
     {
@@ -291,14 +291,14 @@
               "highlighted": true
             },
             {
-              "id": 1062,
-              "name": "全能龙魂",
-              "description": "获得3个随机龙魂。"
-            },
-            {
               "id": 1053,
               "name": "科学狂人",
               "description": "在回合开始时，你的体型要么变大(获得适应之力和生命值)要么变小(获得技能急速和移动速度)。"
+            },
+            {
+              "id": 1062,
+              "name": "全能龙魂",
+              "description": "获得3个随机龙魂。"
             },
             {
               "id": 1344,

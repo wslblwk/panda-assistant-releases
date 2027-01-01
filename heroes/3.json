@@ -3,7 +3,7 @@
   "id": 3,
   "name": "加里奥",
   "rank": 30,
-  "winRate": 52.32,
+  "winRate": 52.3,
   "tier": "T4",
   "balanceAdjustments": [
     {
@@ -259,14 +259,14 @@
               "description": "用你的【技能】定身或缚地敌方英雄时造成额外伤害并对你进行治疗。"
             },
             {
-              "id": 2091,
-              "name": "无尽大杀四方",
-              "description": "在战斗状态下，自动施放一次环形斧头挥舞从而造成物理伤害。被斧刃命中的敌人们受到额外伤害并治疗你。"
-            },
-            {
               "id": 1002,
               "name": "尖端发明家",
               "description": "获得装备急速(相当于装备冷却缩减)。"
+            },
+            {
+              "id": 2091,
+              "name": "无尽大杀四方",
+              "description": "在战斗状态下，自动施放一次环形斧头挥舞从而造成物理伤害。被斧刃命中的敌人们受到额外伤害并治疗你。"
             },
             {
               "id": 3263,
@@ -359,11 +359,6 @@
               "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 1058,
-              "name": "秘术冲拳",
-              "description": "使你的各个基础技能的冷却时间缩减其剩余冷却时间。"
-            },
-            {
               "id": 2115,
               "name": "软弹啪叽抓",
               "description": "偶尔对所有附近的敌方英雄放出软弹啪叽的手，然后用灵链系住。你的下次攻击将拉拽所有被系住的敌人。"
@@ -372,6 +367,11 @@
               "id": 1421,
               "name": "舞会女王",
               "description": "周期性地自动施放一道聚光灯降临在你身上。当它着陆时，获得洛的终极技能，魅惑你碰到的敌人们。"
+            },
+            {
+              "id": 2005,
+              "name": "扳机炼狱",
+              "description": "获得悍勇本色。在你达到S评价等级时，自动使用炼狱扳机。 悍勇本色 - 使用与前一个不同的技能或攻击对敌人造成伤害时，会获得评价等级 (从F到S)。从每评价等级中获得移动速度。 炼狱扳机 - 倾泻出大量的子弹，对附近的敌人们造成物理伤害。"
             }
           ]
         }

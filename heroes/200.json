@@ -3,7 +3,7 @@
   "id": 200,
   "name": "卑尔维斯",
   "rank": 4,
-  "winRate": 55.43,
+  "winRate": 55.42,
   "tier": "T3",
   "fatedWeapons": [
     {
@@ -151,14 +151,14 @@
               "highlighted": true
             },
             {
-              "id": 1007,
-              "name": "大力",
-              "description": "获得 攻击力。"
-            },
-            {
               "id": 1206,
               "name": "魔法转物理",
               "description": "将法术强度转化为额外攻击力，并获得攻击力。"
+            },
+            {
+              "id": 1007,
+              "name": "大力",
+              "description": "获得 攻击力。"
             },
             {
               "id": 1073,
