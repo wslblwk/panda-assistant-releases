@@ -156,9 +156,9 @@
               "description": "来自你的装备的法力值转化为法术强度。使你的总法术强度提升。"
             },
             {
-              "id": 2127,
-              "name": "大师铸就",
-              "description": "使你的装备和强化符文伤害提升。"
+              "id": 1308,
+              "name": "火狐",
+              "description": "自动施放：每秒，获得移动速度并召唤3道烈焰环绕于你，瞄准距离内相距最近的那个可见英雄并造成自适应伤害。后续命中造成伤害。"
             },
             {
               "id": 3262,
@@ -451,14 +451,14 @@
               "description": "获得移动速度，在受到伤害后失效秒。"
             },
             {
-              "id": 3059,
-              "name": "没法力，没问题",
-              "description": "来自你的装备的法力值转化为法术强度。使你的总法术强度提升。"
-            },
-            {
               "id": 1097,
               "name": "巫师式思考",
               "description": "获得法术强度。"
+            },
+            {
+              "id": 3059,
+              "name": "没法力，没问题",
+              "description": "来自你的装备的法力值转化为法术强度。使你的总法术强度提升。"
             },
             {
               "id": 3051,
@@ -466,14 +466,14 @@
               "description": "获得持续秒的护盾，数额相当于你花费的法力值。"
             },
             {
-              "id": 1416,
-              "name": "海克斯科技龙魂",
-              "description": "周期性地使你的下一个伤害型技能或攻击触发一道闪电爆裂，连锁穿过敌人以造成伤害和减速。"
-            },
-            {
               "id": 2018,
               "name": "纯粹主义者 - 术师",
               "description": "获得百分比冷却缩减并将你的所有攻击速度转化为技能急速。"
+            },
+            {
+              "id": 1416,
+              "name": "海克斯科技龙魂",
+              "description": "周期性地使你的下一个伤害型技能或攻击触发一道闪电爆裂，连锁穿过敌人以造成伤害和减速。"
             },
             {
               "id": 1415,
@@ -612,15 +612,15 @@
               "highlighted": true
             },
             {
-              "id": 1156,
-              "name": "沃格勒特的巫师帽",
-              "description": "立刻获得一个无用大棒。",
-              "highlighted": true
-            },
-            {
               "id": 1388,
               "name": "无限循环往复",
               "description": "获得技能急速，外加每次参与击杀技能急速。",
+              "highlighted": true
+            },
+            {
+              "id": 1156,
+              "name": "沃格勒特的巫师帽",
+              "description": "立刻获得一个无用大棒。",
               "highlighted": true
             },
             {
@@ -670,15 +670,15 @@
               "description": "你的终极技能的伤害会对敌人造成持续若干秒的变形效果。"
             },
             {
-              "id": 2087,
-              "name": "大法师",
-              "description": "施放一个技能会返还另一个随机技能的花费，数额相当于原技能冷却时间。"
-            },
-            {
               "id": 1329,
               "name": "史上最大雪球",
               "description": "你的雪球获得技能急速。",
               "gameplay": "推荐AP出装：\n![装备:卢登的回声](https://cdn.cchappy.top/hks/assets/hextech-aram/items/6655.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:影焰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4645.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:风暴狂涌](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4646.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:灭世者的死亡之帽](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3089.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:虚空之杖](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3135.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:视界专注](https://cdn.cchappy.top/hks/assets/hextech-aram/items/4628.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
+            },
+            {
+              "id": 2087,
+              "name": "大法师",
+              "description": "施放一个技能会返还另一个随机技能的花费，数额相当于原技能冷却时间。"
             },
             {
               "id": 2123,

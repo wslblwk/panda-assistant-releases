@@ -3,7 +3,7 @@
   "id": 48,
   "name": "特朗德尔",
   "rank": 51,
-  "winRate": 50.74,
+  "winRate": 50.75,
   "tier": "T2",
   "specialMechanisms": [
     {
@@ -113,14 +113,14 @@
               "highlighted": true
             },
             {
-              "id": 1022,
-              "name": "灵巧",
-              "description": "获得攻击速度。"
-            },
-            {
               "id": 2073,
               "name": "虹吸",
               "description": "用技能伤害敌方英雄时会治疗你。"
+            },
+            {
+              "id": 1022,
+              "name": "灵巧",
+              "description": "获得攻击速度。"
             },
             {
               "id": 2018,
@@ -138,14 +138,14 @@
               "description": "获得攻击距离。"
             },
             {
-              "id": 1007,
-              "name": "大力",
-              "description": "获得 攻击力。"
-            },
-            {
               "id": 1138,
               "name": "渴血",
               "description": "获得全能吸血。"
+            },
+            {
+              "id": 1007,
+              "name": "大力",
+              "description": "获得 攻击力。"
             },
             {
               "id": 2127,
@@ -687,11 +687,6 @@
               "gameplay": "以下装备都能大幅度增高弹跳蜜蜂的伤害\n\n技能频率快的英雄：亚索、刀妹、剑姬、EZ、永恩等\n\n![装备:三相之力](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3078.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  + 其他核心装备\n\n一刀流秒人类英雄：VN、德莱文、船长、小丑等\n\n![装备:夺萃之镰](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3508.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:多米尼克领主的致意](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3036.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无尽之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3031.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:海克斯镜片 C44](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2523.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:无穷饥渴](https://cdn.cchappy.top/hks/assets/hextech-aram/items/2517.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)  ![装备:破败王者之刃](https://cdn.cchappy.top/hks/assets/hextech-aram/items/3153.png?imageView2/1/w/64/h/64/format/webp/q/75/ignore-error/1)"
             },
             {
-              "id": 1115,
-              "name": "最万用的瞄准镜",
-              "description": "获得攻击距离，如果你是远程英雄则降低至攻击距离。"
-            },
-            {
               "id": 1079,
               "name": "战争交响乐",
               "description": "获得致命节奏和征服者基石符文。致命节奏：攻击一个敌方英雄会为你提供攻击速度，至多至层。在满层时，获得50额外攻击距离，并且将攻速上限提升至。征服者：攻击敌方英雄时提供适应之力层数。在达到层后，将你的一部分伤害转化为等额的治疗效果。"
@@ -700,6 +695,11 @@
               "id": 1041,
               "name": "歌利亚巨人",
               "description": "体型变大，获得生命值和适应之力。"
+            },
+            {
+              "id": 1115,
+              "name": "最万用的瞄准镜",
+              "description": "获得攻击距离，如果你是远程英雄则降低至攻击距离。"
             },
             {
               "id": 2141,

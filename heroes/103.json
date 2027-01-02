@@ -2,8 +2,8 @@
   "schema": 1,
   "id": 103,
   "name": "阿狸",
-  "rank": 35,
-  "winRate": 51.69,
+  "rank": 34,
+  "winRate": 51.7,
   "tier": "T3",
   "balanceAdjustments": [
     {
@@ -157,14 +157,14 @@
               "description": "获得全能吸血。"
             },
             {
-              "id": 2127,
-              "name": "大师铸就",
-              "description": "使你的装备和强化符文伤害提升。"
-            },
-            {
               "id": 3051,
               "name": "蓝色屏障",
               "description": "获得持续秒的护盾，数额相当于你花费的法力值。"
+            },
+            {
+              "id": 2127,
+              "name": "大师铸就",
+              "description": "使你的装备和强化符文伤害提升。"
             },
             {
               "id": 1073,
